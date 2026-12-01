@@ -2543,9 +2543,9 @@
       "date": "2026-11-28",
       "fixtures": 369,
       "alarms": 452,
-      "checkpoint_bytes": 827686,
+      "checkpoint_bytes": 827701,
       "alarm_bytes": 32397,
-      "total_bytes": 860083,
+      "total_bytes": 860098,
       "uncompressed_bytes": 15696761,
       "coverage": {
         "1X2": {
@@ -2567,11 +2567,10 @@
           "missing": 8658
         }
       },
-      "market_checkpoint_slots_total": 37638,
-      "market_checkpoint_slots_present": 10338,
-      "market_checkpoint_slots_partial": 6322,
-      "market_checkpoint_slots_empty": 0,
-      "market_checkpoint_slots_missing": 20978,
+      "snapshot_backfill_version": "market-history-backfill-v4-duplicate-fixture-aliases",
+      "snapshot_source_rows": 671797,
+      "snapshot_fallback_market_slots": 16660,
+      "snapshot_fallback_selection_rows": 0,
       "results_present": 312,
       "results_missing": 57,
       "results_live": 0,
@@ -2583,15 +2582,20 @@
       },
       "future": 0,
       "archive_status": "PARTIAL",
-      "source_archive_status": "PARTIAL"
+      "source_archive_status": "PARTIAL",
+      "market_checkpoint_slots_total": 37638,
+      "market_checkpoint_slots_present": 10338,
+      "market_checkpoint_slots_partial": 6322,
+      "market_checkpoint_slots_empty": 0,
+      "market_checkpoint_slots_missing": 20978
     },
     {
       "date": "2026-11-29",
       "fixtures": 297,
       "alarms": 386,
-      "checkpoint_bytes": 664356,
+      "checkpoint_bytes": 664371,
       "alarm_bytes": 27312,
-      "total_bytes": 691668,
+      "total_bytes": 691683,
       "uncompressed_bytes": 12527461,
       "coverage": {
         "1X2": {
@@ -2613,11 +2617,10 @@
           "missing": 7322
         }
       },
-      "market_checkpoint_slots_total": 30294,
-      "market_checkpoint_slots_present": 8221,
-      "market_checkpoint_slots_partial": 5048,
-      "market_checkpoint_slots_empty": 0,
-      "market_checkpoint_slots_missing": 17025,
+      "snapshot_backfill_version": "market-history-backfill-v4-duplicate-fixture-aliases",
+      "snapshot_source_rows": 532331,
+      "snapshot_fallback_market_slots": 13269,
+      "snapshot_fallback_selection_rows": 0,
       "results_present": 244,
       "results_missing": 53,
       "results_live": 0,
@@ -2629,12 +2632,63 @@
       },
       "future": 0,
       "archive_status": "PARTIAL",
+      "source_archive_status": "PARTIAL",
+      "market_checkpoint_slots_total": 30294,
+      "market_checkpoint_slots_present": 8221,
+      "market_checkpoint_slots_partial": 5048,
+      "market_checkpoint_slots_empty": 0,
+      "market_checkpoint_slots_missing": 17025
+    },
+    {
+      "date": "2026-11-30",
+      "fixtures": 42,
+      "alarms": 18,
+      "checkpoint_bytes": 63297,
+      "alarm_bytes": 1641,
+      "total_bytes": 64938,
+      "uncompressed_bytes": 1721630,
+      "coverage": {
+        "1X2": {
+          "present": 580,
+          "partial": 222,
+          "empty": 0,
+          "missing": 626
+        },
+        "OU25": {
+          "present": 384,
+          "partial": 232,
+          "empty": 0,
+          "missing": 812
+        },
+        "BTTS": {
+          "present": 240,
+          "partial": 196,
+          "empty": 0,
+          "missing": 992
+        }
+      },
+      "market_checkpoint_slots_total": 4284,
+      "market_checkpoint_slots_present": 1204,
+      "market_checkpoint_slots_partial": 650,
+      "market_checkpoint_slots_empty": 0,
+      "market_checkpoint_slots_missing": 2430,
+      "results_present": 24,
+      "results_missing": 18,
+      "results_live": 0,
+      "live_score_present": 24,
+      "live_in_progress": 0,
+      "checksums": {
+        "checkpoints": "08404dcd007aa7f89e4221c9412604fdfaaee055f7dd228d48a03ce75e063d55",
+        "alarms": "319757625b0f995fe4d63db55e40e9c472be2d7754a1ab413441cf869a9ceda3"
+      },
+      "future": 0,
+      "archive_status": "PARTIAL",
       "source_archive_status": "PARTIAL"
     }
   ],
-  "total_fixtures": 11057,
-  "total_alarm_records": 10633,
-  "total_compressed_bytes": 29789287,
-  "total_uncompressed_bytes": 454308178,
+  "total_fixtures": 11099,
+  "total_alarm_records": 10651,
+  "total_compressed_bytes": 29854255,
+  "total_uncompressed_bytes": 456029808,
   "quality_version": "market-field-quality-v4-zero-volume"
 }

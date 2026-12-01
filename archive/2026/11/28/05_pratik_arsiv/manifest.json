@@ -57,16 +57,16 @@
   "archive_status": "PARTIAL",
   "source_archive_status": "PARTIAL",
   "market_coverage_complete": false,
-  "missing_policy": "MISSING means no source row; EMPTY means a source row has no valid odds or money values; PARTIAL means some required values are absent; PRESENT requires every outcome odds, share and amount; archive is COMPLETE only when every fixture/checkpoint/market slot is PRESENT; latest observation at or before target only; no interpolation or future substitution.",
+  "missing_policy": "MISSING means no source row; EMPTY means a source row has no valid odds or money values; PARTIAL means some required values are absent; PRESENT requires every outcome odds, share and amount; latest observation at or before target only; no interpolation or future substitution.",
   "source_row_counts": {
     "1X2": 174885,
     "OU25": 96216,
     "BTTS": 70135
   },
-  "snapshot_backfill_version": "snapshot-field-fill-v2-asof-t72",
+  "snapshot_backfill_version": "market-history-backfill-v4-duplicate-fixture-aliases",
   "snapshot_source_rows": 671797,
   "snapshot_fallback_market_slots": 16660,
-  "snapshot_fallback_selection_rows": 7959,
+  "snapshot_fallback_selection_rows": 0,
   "coverage_by_market": {
     "1X2": {
       "present": 4890,
@@ -93,7 +93,7 @@
       "records": 369,
       "uncompressed_sha256": "de1fce7344a12f8662570617205f73c8a8e22faae8f019a9915633ac5a36f05b",
       "uncompressed_bytes": 15472712,
-      "compressed_bytes": 827686
+      "compressed_bytes": 827701
     },
     "alarms": {
       "name": "alarms.jsonl.gz",
