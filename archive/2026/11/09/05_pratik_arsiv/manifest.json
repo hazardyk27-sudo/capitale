@@ -41,10 +41,10 @@
     1
   ],
   "fixtures": 75,
-  "results_present": 72,
-  "results_missing": 3,
+  "results_present": 74,
+  "results_missing": 1,
   "results_live": 0,
-  "live_score_present": 72,
+  "live_score_present": 74,
   "live_in_progress": 0,
   "market_checkpoint_slots_total": 7650,
   "market_checkpoint_slots_present": 1441,
@@ -91,9 +91,9 @@
     "checkpoints": {
       "name": "checkpoints.jsonl.gz",
       "records": 75,
-      "uncompressed_sha256": "504d2b7edefd244b2bcd2f2c584431da6709df6133567002a48e80572376b244",
-      "uncompressed_bytes": 2348855,
-      "compressed_bytes": 131649
+      "uncompressed_sha256": "1388cdf2c1a9fd1bbc6f776eebb761a7e744c005d1559587085896e7ea04ed8e",
+      "uncompressed_bytes": 2352004,
+      "compressed_bytes": 132469
     },
     "alarms": {
       "name": "alarms.jsonl.gz",
@@ -108,7 +108,12 @@
     "alarm_records": 34,
     "checkpoint_schedule_valid": true,
     "future_snapshot_count": 0,
-    "checkpoints_sha256": "504d2b7edefd244b2bcd2f2c584431da6709df6133567002a48e80572376b244",
+    "checkpoints_sha256": "1388cdf2c1a9fd1bbc6f776eebb761a7e744c005d1559587085896e7ea04ed8e",
     "alarms_sha256": "edd5b29a5d88758b8c1716d1d334dfd369b62b8828f75ce6c3c8fe7bb261c496"
+  },
+  "result_backfill_web": {
+    "updated_at": "2026-12-03T16:54:16.896603+00:00",
+    "updated_records": 2,
+    "audit": "archive/pratik_arsiv/settlement_web_backfill_2026-12-03.json"
   }
 }

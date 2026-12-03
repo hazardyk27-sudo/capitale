@@ -49,9 +49,9 @@
     "checkpoints": {
       "name": "checkpoints.jsonl.gz",
       "records": 201,
-      "uncompressed_sha256": "44cb6af11c70b943678ada3c854b94eee74624d878f2e3a0ee0be2cbb405b7e2",
-      "uncompressed_bytes": 7553736,
-      "compressed_bytes": 723560
+      "uncompressed_sha256": "7803148e6b2d15b9120adcdf406d161b5559510fc7b04d466347a4288f05d118",
+      "uncompressed_bytes": 7555770,
+      "compressed_bytes": 724145
     },
     "alarms": {
       "name": "alarms.jsonl.gz",
@@ -88,13 +88,13 @@
     "alarm_records": 139,
     "checkpoint_schedule_valid": true,
     "future_snapshot_count": 0,
-    "checkpoints_sha256": "44cb6af11c70b943678ada3c854b94eee74624d878f2e3a0ee0be2cbb405b7e2",
+    "checkpoints_sha256": "7803148e6b2d15b9120adcdf406d161b5559510fc7b04d466347a4288f05d118",
     "alarms_sha256": "8b9653ef73c219504991644dc279fc80ab87eb29f601586f0d3605cdfd1d9627"
   },
-  "results_present": 190,
-  "results_missing": 11,
+  "results_present": 191,
+  "results_missing": 10,
   "results_live": 0,
-  "live_score_present": 190,
+  "live_score_present": 191,
   "result_source_notes": "Matched to research_archive.results. Where fixture_uid was not available, required exact match_id_hash and home/away team match plus kickoff within 30 minutes; ambiguous ties resolved by matching local_date and latest source_updated_at. Scores from live-status rows are retained as final=false and excluded from settled results.",
   "source_archive_status": "PARTIAL",
   "quality_version": "market-field-quality-v4-zero-volume",
@@ -105,5 +105,11 @@
   "snapshot_fallback_market_slots": 0,
   "snapshot_backfill_version": "market-history-backfill-v4-duplicate-fixture-aliases",
   "archive_status": "PARTIAL",
-  "market_coverage_complete": false
+  "market_coverage_complete": false,
+  "live_in_progress": 0,
+  "result_backfill_web": {
+    "updated_at": "2026-12-03T16:54:16.896603+00:00",
+    "updated_records": 1,
+    "audit": "archive/pratik_arsiv/settlement_web_backfill_2026-12-03.json"
+  }
 }
