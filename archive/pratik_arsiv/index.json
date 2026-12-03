@@ -43,9 +43,9 @@
       "date": "2026-10-09",
       "fixtures": 260,
       "alarms": 162,
-      "checkpoint_bytes": 957097,
+      "checkpoint_bytes": 957130,
       "alarm_bytes": 16228,
-      "total_bytes": 973325,
+      "total_bytes": 973358,
       "uncompressed_bytes": 9833122,
       "coverage": {
         "1X2": {
@@ -93,9 +93,9 @@
       "date": "2026-10-10",
       "fixtures": 455,
       "alarms": 376,
-      "checkpoint_bytes": 1814277,
+      "checkpoint_bytes": 1814310,
       "alarm_bytes": 35315,
-      "total_bytes": 1849592,
+      "total_bytes": 1849625,
       "uncompressed_bytes": 18159086,
       "coverage": {
         "1X2": {
@@ -143,9 +143,9 @@
       "date": "2026-10-11",
       "fixtures": 334,
       "alarms": 336,
-      "checkpoint_bytes": 1414844,
+      "checkpoint_bytes": 1414877,
       "alarm_bytes": 32624,
-      "total_bytes": 1447468,
+      "total_bytes": 1447501,
       "uncompressed_bytes": 13947613,
       "coverage": {
         "1X2": {
@@ -243,9 +243,9 @@
       "date": "2026-10-13",
       "fixtures": 192,
       "alarms": 50,
-      "checkpoint_bytes": 325038,
+      "checkpoint_bytes": 325071,
       "alarm_bytes": 4926,
-      "total_bytes": 329964,
+      "total_bytes": 329997,
       "uncompressed_bytes": 4884084,
       "coverage": {
         "1X2": {
@@ -343,9 +343,9 @@
       "date": "2026-10-15",
       "fixtures": 160,
       "alarms": 207,
-      "checkpoint_bytes": 551879,
+      "checkpoint_bytes": 551912,
       "alarm_bytes": 18662,
-      "total_bytes": 570541,
+      "total_bytes": 570574,
       "uncompressed_bytes": 5838271,
       "coverage": {
         "1X2": {
@@ -393,9 +393,9 @@
       "date": "2026-10-16",
       "fixtures": 201,
       "alarms": 139,
-      "checkpoint_bytes": 724145,
+      "checkpoint_bytes": 724178,
       "alarm_bytes": 13330,
-      "total_bytes": 737475,
+      "total_bytes": 737508,
       "uncompressed_bytes": 7639355,
       "coverage": {
         "1X2": {
@@ -443,9 +443,9 @@
       "date": "2026-10-17",
       "fixtures": 436,
       "alarms": 378,
-      "checkpoint_bytes": 1795962,
+      "checkpoint_bytes": 1795995,
       "alarm_bytes": 35587,
-      "total_bytes": 1831549,
+      "total_bytes": 1831582,
       "uncompressed_bytes": 18330715,
       "coverage": {
         "1X2": {
@@ -493,9 +493,9 @@
       "date": "2026-10-18",
       "fixtures": 400,
       "alarms": 366,
-      "checkpoint_bytes": 1534162,
+      "checkpoint_bytes": 1534195,
       "alarm_bytes": 41363,
-      "total_bytes": 1575525,
+      "total_bytes": 1575558,
       "uncompressed_bytes": 15890379,
       "coverage": {
         "1X2": {
@@ -743,9 +743,9 @@
       "date": "2026-10-23",
       "fixtures": 230,
       "alarms": 171,
-      "checkpoint_bytes": 791660,
+      "checkpoint_bytes": 791693,
       "alarm_bytes": 19113,
-      "total_bytes": 810773,
+      "total_bytes": 810806,
       "uncompressed_bytes": 8472794,
       "coverage": {
         "1X2": {
@@ -793,9 +793,9 @@
       "date": "2026-10-24",
       "fixtures": 477,
       "alarms": 347,
-      "checkpoint_bytes": 1011290,
+      "checkpoint_bytes": 1011323,
       "alarm_bytes": 40101,
-      "total_bytes": 1051391,
+      "total_bytes": 1051424,
       "uncompressed_bytes": 21481623,
       "coverage": {
         "1X2": {
@@ -843,9 +843,9 @@
       "date": "2026-10-25",
       "fixtures": 368,
       "alarms": 379,
-      "checkpoint_bytes": 786662,
+      "checkpoint_bytes": 786695,
       "alarm_bytes": 27184,
-      "total_bytes": 813846,
+      "total_bytes": 813879,
       "uncompressed_bytes": 16688941,
       "coverage": {
         "1X2": {
@@ -893,9 +893,9 @@
       "date": "2026-10-26",
       "fixtures": 134,
       "alarms": 110,
-      "checkpoint_bytes": 239250,
+      "checkpoint_bytes": 239283,
       "alarm_bytes": 8537,
-      "total_bytes": 247787,
+      "total_bytes": 247820,
       "uncompressed_bytes": 4735897,
       "coverage": {
         "1X2": {
@@ -943,9 +943,9 @@
       "date": "2026-10-27",
       "fixtures": 215,
       "alarms": 163,
-      "checkpoint_bytes": 461964,
+      "checkpoint_bytes": 461997,
       "alarm_bytes": 12502,
-      "total_bytes": 474466,
+      "total_bytes": 474499,
       "uncompressed_bytes": 9520429,
       "coverage": {
         "1X2": {
@@ -993,9 +993,9 @@
       "date": "2026-10-28",
       "fixtures": 233,
       "alarms": 248,
-      "checkpoint_bytes": 527268,
+      "checkpoint_bytes": 527301,
       "alarm_bytes": 17991,
-      "total_bytes": 545259,
+      "total_bytes": 545292,
       "uncompressed_bytes": 10901648,
       "coverage": {
         "1X2": {
@@ -1043,9 +1043,9 @@
       "date": "2026-10-29",
       "fixtures": 158,
       "alarms": 143,
-      "checkpoint_bytes": 334352,
+      "checkpoint_bytes": 334385,
       "alarm_bytes": 10301,
-      "total_bytes": 344653,
+      "total_bytes": 344686,
       "uncompressed_bytes": 7099035,
       "coverage": {
         "1X2": {
@@ -1093,9 +1093,9 @@
       "date": "2026-10-30",
       "fixtures": 196,
       "alarms": 143,
-      "checkpoint_bytes": 435194,
+      "checkpoint_bytes": 435227,
       "alarm_bytes": 10311,
-      "total_bytes": 445505,
+      "total_bytes": 445538,
       "uncompressed_bytes": 9072088,
       "coverage": {
         "1X2": {
@@ -1143,9 +1143,9 @@
       "date": "2026-10-31",
       "fixtures": 433,
       "alarms": 426,
-      "checkpoint_bytes": 1048404,
+      "checkpoint_bytes": 1048437,
       "alarm_bytes": 29293,
-      "total_bytes": 1077697,
+      "total_bytes": 1077730,
       "uncompressed_bytes": 23563112,
       "coverage": {
         "1X2": {
@@ -1193,9 +1193,9 @@
       "date": "2026-11-01",
       "fixtures": 301,
       "alarms": 330,
-      "checkpoint_bytes": 760635,
+      "checkpoint_bytes": 760668,
       "alarm_bytes": 23191,
-      "total_bytes": 783826,
+      "total_bytes": 783859,
       "uncompressed_bytes": 16689867,
       "coverage": {
         "1X2": {
@@ -1243,9 +1243,9 @@
       "date": "2026-11-02",
       "fixtures": 147,
       "alarms": 127,
-      "checkpoint_bytes": 347632,
+      "checkpoint_bytes": 347665,
       "alarm_bytes": 10080,
-      "total_bytes": 357712,
+      "total_bytes": 357745,
       "uncompressed_bytes": 7211622,
       "coverage": {
         "1X2": {
@@ -1293,9 +1293,9 @@
       "date": "2026-11-03",
       "fixtures": 160,
       "alarms": 175,
-      "checkpoint_bytes": 352630,
+      "checkpoint_bytes": 352663,
       "alarm_bytes": 13375,
-      "total_bytes": 366005,
+      "total_bytes": 366038,
       "uncompressed_bytes": 7502519,
       "coverage": {
         "1X2": {
@@ -1343,9 +1343,9 @@
       "date": "2026-11-04",
       "fixtures": 112,
       "alarms": 160,
-      "checkpoint_bytes": 145690,
+      "checkpoint_bytes": 145723,
       "alarm_bytes": 11141,
-      "total_bytes": 156831,
+      "total_bytes": 156864,
       "uncompressed_bytes": 3632308,
       "coverage": {
         "1X2": {
@@ -1393,9 +1393,9 @@
       "date": "2026-11-05",
       "fixtures": 111,
       "alarms": 145,
-      "checkpoint_bytes": 257908,
+      "checkpoint_bytes": 257941,
       "alarm_bytes": 10997,
-      "total_bytes": 268905,
+      "total_bytes": 268938,
       "uncompressed_bytes": 5092721,
       "coverage": {
         "1X2": {
@@ -1443,9 +1443,9 @@
       "date": "2026-11-06",
       "fixtures": 171,
       "alarms": 141,
-      "checkpoint_bytes": 352394,
+      "checkpoint_bytes": 352427,
       "alarm_bytes": 9950,
-      "total_bytes": 362344,
+      "total_bytes": 362377,
       "uncompressed_bytes": 6460596,
       "coverage": {
         "1X2": {
@@ -1493,9 +1493,9 @@
       "date": "2026-11-07",
       "fixtures": 445,
       "alarms": 358,
-      "checkpoint_bytes": 990041,
+      "checkpoint_bytes": 990074,
       "alarm_bytes": 25780,
-      "total_bytes": 1015821,
+      "total_bytes": 1015854,
       "uncompressed_bytes": 18775588,
       "coverage": {
         "1X2": {
@@ -1543,9 +1543,9 @@
       "date": "2026-11-08",
       "fixtures": 371,
       "alarms": 357,
-      "checkpoint_bytes": 834768,
+      "checkpoint_bytes": 834801,
       "alarm_bytes": 26738,
-      "total_bytes": 861506,
+      "total_bytes": 861539,
       "uncompressed_bytes": 15935726,
       "coverage": {
         "1X2": {
@@ -1593,9 +1593,9 @@
       "date": "2026-11-09",
       "fixtures": 75,
       "alarms": 34,
-      "checkpoint_bytes": 132469,
+      "checkpoint_bytes": 132502,
       "alarm_bytes": 3026,
-      "total_bytes": 135495,
+      "total_bytes": 135528,
       "uncompressed_bytes": 2367500,
       "coverage": {
         "1X2": {
@@ -1643,9 +1643,9 @@
       "date": "2026-11-10",
       "fixtures": 79,
       "alarms": 64,
-      "checkpoint_bytes": 161346,
+      "checkpoint_bytes": 161379,
       "alarm_bytes": 5027,
-      "total_bytes": 166373,
+      "total_bytes": 166406,
       "uncompressed_bytes": 2897586,
       "coverage": {
         "1X2": {
@@ -1693,9 +1693,9 @@
       "date": "2026-11-11",
       "fixtures": 108,
       "alarms": 56,
-      "checkpoint_bytes": 159192,
+      "checkpoint_bytes": 159225,
       "alarm_bytes": 4681,
-      "total_bytes": 163873,
+      "total_bytes": 163906,
       "uncompressed_bytes": 2847254,
       "coverage": {
         "1X2": {
@@ -1743,9 +1743,9 @@
       "date": "2026-11-12",
       "fixtures": 93,
       "alarms": 88,
-      "checkpoint_bytes": 208504,
+      "checkpoint_bytes": 208537,
       "alarm_bytes": 7027,
-      "total_bytes": 215531,
+      "total_bytes": 215564,
       "uncompressed_bytes": 3618883,
       "coverage": {
         "1X2": {
@@ -1793,9 +1793,9 @@
       "date": "2026-11-13",
       "fixtures": 102,
       "alarms": 90,
-      "checkpoint_bytes": 219890,
+      "checkpoint_bytes": 219923,
       "alarm_bytes": 6656,
-      "total_bytes": 226546,
+      "total_bytes": 226579,
       "uncompressed_bytes": 3787944,
       "coverage": {
         "1X2": {
@@ -1843,9 +1843,9 @@
       "date": "2026-11-14",
       "fixtures": 306,
       "alarms": 228,
-      "checkpoint_bytes": 601467,
+      "checkpoint_bytes": 601500,
       "alarm_bytes": 15839,
-      "total_bytes": 617306,
+      "total_bytes": 617339,
       "uncompressed_bytes": 11263251,
       "coverage": {
         "1X2": {
@@ -1893,9 +1893,9 @@
       "date": "2026-11-15",
       "fixtures": 218,
       "alarms": 144,
-      "checkpoint_bytes": 363507,
+      "checkpoint_bytes": 363540,
       "alarm_bytes": 10951,
-      "total_bytes": 374458,
+      "total_bytes": 374491,
       "uncompressed_bytes": 7019325,
       "coverage": {
         "1X2": {
@@ -1943,9 +1943,9 @@
       "date": "2026-11-16",
       "fixtures": 63,
       "alarms": 108,
-      "checkpoint_bytes": 153694,
+      "checkpoint_bytes": 153727,
       "alarm_bytes": 7899,
-      "total_bytes": 161593,
+      "total_bytes": 161626,
       "uncompressed_bytes": 2638689,
       "coverage": {
         "1X2": {
@@ -1993,9 +1993,9 @@
       "date": "2026-11-17",
       "fixtures": 109,
       "alarms": 145,
-      "checkpoint_bytes": 243459,
+      "checkpoint_bytes": 243492,
       "alarm_bytes": 10129,
-      "total_bytes": 253588,
+      "total_bytes": 253621,
       "uncompressed_bytes": 4346137,
       "coverage": {
         "1X2": {
@@ -2043,9 +2043,9 @@
       "date": "2026-11-18",
       "fixtures": 92,
       "alarms": 98,
-      "checkpoint_bytes": 160473,
+      "checkpoint_bytes": 160506,
       "alarm_bytes": 7016,
-      "total_bytes": 167489,
+      "total_bytes": 167522,
       "uncompressed_bytes": 3222466,
       "coverage": {
         "1X2": {
@@ -2093,9 +2093,9 @@
       "date": "2026-11-19",
       "fixtures": 61,
       "alarms": 75,
-      "checkpoint_bytes": 118629,
+      "checkpoint_bytes": 118662,
       "alarm_bytes": 5088,
-      "total_bytes": 123717,
+      "total_bytes": 123750,
       "uncompressed_bytes": 2049736,
       "coverage": {
         "1X2": {
@@ -2143,9 +2143,9 @@
       "date": "2026-11-20",
       "fixtures": 190,
       "alarms": 206,
-      "checkpoint_bytes": 410161,
+      "checkpoint_bytes": 410194,
       "alarm_bytes": 14716,
-      "total_bytes": 424877,
+      "total_bytes": 424910,
       "uncompressed_bytes": 7552337,
       "coverage": {
         "1X2": {
@@ -2193,9 +2193,9 @@
       "date": "2026-11-21",
       "fixtures": 385,
       "alarms": 507,
-      "checkpoint_bytes": 961629,
+      "checkpoint_bytes": 961662,
       "alarm_bytes": 35525,
-      "total_bytes": 997154,
+      "total_bytes": 997187,
       "uncompressed_bytes": 18203342,
       "coverage": {
         "1X2": {
@@ -2243,9 +2243,9 @@
       "date": "2026-11-22",
       "fixtures": 243,
       "alarms": 331,
-      "checkpoint_bytes": 557968,
+      "checkpoint_bytes": 558001,
       "alarm_bytes": 24289,
-      "total_bytes": 582257,
+      "total_bytes": 582290,
       "uncompressed_bytes": 10351875,
       "coverage": {
         "1X2": {
@@ -2293,9 +2293,9 @@
       "date": "2026-11-23",
       "fixtures": 108,
       "alarms": 105,
-      "checkpoint_bytes": 213576,
+      "checkpoint_bytes": 213609,
       "alarm_bytes": 8147,
-      "total_bytes": 221723,
+      "total_bytes": 221756,
       "uncompressed_bytes": 3771111,
       "coverage": {
         "1X2": {
@@ -2343,9 +2343,9 @@
       "date": "2026-11-24",
       "fixtures": 158,
       "alarms": 231,
-      "checkpoint_bytes": 335732,
+      "checkpoint_bytes": 335765,
       "alarm_bytes": 16220,
-      "total_bytes": 351952,
+      "total_bytes": 351985,
       "uncompressed_bytes": 5784208,
       "coverage": {
         "1X2": {
@@ -2393,9 +2393,9 @@
       "date": "2026-11-25",
       "fixtures": 125,
       "alarms": 179,
-      "checkpoint_bytes": 243859,
+      "checkpoint_bytes": 243892,
       "alarm_bytes": 12544,
-      "total_bytes": 256403,
+      "total_bytes": 256436,
       "uncompressed_bytes": 4482254,
       "coverage": {
         "1X2": {
@@ -2443,9 +2443,9 @@
       "date": "2026-11-26",
       "fixtures": 95,
       "alarms": 189,
-      "checkpoint_bytes": 232912,
+      "checkpoint_bytes": 232945,
       "alarm_bytes": 13217,
-      "total_bytes": 246129,
+      "total_bytes": 246162,
       "uncompressed_bytes": 4122786,
       "coverage": {
         "1X2": {
@@ -2493,9 +2493,9 @@
       "date": "2026-11-27",
       "fixtures": 169,
       "alarms": 164,
-      "checkpoint_bytes": 325893,
+      "checkpoint_bytes": 325926,
       "alarm_bytes": 11824,
-      "total_bytes": 337717,
+      "total_bytes": 337750,
       "uncompressed_bytes": 5985938,
       "coverage": {
         "1X2": {
@@ -2543,9 +2543,9 @@
       "date": "2026-11-28",
       "fixtures": 369,
       "alarms": 452,
-      "checkpoint_bytes": 830065,
+      "checkpoint_bytes": 830098,
       "alarm_bytes": 32397,
-      "total_bytes": 862462,
+      "total_bytes": 862495,
       "uncompressed_bytes": 15704627,
       "coverage": {
         "1X2": {
@@ -2593,9 +2593,9 @@
       "date": "2026-11-29",
       "fixtures": 297,
       "alarms": 386,
-      "checkpoint_bytes": 667137,
+      "checkpoint_bytes": 667170,
       "alarm_bytes": 27312,
-      "total_bytes": 694449,
+      "total_bytes": 694482,
       "uncompressed_bytes": 12536275,
       "coverage": {
         "1X2": {
@@ -2643,9 +2643,9 @@
       "date": "2026-11-30",
       "fixtures": 42,
       "alarms": 18,
-      "checkpoint_bytes": 64256,
+      "checkpoint_bytes": 64289,
       "alarm_bytes": 1641,
-      "total_bytes": 65897,
+      "total_bytes": 65930,
       "uncompressed_bytes": 1723976,
       "coverage": {
         "1X2": {
@@ -2693,9 +2693,9 @@
       "date": "2026-12-01",
       "fixtures": 109,
       "alarms": 144,
-      "checkpoint_bytes": 109171,
+      "checkpoint_bytes": 109204,
       "alarm_bytes": 10443,
-      "total_bytes": 119614,
+      "total_bytes": 119647,
       "uncompressed_bytes": 2445804,
       "coverage": {
         "1X2": {
@@ -2717,11 +2717,10 @@
           "missing": 3147
         }
       },
-      "market_checkpoint_slots_total": 11118,
-      "market_checkpoint_slots_present": 1745,
-      "market_checkpoint_slots_partial": 536,
-      "market_checkpoint_slots_empty": 0,
-      "market_checkpoint_slots_missing": 8837,
+      "snapshot_backfill_version": "market-history-backfill-v4-duplicate-fixture-aliases",
+      "snapshot_source_rows": 47453,
+      "snapshot_fallback_market_slots": 2281,
+      "snapshot_fallback_selection_rows": 0,
       "results_present": 109,
       "results_missing": 0,
       "results_live": 0,
@@ -2733,12 +2732,109 @@
       },
       "future": 0,
       "archive_status": "PARTIAL",
+      "source_archive_status": "PARTIAL",
+      "market_checkpoint_slots_total": 11118,
+      "market_checkpoint_slots_present": 1745,
+      "market_checkpoint_slots_partial": 536,
+      "market_checkpoint_slots_empty": 0,
+      "market_checkpoint_slots_missing": 8837
+    },
+    {
+      "date": "2026-12-02",
+      "fixtures": 151,
+      "alarms": 236,
+      "checkpoint_bytes": 275645,
+      "alarm_bytes": 16893,
+      "total_bytes": 292538,
+      "uncompressed_bytes": 5347178,
+      "coverage": {
+        "1X2": {
+          "present": 1827,
+          "partial": 663,
+          "empty": 0,
+          "missing": 2644
+        },
+        "OU25": {
+          "present": 1185,
+          "partial": 465,
+          "empty": 0,
+          "missing": 3484
+        },
+        "BTTS": {
+          "present": 973,
+          "partial": 566,
+          "empty": 0,
+          "missing": 3595
+        }
+      },
+      "market_checkpoint_slots_total": 15402,
+      "market_checkpoint_slots_present": 3985,
+      "market_checkpoint_slots_partial": 1694,
+      "market_checkpoint_slots_empty": 0,
+      "market_checkpoint_slots_missing": 9723,
+      "results_present": 92,
+      "results_missing": 59,
+      "results_live": 0,
+      "live_score_present": 92,
+      "live_in_progress": 0,
+      "checksums": {
+        "checkpoints": "4aaa0e093dd4b0e12645b25c67f30d72fa9af23e1417b23be8da9bc90affb369",
+        "alarms": "0500447ab25726f042a77ceee3e3d736a2ededdad7be2afed597cbe2306751ca"
+      },
+      "future": 0,
+      "archive_status": "PARTIAL",
+      "source_archive_status": "PARTIAL"
+    },
+    {
+      "date": "2026-12-03",
+      "fixtures": 114,
+      "alarms": 157,
+      "checkpoint_bytes": 230162,
+      "alarm_bytes": 11217,
+      "total_bytes": 241379,
+      "uncompressed_bytes": 4150505,
+      "coverage": {
+        "1X2": {
+          "present": 1367,
+          "partial": 569,
+          "empty": 0,
+          "missing": 1940
+        },
+        "OU25": {
+          "present": 919,
+          "partial": 394,
+          "empty": 0,
+          "missing": 2563
+        },
+        "BTTS": {
+          "present": 778,
+          "partial": 341,
+          "empty": 0,
+          "missing": 2757
+        }
+      },
+      "market_checkpoint_slots_total": 11628,
+      "market_checkpoint_slots_present": 3064,
+      "market_checkpoint_slots_partial": 1304,
+      "market_checkpoint_slots_empty": 0,
+      "market_checkpoint_slots_missing": 7260,
+      "results_present": 109,
+      "results_missing": 1,
+      "results_live": 4,
+      "live_score_present": 113,
+      "live_in_progress": 4,
+      "checksums": {
+        "checkpoints": "4f31e413536f0d557dfa61e5bf2dd0a9247a2432b4f451970378bc6b9ad138e6",
+        "alarms": "88759e1c2ee973974cdbc7242d768eb0a1a2f406f51b8427dd08069bff070d89"
+      },
+      "future": 0,
+      "archive_status": "PARTIAL",
       "source_archive_status": "PARTIAL"
     }
   ],
-  "total_fixtures": 11208,
-  "total_alarm_records": 10795,
-  "total_compressed_bytes": 30235803,
-  "total_uncompressed_bytes": 459407882,
+  "total_fixtures": 11473,
+  "total_alarm_records": 11188,
+  "total_compressed_bytes": 30771304,
+  "total_uncompressed_bytes": 468905565,
   "quality_version": "market-field-quality-v4-zero-volume"
 }

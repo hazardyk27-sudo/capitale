@@ -84,7 +84,7 @@
       "records": 433,
       "uncompressed_sha256": "a10d0d8c76bfc3f97d2e8f179d912d455a5c712ed22230396217375df2205f38",
       "uncompressed_bytes": 23351670,
-      "compressed_bytes": 1048404
+      "compressed_bytes": 1048437
     },
     "alarms": {
       "name": "alarms.jsonl.gz",
