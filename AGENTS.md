@@ -196,3 +196,7 @@ The single operational instruction is prompts/analyst_start.md, read once per se
 
 ## ENGINEER v1.1 — mandatory MILESTONE continuity (ACTIVE, 2026-11-24)
 Before completing every substantive ENGINEER work/discussion turn with a material decision, change, investigation, review, experiment, blocker or actionable proposal, update MILESTONE.md, even without code edits. Record dated scope/version, actual outcome, approval/implementation status, verification/limits and next action. Preserve history and identify superseded rules. Read current main before writing, commit with related changes when practical, verify readback and disclose any unsaved entry. Read MILESTONE at session startup. No trivial or duplicate logs. See roles/engineer.md v1.1. No other-role changes or background automation.
+
+
+## 2026-12-04 — Owner-approved SmartXFlow release governance
+For SmartXFlow GitHub-to-Hetzner releases, Replit synchronization and Replit Preview approval are no longer mandatory. The default is exact CI-validated GitHub preview SHA, explicit owner production approval, fast-forward main, canonical Hetzner deployment, and verified clean production SHA/service/queue health. Replit is optional only on explicit owner request. This owner decision supersedes the older v2 one-release-exception rule; SmartXFlow preview release contract v3 records the change. Do not waive CI, production approval, clean-tree guards or other safety gates. Never touch personal computer, discard local changes or claim unverified deployment.
