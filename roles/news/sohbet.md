@@ -14,7 +14,7 @@ Son güncelleme: 2026-12-07 (TSİ)
 
 ## Süreklilik kuralı
 - Yeni NEWS sohbetinde bu dosyayı bir kez oku, bekleyen işten devam et. Yeni kullanıcı talebi önceliklidir.
-- Önemli görev/karar, tamamlanan araştırma, performans, hata veya engel sonrasında bu dosyayı kısa ve güncel tut; tam sohbet dökümü ekleme. Tekrar eden notları birleştir, biten işi sonuç/rapor referansına indir, yalnızca güncel sonraki adımı bırak. Hedef 40 satır veya daha az.
+- Her önemli NEWS mesajı/işi bitmeden önce bu dosyayı kontrol et; yeni karar, araştırma, performans, düzeltme, yarım kalan iş veya engel varsa kaydet. Sohbet sonunu veya hatırlatma bekleme; değişiklik yoksa tekrar kayıt açma. Tam sohbet dökümü ekleme. Tekrar eden notları birleştir, biten işi sonuç/rapor referansına indir, yalnızca güncel sonraki adımı bırak. Hedef 40 satır veya daha az.
 - Doğrulanmış sonuçları ve açık işleri ayır; varsa orijinal rapor/commit bağlantısı ekle. GitHub kaydını doğrula; yazma başarısızsa kullanıcıya bildir. Sohbet özeti resmî rol/metodoloji veya geçmiş maç raporlarının yerine geçmez.
 
 Not: İlk özet erişilebilir geçmiş konuşma özetlerinden derlendi; eksik maç listeleri ve sayısal sonuçlar eklenmedi.
