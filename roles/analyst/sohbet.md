@@ -21,6 +21,11 @@ Son güncelleme: 2026-12-07 (TSİ). Çalışma sürekliliği; resmî metodoloji 
 - Keşif adayı 150+, oran >1,40 ve <=1,70, oran puanı 125, artış <£5.000: 26K/10B/2 eksik, %72,22, ort. 1,564, ROI +%12,33; yalnız 38 alarm/54 gün. Sonuç sonrası seçilmiş küçük örneklem, canlıya alınmadı. Geniş bağımsız test ve eksik sonuç doğrulaması bekliyor.
 - Ham veri testleri son 20 gerçek gözlem ve 12 saat önceki <=15 dk eski kayıt; eski checkpoint arşivindeki 20 gözlem yaklaşık, eşdeğer değil. Veri kesintisi, yanlış tarih/kimlik, uç oran ve eksik sonuçlar araştırma sınırlarıdır. Bu notları kanonik maç araştırmasına taşımama.
 
+## ANALYST geliştirme önerisi (2026-12-07 — henüz onay/uygulama yok)
+- v3.0.9 zaten rakip kalitesi, iki yönlü taktik eşleşme ve karşı test ister. Daha fazla kaynak/rapor uzunluğu değil, mevcut araştırmanın niteliği hedefleniyor.
+- Öneri: maç öncesi rakip profili ve güç/saha uyumuyla karşılaştırma; gol ortalaması yanında dağılım, medyan, 0/1/2+ gol ve uç skor etkisi; sezon/son dönem ayrımı; sonuç-xG ayrışması ve veri varsa maç durumu/kırmızı kart etkisi; iki yönlü mekanizma ve en güçlü karşı örnek. Birleşik şartların birlikte gerçekleşme sıklığını ayrı göster, marjinal oranları çarpma.
+- Önce eski 24 maçın gerçek kimlik/skor/hesap denetimi; sonra değişmeyen v3.0.9 ile önerilen daha derin araştırmayı aynı maçlar üzerinde kör, zaman-güvenli karşılaştır; sonuç ve eksik/veri kalitesi ayrı. Sohbet risk puanı varsa ileri dönemde dondur ve en az 100 sonuçla değerlendir; resmî ANALYST raporu puansız kalır. Kullanıcı onayı olmadan metodoloji değişikliği yok.
+
 ## Süreklilik ve rol sınırı
 - Yeni ANALYST sohbetinde bu dosyayı bir kez oku; yalnız kendi atanmış işini sürdür, yeni kullanıcı talebi öncelikli. Başka agentın aktif maçı/raporu üzerinde çalışma.
 - Önemli her iş/mesaj bitmeden önce güncel notu kontrol et; karar, gerçek sonuç/rapor referansı, hata, engel, yarım kalan iş ve sonraki adımı kaydet. Tekrarları birleştir; eski notları temizle; hedef 40 satırdan az. GitHub main yazımını doğrula, başarısızlığı bildir.
