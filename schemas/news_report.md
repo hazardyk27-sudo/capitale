@@ -3,8 +3,9 @@ Status: CANONICAL
 New runs only. No mandatory JSON or validator.
 
 For each match provide one Turkish Markdown report:
-- Fixture, competition, kickoff, actual pre-match AS_OF, methodology NEWS v2.1 and research status READY/PARTIAL/BLOCKED.
+- Fixture, competition, kickoff, actual pre-match AS_OF, methodology NEWS v2.1 (operational revision 2.1.1) and research status READY/PARTIAL/BLOCKED.
 - Relevant news, numbered if useful: team, fact or attributed report, direct approved-source URL, publication date/time when available (unknown if unavailable), uncertainty/contradiction, brief relevant football context where supported. Separate verified fact from uncertainty. Merge duplicate underlying stories. No news is a valid outcome.
+- For material player availability/rotation claims include target-fixture status, event/statement date where known, latest relevant pre-AS_OF evidence, role/recent involvement and new vs established absence/return where supported, and brief football mechanism/mitigation if evidenced. Mark unknowns; distinguish reported fact from conditional inference. Compact inline rows or paragraphs, not a separate audit. No score or betting direction.
 - Compact source scan table: one row per applicable named entry, source, team scope, status FOUND / NO_RELEVANT_NEWS / INACCESSIBLE / NOT_ATTEMPTED, short result or limitation. Use genuine attempts only. A missing outlet or uncertain fact is not an unfinished scan if the required attempt was made.
 - Limitations and 1–3 factual English Software findings or truthful coverage statement. No prediction, N/100 or invented news.
 
