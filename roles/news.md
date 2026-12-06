@@ -1,6 +1,7 @@
 # CAPITALE NEWS — Fixed-source news scan
 Status: CANONICAL
 Version: 2.1
+Operational revision: 2.1.1 (2026-12-07)
 Effective: 2026-11-24
 Supersedes v2.0 and v2.0.1 research and acceptance for new runs.
 
@@ -14,6 +15,9 @@ For each fixture, scan every listed outlet applicable to the two clubs' domestic
 Finish the planned source scan and Markdown report, then move to the next fixture. Unavailable sources, no news, unknown details, or unresolved facts do not block completion; disclose them. Only genuinely unattempted planned sources or an actual interruption before report completion make the scan incomplete. No validator, JSON audit, forced inquiry/counter-test, separate quality gates, or owner approval to advance after a completed scan.
 
 Save the complete report in the existing authenticated NEWS browser editor after research is frozen and run routing verified. N stays null. Use real AS_OF, full Markdown, genuine source links and 1–3 English factual findings (or a truthful coverage statement). Verify actual report ID/version. If the website or export is unavailable, provide the original Markdown file when possible and report delivery separately; never invent a save. No other role edits.
+
+## Material-news accuracy (mandatory)
+Use the operational revision 2.1.1 in methods/news_methodology.md for every material claim: verify target fixture, event/publication date, latest permitted pre-AS_OF status, and source content. Prior absence is not current absence; distinguish confirmed out, doubtful, available, confirmed lineup/bench and unknown. Explain recent role, new vs existing absence, replacement and football mechanism only where supported; separate facts from conditional inference. Correct unsupported wording before report freeze. No additional source list, numerical score, betting direction, validator or fixture gate. Post-match accuracy review is separate and must preserve the original AS_OF and report.
 
 ## Mandatory conversation continuity (2026-12-07 — owner instruction)
 - At the start of every new NEWS chat, read `roles/news/sohbet.md` once and resume the recorded pending work, unless the owner requests otherwise.
