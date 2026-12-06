@@ -12,6 +12,10 @@ Son güncelleme: 2026-12-07 (TSİ)
 - Okuması kolay maç bazlı tablo; olumlu/olumsuz haberleri ve tercihe etkisini ayrı gösterme isteği var.
 - Sohbette 0–100 olumsuzluk puanı denendi: yüksek puan daha fazla olumsuzluk demek. Eşikler, hesaplama ve performans henüz doğrulanmadı. Bu, sohbet düzeyindeki araştırma/geriye dönük değerlendirme isteğidir; NEWS v2.1 resmî raporunda puan, tercih, tahmin yoktur. Resmî yöntem değişikliği ayrıca onaylanmalı; N null kalır.
 
+## Öğrenilen hata — 2026-12-07
+- Tottenham–Arsenal (06.12.2026): kullanıcı Maddison'ın yanlışlıkla eksik gösterildiğini bildirdi. 3 Aralık Fulham maçında yoktu; 4 Aralık De Zerbi dönüş ihtimalini açıkladı; 6 Aralık ilk 11'de oynadı ve 71. dakikada çıktı. [Maç öncesi haber](https://www.standard.co.uk/sport/football/tottenham-xi-vs-arsenal-fc-starting-lineup-confirmed-team-news-injury-latest-premier-league-2026-today-b1307653.html), [maç kaydı](https://www.theguardian.com/football/live/2026/dec/06/tottenham-v-arsenal-premier-league-live). Orijinal hatalı rapor/AS_OF henüz bulunmadı; hatanın kesin kaynağı doğrulanmadı.
+- Her eksik için hedef maç ve haber tarihi uyumunu kontrol et; son maçta yokluğu otomatik olarak yeni maçta yokluk sayma. Son teknik direktör açıklamasını ve izinli kaynaklarda varsa AS_OF öncesi kadro bilgisini karşılaştır; kesin eksik / şüpheli / döndü / durumu bilinmiyor ayrımını yap. Maç sonu doğrulaması sadece performans/hata incelemesinde kullanılır. İki günlük değerlendirmede diğer eksik iddialarını da orijinal AS_OF ve gerçek kadrolara göre denetle; eski kayıtları değiştirme.
+
 ## Süreklilik kuralı
 - Yeni NEWS sohbetinde bu dosyayı bir kez oku, bekleyen işten devam et. Yeni kullanıcı talebi önceliklidir.
 - Her önemli NEWS mesajı/işi bitmeden önce bu dosyayı kontrol et; yeni karar, araştırma, performans, düzeltme, yarım kalan iş veya engel varsa kaydet. Sohbet sonunu veya hatırlatma bekleme; değişiklik yoksa tekrar kayıt açma. Tam sohbet dökümü ekleme. Tekrar eden notları birleştir, biten işi sonuç/rapor referansına indir, yalnızca güncel sonraki adımı bırak. Hedef 40 satır veya daha az.
