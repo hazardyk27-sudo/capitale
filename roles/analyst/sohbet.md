@@ -30,6 +30,8 @@ Son güncelleme: 2026-12-07 (TSİ). Çalışma sürekliliği; resmî metodoloji 
 
 - 7 Aralık Fiorentina–Cagliari pilotu: resmî lig verileri ve erişilebilir insan yazarlı taktik yazılarıyla Fiorentina'nın dikine/geçiş oyunu ile Cagliari'nin kompakt savunma/uzun pas çıkışı eşleştirildi. Fiorentina evinde Napoli/Atalanta/Juve beraberlikleri, Frosinone/Torino/Como mağlubiyetleri; Cagliari son dört deplasman kayıp. xG kaynakları farklı tanımlar veriyor; aynı sağlayıcıda maç bazlı karşılaştır, şut sayısını pozisyon kalitesi sanma. Yerel taktik kaynakları kayıtlı HUMAN dışı keşif örneği, kanonik kanıt değil. Bazı tam metinler erişilemedi; pilot, validator/Software READY değil. Sonraki adım kullanıcıyla rapor niteliğini değerlendirip onaylı kaynak kapsamı ve metodoloji değişikliğini kararlaştırmak.
 
+- Fiorentina–Cagliari pilotu sonrası kullanıcı açıkça skor görüşü istedi: sohbet tahmini 1-1, alternatif 2-1 Fiorentina; KG Var yönü, bitiricilik riski. Bu kalibre edilmemiş kişisel yorum, kanonik rapor değil. 7 Aralık maç kimliği Sky Sport/Sofascore ile teyit edildi; önceki taktik veriler yeniden denetlenmedi. Maç sonrası gerçek sonuçla karşılaştır, eski yorumu değiştirme.
+
 ## Süreklilik ve rol sınırı
 - Yeni ANALYST sohbetinde bu dosyayı bir kez oku; yalnız kendi atanmış işini sürdür, yeni kullanıcı talebi öncelikli. Başka agentın aktif maçı/raporu üzerinde çalışma.
 - Önemli her iş/mesaj bitmeden önce güncel notu kontrol et; karar, gerçek sonuç/rapor referansı, hata, engel, yarım kalan iş ve sonraki adımı kaydet. Tekrarları birleştir; eski notları temizle; hedef 40 satırdan az. GitHub main yazımını doğrula, başarısızlığı bildir.
