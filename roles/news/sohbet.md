@@ -23,6 +23,8 @@ Son güncelleme: 2026-12-07 (TSİ)
 ## Son maç araştırması — Fiorentina–Cagliari, 07.12.2026
 - 2.1.1 ile 9 izinli kaynak arandı; TMW ve Corriere'de maddi haberler, Sky/Guardian'da fikstür; BBC/Gazzetta erişim engeli, ESPN/Reuters/UEFA ilgili haber bulunamadı. 6 Aralık 23:40 İtalya saatli TMW saha haberi De Gea'nın dönüşünü bekliyor, kesin kadro değil. Pongracic/Viery önceki maçta da yok; Mina önceki Milan maçında da yok, Kofler Milan maçında başladı ve sakatlanıp çıktı (dakika kaynaklarda çelişkili), 6 Aralık haberinde ikisi de eksik. Sonraki adım maç kadrosu açıklandığında güncel durumu ayrı AS_OF ile doğrulamak, sonra doğruluk incelemesi. Software kaydı yapılmadı; sohbet raporu.
 
+- Kullanıcı talebiyle ayrı sohbet tahmini: Fiorentina MS1, orta öznel güven; resmî NEWS raporu/N skoru değil. 6 Aralık TMW ve Corriere haberleri Mina/Kofler eksikliği ve De Gea beklenen dönüşünü destekliyor; kesin kadro henüz yok. Sonuç değerlendirmesi bekliyor.
+
 ## Süreklilik kuralı
 - Yeni NEWS sohbetinde bu dosyayı bir kez oku, bekleyen işten devam et. Yeni kullanıcı talebi önceliklidir.
 - Her önemli NEWS mesajı/işi bitmeden önce bu dosyayı kontrol et; yeni karar, araştırma, performans, düzeltme, yarım kalan iş veya engel varsa kaydet. Sohbet sonunu veya hatırlatma bekleme; değişiklik yoksa tekrar kayıt açma. Tam sohbet dökümü ekleme. Tekrar eden notları birleştir, biten işi sonuç/rapor referansına indir, yalnızca güncel sonraki adımı bırak. Hedef 40 satır veya daha az.
