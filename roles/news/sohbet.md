@@ -27,6 +27,9 @@ Son güncelleme: 2026-12-07 (TSİ)
 
 - Kullanıcı Fiorentina–Cagliari raporunu ve tahmin yorumunu beğendi; tam metin örneği `roles/news/ornek_rapor.md` içinde (MS1 ana, Cagliari 1,5 gol altı alternatif). Örnek sunum/araştırma standardı; orijinal atıfların makale URL'leri ve kesin AS_OF geri kazanılamadı, doğruluk/sonuç testi bekliyor. Çoklu maçta her maçı bağımsız ve aynı derinlikte araştır, birini tamamlayıp diğerine geç; gerçek kesintide eksikleri bildir.
 
+## Excel denemesi — 07.12.2026
+- Kullanıcı 8 maç için boş CAPITALE NEWS Excel şablonunu verdi (52 konu/maç, oyuncular, kaynaklar, değerlendirme). Ayrı 8 çalışma kitabı oluşturuldu; 416 konu içinde 140 bulgu/belirsiz iddia, 99 aramada yeterli haber yok, 177 araştırılmamış; hiçbir maç KAPSAM TAM değil. Meksika/Arjantin yerel izinli kaynak yok, güncel uluslararası haber yetersiz. Sonraki iş: kırmızı alanları gerçek hedefli aramalarla kapat, doğrudan kaynakları ve son oyuncu durumlarını doğrula; şablonun kapsam kontrolü doğruluk garantisi değil. Tahminler ayrı; Software ve GitHub'a maç dosyaları yüklenmedi.
+
 ## Süreklilik kuralı
 - Yeni NEWS sohbetinde bu dosyayı bir kez oku, bekleyen işten devam et. Yeni kullanıcı talebi önceliklidir.
 - Her önemli NEWS mesajı/işi bitmeden önce bu dosyayı kontrol et; yeni karar, araştırma, performans, düzeltme, yarım kalan iş veya engel varsa kaydet. Sohbet sonunu veya hatırlatma bekleme; değişiklik yoksa tekrar kayıt açma. Tam sohbet dökümü ekleme. Tekrar eden notları birleştir, biten işi sonuç/rapor referansına indir, yalnızca güncel sonraki adımı bırak. Hedef 40 satır veya daha az.
