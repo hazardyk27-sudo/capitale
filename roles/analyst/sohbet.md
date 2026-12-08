@@ -105,6 +105,8 @@ Son güncelleme: 2026-12-07 (TSİ). Çalışma sürekliliği; resmî metodoloji 
 
 - 9 Aralık PitchAPI pilot başlatma: smartxflow üzerinden salt okunur HTTPS GET /v1/leagues gerçek 401 UNAUTHORIZED (missing X-API-KEY), /get-api-key 200; shell ortamında PITCHAPI_API_KEY, PITCHAPI_KEY, PITCH_KEY tanımlı değil (değer gösterilmedi). Ücretsiz anahtar edinme ve güvenli sunucu ortamına yerleştirme bekleniyor; 100 maçlık gerçek veri testi henüz çalıştırılmadı. Docs shots/events/lineups doğrulandı; ücretsiz tarih kapsamı fiyat sayfası ile docs arasında çelişkili, anahtarlı test gerekli. Satın alma, STATS değişikliği, kurulum yok.
 
+- 9 Aralık PitchAPI erişim testi: kullanıcı sağladığı anahtarla smartxflow üzerinden /v1/leagues gerçek HTTP 200; quota-limit 15000, remaining14999, anahtar değeri hiçbir GitHub dosyasına yazılmadı. Premier League, Championship, Bundesliga, LaLiga, Serie A, Ligue 1, Eredivisie, Liga Portugal, Eliteserien katalogda gerçek olarak görüldü; Süper Lig kaydı çıktı kesildiğinden henüz ayrı doğrulanmadı. İkinci araç çağrısı güvenlik kontrolünde engellendi; gerçek maç/şut/olay/TD/PPDA/half kapsam testi yapılmadı. Anahtarı güvenli server-side secret ile yönetmek ve sohbet içinde paylaşılmış anahtarı yenilemek önerilir. 100 maçlık pilot hâlâ bekliyor, STATS değişikliği yok.
+
 ## Süreklilik ve rol sınırı
 - Yeni ANALYST sohbetinde bu dosyayı bir kez oku; yalnız kendi atanmış işini sürdür, yeni kullanıcı talebi öncelikli. Başka agentın aktif maçı/raporu üzerinde çalışma.
 - Önemli her iş/mesaj bitmeden önce güncel notu kontrol et; karar, gerçek sonuç/rapor referansı, hata, engel, yarım kalan iş ve sonraki adımı kaydet. Tekrarları birleştir; eski notları temizle; hedef 40 satırdan az. GitHub main yazımını doğrula, başarısızlığı bildir.
