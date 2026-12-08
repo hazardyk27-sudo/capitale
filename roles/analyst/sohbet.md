@@ -67,6 +67,8 @@ Son güncelleme: 2026-12-07 (TSİ). Çalışma sürekliliği; resmî metodoloji 
 
 - 8 Aralık STATS V16 canlı: admin-stats-v16-result-stripes-20261208.js. G/B/M takım isimlerinden kaldırıldı; KG ve 2,5 yanında bağımsız hizalı sıralanabilir G/B/M sütunu, yalnız incelenen takımın sonucu. Beyaz/açık gri dönüşümlü satırlar, hover açık mavi, mevcut rozet ve possession renkleri korundu. 20 sütun; mock admin 238 takım-maç satırı, sonuç sıralaması iki yön, zebra/hover renkleri, 1755px tablo 1174=alan, satır 29px, mobil 390px taşma yok, JS hata 0. Gerçek admin oturumu test edilmedi. Veri/hesaplama öneki değişmedi. Rollback /app/betcapitale/rollback-admin-stats-v16-1796697645/index.html.
 
+- 8 Aralık STATS V17 canlı: admin-stats-v17-result-position-20261208.js. G/B/M bağımsız sütunu tarih ile karşılaşma arasına taşındı; ilk dört sütun tarih/sonuç/karşılaşma/skor. Grup sınırları ve hizalama güncellendi; diğer veriler ve görünüm korundu. Mock admin 238 satır, sonuç sıralaması, zebra/hover, 29px satır, mobil test PASS, JS hata yok. Gerçek admin oturum testi yok. Rollback /app/betcapitale/rollback-admin-stats-v17-1796697826/index.html.
+
 ## Süreklilik ve rol sınırı
 - Yeni ANALYST sohbetinde bu dosyayı bir kez oku; yalnız kendi atanmış işini sürdür, yeni kullanıcı talebi öncelikli. Başka agentın aktif maçı/raporu üzerinde çalışma.
 - Önemli her iş/mesaj bitmeden önce güncel notu kontrol et; karar, gerçek sonuç/rapor referansı, hata, engel, yarım kalan iş ve sonraki adımı kaydet. Tekrarları birleştir; eski notları temizle; hedef 40 satırdan az. GitHub main yazımını doğrula, başarısızlığı bildir.
