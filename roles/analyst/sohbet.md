@@ -59,6 +59,8 @@ Son güncelleme: 2026-12-07 (TSİ). Çalışma sürekliliği; resmî metodoloji 
 
 - 8 Aralık STATS V12 canlı: admin-stats-v12-selected-result-20261208.js. Her maçta yalnızca incelenen takımın adının yanında tek G/B/M rozeti; rakipte rozet yok, diğer tasarım/veriler değişmedi. Mock admin 97 filtre, 714 görünür maç satırı ve tek rozet sonucu doğrulandı, mobil taşma/JS hata yok, gerçek authsuz guard PASS. Gerçek admin oturumu test edilmedi. Rollback /app/betcapitale/rollback-admin-stats-v12-1796696624/index.html.
 
+- 8 Aralık STATS V13 canlı: admin-stats-v13-sticky-20261208.js. Maç geçmişi sütun başlığı sayfa dikey kaydırmada ekran üstünde sabit, yatay kaydırmayla senkron, tablo sonunda kalkar; sekme değişiminde temizlenir. Mock admin tarayıcı testi 1440px desktop ve 390px mobil (260px yatay kaydırma) tüm 11 başlık konum/genişlik farkı 0px, JS hata yok. Gerçek admin oturumu test edilmedi; veri ve diğer tasarım değişmedi. Rollback /app/betcapitale/rollback-admin-stats-v13-1796696741/index.html.
+
 ## Süreklilik ve rol sınırı
 - Yeni ANALYST sohbetinde bu dosyayı bir kez oku; yalnız kendi atanmış işini sürdür, yeni kullanıcı talebi öncelikli. Başka agentın aktif maçı/raporu üzerinde çalışma.
 - Önemli her iş/mesaj bitmeden önce güncel notu kontrol et; karar, gerçek sonuç/rapor referansı, hata, engel, yarım kalan iş ve sonraki adımı kaydet. Tekrarları birleştir; eski notları temizle; hedef 40 satırdan az. GitHub main yazımını doğrula, başarısızlığı bildir.
