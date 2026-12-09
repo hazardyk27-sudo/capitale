@@ -125,6 +125,8 @@ Son güncelleme: 2026-12-07 (TSİ). Çalışma sürekliliği; resmî metodoloji 
 - Skor bağlamı 297 profil, 34 üç state yeterli (her state >=90dk/3 maç); Lincoln önde 169dk xG/xGA15 .0923/.3479, eşit 727dk .2006/.1962, geride454dk .2128/.2290. Nedensellik veya pres/sahiplik çıkarımı yok. 12 maç kör video protokolü, 288 boş kayıt, iki gözlemci; görüntü ve değerlendirme yok.
 - Sıradaki öncelik: önce lig detay arşivini tamamlamak (Championship 71 eksik detay, mevcut PARTIAL ayrı), sonra el değmemiş kronolojik örneklemde bileşen testi ve hukuka uygun tam maç görüntüleriyle bağımsız değerlendirme; daha karmaşık modele veya canlı entegrasyona geçme. Mevcut deneysel motor korunur. Ayrıntı için MILESTONE son iki kayıt.
 
+- 9 Aralık 15:11 TSİ smartxflow salt okunur DB kontrolü: güncel 76 LISTED/1 REVIEW, önceki 75 LISTED/2 ACCESS_BLOCKED; 34.572 maç, 472 READY_HISTORICAL/92 PARTIAL_HISTORICAL, ayrıntı yalnız 13 organizasyonda (güncel dahil). collect_archive.py çalışan süreç görünmedi; STATS arşivine ait timer/service bulunmadı (mevcut SXF learning timer'ları ayrı). Yeni indirme/kurulum yapılmadı.
+
 ## Süreklilik ve rol sınırı
 - Yeni ANALYST sohbetinde bu dosyayı bir kez oku; yalnız kendi atanmış işini sürdür, yeni kullanıcı talebi öncelikli. Başka agentın aktif maçı/raporu üzerinde çalışma.
 - Önemli her iş/mesaj bitmeden önce güncel notu kontrol et; karar, gerçek sonuç/rapor referansı, hata, engel, yarım kalan iş ve sonraki adımı kaydet. Tekrarları birleştir; eski notları temizle; hedef 40 satırdan az. GitHub main yazımını doğrula, başarısızlığı bildir.
