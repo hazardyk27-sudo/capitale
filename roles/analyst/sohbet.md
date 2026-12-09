@@ -189,6 +189,8 @@ Son güncelleme: 2026-12-07 (TSİ). Çalışma sürekliliği; resmî metodoloji 
 
 - 10 Aralık kullanıcı kontratak verisinin kaynağı/hesabını sordu. Porto pilotunda FastBreak doğrudan maç sonu /shots situation etiketi; sağlayıcının bu etikete ilişkin kesin saniye/pas/mesafe veya kaynak etiketleme algoritması açık docs/shots ve docs/metrics'te bulunmadı. Direct attacks farklı: kendi yarı sahasında başlayan, kaleye doğru mesafenin >=%50'sini kat edip şut veya rakip ceza sahası temasıyla biten sekans; docs/metrics açıklamasında kesin süre eşiği yok. Raw zaman sıralı pas/top kazanım verisi olmadan gerçek kontratak sayısı ve şutla bitmeyen kontrataklar, sekans başına pas/süre canlı doğrulanamaz. Porto 82/89/89 üç FastBreak şutu .55 xG, üç ayrı kontratak olduğu iddia edilmez. Kaynak https://pitchapi.dev/docs/shots ve https://pitchapi.dev/docs/metrics ; model/Software değişikliği yok.
 
+- 10 Aralık PSV–Atlético Madrid (9 Aralık 2026, m_2fFtXy, 1–1) salt okunur arşiv kontrolü: READY_HISTORICAL, 24 şut (9/15) tutarlı; tek FastBreak şutu PSV Ricardo Pepi 85' gol .16 xG, Atlético 0. Maç sonu direct attacks PSV10/Atlético8, passes/seq3.35/3.69, direct speed2.11/2.31. Direkt hücum dakika/şutla bitmeyen kontratak verisi yok; sayı gerçek kontratak toplamı değildir. Model/Software değişikliği yok.
+
 ## Süreklilik ve rol sınırı
 - Yeni ANALYST sohbetinde bu dosyayı bir kez oku; yalnız kendi atanmış işini sürdür, yeni kullanıcı talebi öncelikli. Başka agentın aktif maçı/raporu üzerinde çalışma.
 - Önemli her iş/mesaj bitmeden önce güncel notu kontrol et; karar, gerçek sonuç/rapor referansı, hata, engel, yarım kalan iş ve sonraki adımı kaydet. Tekrarları birleştir; eski notları temizle; hedef 40 satırdan az. GitHub main yazımını doğrula, başarısızlığı bildir.
