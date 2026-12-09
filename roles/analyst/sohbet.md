@@ -191,6 +191,8 @@ Son güncelleme: 2026-12-07 (TSİ). Çalışma sürekliliği; resmî metodoloji 
 
 - 10 Aralık PSV–Atlético Madrid (9 Aralık 2026, m_2fFtXy, 1–1) salt okunur arşiv kontrolü: READY_HISTORICAL, 24 şut (9/15) tutarlı; tek FastBreak şutu PSV Ricardo Pepi 85' gol .16 xG, Atlético 0. Maç sonu direct attacks PSV10/Atlético8, passes/seq3.35/3.69, direct speed2.11/2.31. Direkt hücum dakika/şutla bitmeyen kontratak verisi yok; sayı gerçek kontratak toplamı değildir. Model/Software değişikliği yok.
 
+- 10 Aralık PSV–Atlético direkt hücum ayrıntısı tekrar kontrolü: advanced takım toplamı, network ilk değişikliğe kadar aggregate, advanced/players oyuncu toplamı, events gol/kart/değişiklik, shots tek şut; 18 direkt hücumun dakika/başlangıç/pas dizisi mevcut arşivden çıkmıyor. PSV/Atlético final third entries53/36, box entries8/8, progressive passes28/20, distance503.2/319.3, high turnovers16/8, recovery time17/21.6, field tilt58.9/41.1. PSV 81–82 dört şut .22 xG, 85 FastBreak gol .16; Atlético 83 iki şut .15. Şutların direkt hücum sınıfı bilinmiyor; yalnız taktik çıkarım. Salt okunur, model/Software değişmedi.
+
 ## Süreklilik ve rol sınırı
 - Yeni ANALYST sohbetinde bu dosyayı bir kez oku; yalnız kendi atanmış işini sürdür, yeni kullanıcı talebi öncelikli. Başka agentın aktif maçı/raporu üzerinde çalışma.
 - Önemli her iş/mesaj bitmeden önce güncel notu kontrol et; karar, gerçek sonuç/rapor referansı, hata, engel, yarım kalan iş ve sonraki adımı kaydet. Tekrarları birleştir; eski notları temizle; hedef 40 satırdan az. GitHub main yazımını doğrula, başarısızlığı bildir.
