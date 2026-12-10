@@ -2,7 +2,7 @@
 
 **Sorumlu:** TASARIMCI  
 **Belge amacı:** CAPITALE tasarımcısının sohbetler arası kalıcı belleği; yapılan bütün bilinen tasarım işleri, sürümler, onaylar, uygulanmış değişiklikler, doğrulamalar, yedekler ve sıradaki görevler.  
-**Son güncelleme:** 10 Aralık 2026 · Stats V15 kompakt takım profili üst alanı canlı.
+**Son güncelleme:** 10 Aralık 2026 · Stats V16 gerçek ev/deplasman sırası canlı.
 **Rol ve çalışma kuralları:** [tasarımcı.md](tasarımcı.md)  
 **Anayasa:** [AGENTS.md](AGENTS.md) · [MILESTONE.md](MILESTONE.md)
 
@@ -763,3 +763,10 @@ Her yeni işten sonra bu belgenin **1. bölümündeki güncel durumu** yenile ve
 - Kullanıcı takım seçimi, dönem/saha, özet ve müsabaka filtrelerinin dağınık görünümünü düzenlemeyi istedi. Takım Profili üst alanı tek kompakt panelde birleştirildi. Armalı takım seçimi başlıkta, dönem/saha/müsabaka filtreleri etiketli gruplar halinde aynı alanda; özet 4 bölmeli tek şerit, G/B/M renkli. Müsabaka filtresi hesaplamaları eskisi gibi etkiler, çoklu seçim korunur. Maç performansı başlığında görünüm ve sıralama birlikte; tekrar eden özet kaldırıldı. Tablo, İY, detay, metrikler ve siyah tema korunur. Takım İstatistikleri ortak profil bileşeni de yeni düzeni kullanır.
 - Canlı asset /assets/admin-stats-terminal-v41-designer-v15-3fc85614b97ffba4.js. Yedek /opt/capitale-stats-v2/designer-layout-v15-20261210/index.before.html ve terminal.before.js. Patch deployments/betcapitale/stats-designer-layout-v15-20261210.patch, commit a452be60b6138476afcee71950198db696863e44.
 - Staging/live QA: PROFILE_LAYOUT (250px, 3 filtre, 2 takım, 4 özet), PROFILE_CONTROLS_PASS (takım ve dönem geçişi), IY_POSITION_PASS, ALL_VISIBLE_PASS; gerçek salt okunur arşiv ve sekiz ekran genişliği. Test tarayıcısında admin/software yanıtları taklit edildi. Backend SHA-256 11cf1a8566bb48f56c7c92b4a228eea7bb01acbe711f035f8356db7dfb3285bc aynı. Yalnız frontend değişti.
+
+
+### 10 Aralık 2026 — Stats V16 ev/deplasman sıralaması
+
+- Kullanıcı incelenen takımın bütün maçlarda üstte gösterilmesini reddetti. Sl12History artık ev sahibini üstte ve deplasmanı altta gösterir. Tam maç/İY skorları ve tüm çift taraflı metrikler aynı sırada, seçili takım kalın beyaz/rakip gri. Tek taraflı gelişmiş metrikler seçili takımın satırında, rakip değer yoksa —; KG ve 2,5 gol maç düzeyinde kalır. Sıralama ve G/B/M hesabı seçili takım perspektifini korur. Açıklamalar güncellendi. V15 filtreleri ve tasarımı korunur.
+- Canlı asset /assets/admin-stats-terminal-v41-designer-v16-7d60bcfe3f8c2d54.js. Yedek /opt/capitale-stats-v2/designer-layout-v16-20261210/index.before.html ve terminal.before.js. Patch deployments/betcapitale/stats-designer-layout-v16-20261210.patch, commit 1ad42eff393c1be19b67237cf3d5c2d9020fce48.
+- Staging/live QA: gerçek arşivden Anderlecht 3 iç saha ve 7 deplasman maçında takım adları, skorlar, vurgu ve metrik sıralaması doğrulandı; iç/deplasman İY skor/metrik kontrolleri, profil filtreleri ve 320–1920px taşmasız görünüm PASS. Test tarayıcısında admin/software yanıtları taklit edildi, gerçek salt okunur arşiv kullanıldı. Backend SHA-256 11cf1a8566bb48f56c7c92b4a228eea7bb01acbe711f035f8356db7dfb3285bc aynı. Yalnız frontend değişti.
