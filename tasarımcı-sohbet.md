@@ -2,7 +2,7 @@
 
 **Sorumlu:** TASARIMCI  
 **Belge amacı:** CAPITALE tasarımcısının sohbetler arası kalıcı belleği; yapılan bütün bilinen tasarım işleri, sürümler, onaylar, uygulanmış değişiklikler, doğrulamalar, yedekler ve sıradaki görevler.  
-**Son güncelleme:** 10 Aralık 2026 · Stats V21 sade tam metrik tablosu canlı.
+**Son güncelleme:** 10 Aralık 2026 · Stats V22 görsel metrik karşılaştırması canlı.
 **Rol ve çalışma kuralları:** [tasarımcı.md](tasarımcı.md)  
 **Anayasa:** [AGENTS.md](AGENTS.md) · [MILESTONE.md](MILESTONE.md)
 
@@ -806,3 +806,10 @@ Her yeni işten sonra bu belgenin **1. bölümündeki güncel durumu** yenile ve
 - Yayın öncesi eşzamanlı BSD Game V36 değişikliği tespit edildi; koruyucu doğrulama ilk yayını durdurdu. Yalnız profil bileşeni ve stil bölümü güncel kaynağa yeniden uygulandı, BSD V36 korunarak test ve yayın yapıldı.
 - Canlı asset /assets/admin-stats-terminal-v41-designer-v21-73870e4c951880b6.js. Yedek /opt/capitale-stats-v2/designer-layout-v21-20261210/index.before.html ve terminal.before.js. Patch deployments/betcapitale/stats-designer-layout-v21-20261210.patch, commit dfddb4a597194c6218611e7533ccac719a9d0ac8.
 - Staging/live QA: TEAM_RIVAL_VALUES_PASS, COLUMN_SORT_PASS her iki taraf ve yön, HALF_PASS, GROUPS_PASS 30 metrik, MOBILE_SORT_PASS, ALL_PASS. Altı genişlikte taşma kontrolü, gerçek salt okunur arşiv ve testte taklit admin yanıtları. Backend SHA-256 11cf1a8566bb48f56c7c92b4a228eea7bb01acbe711f035f8356db7dfb3285bc aynı.
+
+
+### 10 Aralık 2026 — Stats V22 görsel karşılaştırma ve metrik önceliği
+
+- Kullanıcı V21'de istatistikleri bir bakışta anlayamadığını, önemli değerlerin ayırt edilmediğini belirtti; diğer Stats sitelerini araştırıp düzenlemeyi istedi. FotMob Top Stats (https://www.fotmob.com/matches/manchester-city-vs-paris-saint-germain/2rqiev), Flashscore TOP Stats ve kategoriler (https://www.flashscore.com/news/more-data-to-help-you-read-the-game-flashscore-s-football-stats-get-a-facelift/42Kj2YYI/), Sofascore görsel oyun akışı (https://www.sofascore.com/news/understanding-football-match-stats-how-attack-momentum-and-big-chances-impact-performance), FBref yüzdelik kıyaslama (https://fbref.com/en/about/scouting-reports-explained) incelendi. CAPITALE varsayılan Öne çıkanlar görünümünde 7 metrik (xG, şut, isabet, CS teması, topa sahip olma, field tilt, PPDA); diğer 16 temel ve 14 gelişmiş metrik ayrı iki seçenekle korunur. Bir maç bir satır; iki sayı sabit Takım/Rakip perspektifinde. Çubuklar her maçta iki ölçüm toplamındaki payı gösterir, lig normu veya model ratingi değildir. İncelenen takım turkuaz, rakip bakır, yüksek değer vurgulu; PPDA için düşük değer vurgulu ve açıklamalı, kalite iddiası yok. Eksik veya iki sıfır değerinde çubuk boş. Özet: xG/field tilt daha yüksek ve PPDA daha düşük maç sayıları, her birinde yalnız iki tarafı ölçülen maç paydası. Başlıkla takım/rakip iki yönlü sıralama, İY, detay, tüm filtreler ve mevcut BSD V36 korunur. Dar ekranlarda metrikler alt satırlara yerleşir, uzun adlar kısaltılabilir. Lig ortalaması, bileşik performans puanı veya canlı momentum tahmini eklenmedi.
+- Canlı asset /assets/admin-stats-terminal-v41-designer-v22-1639b5e9ad9f7174.js. Yedek /opt/capitale-stats-v2/designer-layout-v22-20261210/index.before.html ve terminal.before.js. Patch deployments/betcapitale/stats-designer-layout-v22-20261210.patch, commit 68421e21732acc6729eab413daa55857ca827072.
+- Staging/live QA PASS: VISUAL_COMPARE_PASS (Antwerp maçında xG payı %88,8268, Anderlecht son 10: 7/10 xG, 8/10 field tilt, 7/10 düşük PPDA), TEAM_RIVAL_VALUES_PASS, COLUMN_SORT_PASS her iki yön ve taraf, HALF_PASS, GROUPS_PASS 30 metrik, MOBILE_SORT_PASS, ALL_PASS. 320–1920px altı ekran genişliğinde taşma kontrolü, gerçek salt okunur arşiv, tarayıcı testinde admin/software yanıtları taklit edildi. Backend SHA-256 11cf1a8566bb48f56c7c92b4a228eea7bb01acbe711f035f8356db7dfb3285bc aynı.
