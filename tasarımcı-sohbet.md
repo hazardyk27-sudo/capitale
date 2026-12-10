@@ -2,7 +2,7 @@
 
 **Sorumlu:** TASARIMCI  
 **Belge amacı:** CAPITALE tasarımcısının sohbetler arası kalıcı belleği; yapılan bütün bilinen tasarım işleri, sürümler, onaylar, uygulanmış değişiklikler, doğrulamalar, yedekler ve sıradaki görevler.  
-**Son güncelleme:** 10 Aralık 2026 · Stats V9 İY ve geçmiş maç detayları canlı; backend değişmedi.
+**Son güncelleme:** 10 Aralık 2026 · Eski Stats görünümü ayrı bağlantıda, V9 korunuyor.
 **Rol ve çalışma kuralları:** [tasarımcı.md](tasarımcı.md)  
 **Anayasa:** [AGENTS.md](AGENTS.md) · [MILESTONE.md](MILESTONE.md)
 
@@ -714,3 +714,10 @@ Her yeni işten sonra bu belgenin **1. bölümündeki güncel durumu** yenile ve
 - Kullanıcı Takım Profili İY butonunun çalışmadığını ve önceki tasarımdaki geçmiş maç ayrıntılarının geri gelmesini istedi. Kronolojik maç tablosunda her maçın son sütununa bağımsız İY aç/kapat düğmesi eklendi; kaynakta doğrulanan ilk yarı skor ve ölçümleri doğrudan aynı maçın altında, seçili metrik grubuna göre gösterilir. Kaynakta olmayan ölçümler —; tam maçtan ilk yarı tahmini yapılmaz. Rakip adına tıklamak eski TermModal detay ekranını açar (istatistik, oyun analizi, şut haritası, periyotlar, kadro). Takım İstatistikleri ortak profili de aynı işlevi kullanır. Siyah tasarım, mevcut metrikler, dönem/saha filtreleri ve son BSD entegrasyonu korunmuştur.
 - Yalnız Stats frontend terminal.js ve importmap hedefi değişti. Canlı asset /assets/admin-stats-terminal-v41-designer-v9-b85e9cc5d4e8d21b.js. Önceki BSD v1 asset /assets/admin-stats-terminal-v41-bsd-v1-ec221728c2d3ba24.js. Geri dönüş yedekleri /opt/capitale-stats-v2/designer-layout-v9-20261210/index.before.html ve terminal.before.js. Patch [deployments/betcapitale/stats-designer-layout-v9-20261210.patch](deployments/betcapitale/stats-designer-layout-v9-20261210.patch), commit 821e05baae8db5a385f1dd7c2ba4a10507587ab0.
 - QA staging/live PASS: İY satırı doğru maç ID'si ve gerçek arşiv yarı değerleriyle açıldı, kapanması doğrulandı. Eski detayın beş sekmesi, şut haritası ve mobil modal genişliği doğrulandı; kronoloji/filtreler ve diğer paneller PASS, yetkisiz gate PASS. Test tarayıcısında auth/software yanıtları taklit edildi; arşiv gerçek salt okunur yanıtları kullanıldı. BSD regresyon testi staging/live PASS, 36 eşleşme. Backend SHA-256 11cf1a8566bb48f56c7c92b4a228eea7bb01acbe711f035f8356db7dfb3285bc değişmedi.
+
+
+### 10 Aralık 2026 — Stats eski tasarım bağlantısı
+
+- Kullanıcı eski sayfanın bağlantısını istedi. Mevcut TermTerminal bileşeni `https://betcapitale.com/admin/stats?view=legacy` adresinde tekrar erişilebilir; normal `/admin/stats` adresi V9 tasarımını göstermeye devam eder. Eski arayüz mevcut arşiv kaynaklarıyla çalışır, tarihsel veri dondurulmuş bir kopya değildir.
+- Yalnız frontend export seçici ve Stats importmap hedefi değişti. Asset `/assets/admin-stats-terminal-v41-legacy-view-8f66deed34af32d8.js`. Yedekler `/opt/capitale-stats-v2/designer-legacy-view-20261210/index.before.html` ve `terminal.before.js`. Backend değiştirilmedi.
+- Staging ve canlı tarayıcıda her iki görünüm ve gerçek yetkisiz erişim engeli doğrulandı. Test tarayıcısında admin/software yanıtları taklit edildi, gerçek salt okunur arşiv kullanıldı.
