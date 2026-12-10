@@ -1,0 +1,182 @@
+--- a/terminal.js
++++ b/terminal.js
+@@ -808,15 +808,19 @@
+  const nav=[["leagues","Lig İstatistikleri"],["teams","Takım İstatistikleri"],["players","Oyuncu İstatistikleri"],["coaches","TD İstatistikleri"]];
+  const tabs=[["form","Form"],["profile","Takım Profili"],["compare","Karşılaştırma"],["squad","Kadro"],["live","Canlı"],["standings","Lig Sıralaması"]];
+  function crest(name,size){return h(TermCrest,{name,logos,size})}
++ function formResult(g){const hs=g.homeScore,as=g.awayScore;if(!Number.isFinite(hs)||!Number.isFinite(as)||!["H","A"].includes(g.venue))return "—";const own=g.venue==="H"?hs:as,opp=g.venue==="H"?as:hs;return own>opp?"G":own===opp?"B":"M"}
++ function emptyPanel(label){return h("section",{className:"sl-blank","aria-label":label},h("div",{className:"sl-placeholder-card"},h("span",{className:"sl-placeholder-icon","aria-hidden":true},"▥"),h("h2",null,label),h("p",null,"Bu bölümün tasarımı henüz tamamlanmadı.")))}
+  function lastTen(name,data){
+   const games=(data?.games||[]).slice().sort((a,b)=>String(b.kickoffUTC||b.date).localeCompare(String(a.kickoffUTC||a.date))||String(b.id).localeCompare(String(a.id))).slice(0,10);
++  const results=games.map(formResult),valid=results.filter(r=>r!=="—"),count=r=>valid.filter(x=>x===r).length;
+   return h("section",{className:"sl-form-team"},h("div",{className:"sl-form-heading"},crest(name,25),h("h3",null,name)),
++   h("div",{className:"sl-form-summary"},h("span",{className:"sl-form-count"},valid.length?count("G")+" G · "+count("B")+" B · "+count("M")+" M":"Sonuç kaydı yok"),h("div",{className:"sl-form-strip","aria-label":"Son maç sonuçları, en güncel ilk"},...games.map((g,i)=>h("span",{key:g.id,className:"sl-result sl-"+results[i],title:dateTR(g.date)+" · "+g.home+" – "+g.away},results[i])))),
+    h("div",{className:"sl-table-wrap"},h("table",{className:"sl-table"},h("thead",null,h("tr",null,...["Lig","Tarih","Maç","Skor","G/B/M"].map(x=>h("th",{key:x,scope:"col"},x)))),
+-   h("tbody",null,...games.map(g=>{const hs=g.homeScore,as=g.awayScore,scored=Number.isFinite(hs)&&Number.isFinite(as);const own=g.venue==="H"?hs:as,opp=g.venue==="H"?as:hs;const result=scored?(own>opp?"G":own===opp?"B":"M"):"—";
+-   return h("tr",{key:g.id},h("td",{title:g.competitionName||g.league||""},g.competitionName||g.league||g.competition||"—"),h("td",null,dateTR(g.date)),h("td",{className:"sl-game"},h("span",null,crest(g.home,15),g.home),h("span",null,crest(g.away,15),g.away)),h("td",{className:"sl-score"},scored?hs+"–"+as:"—"),h("td",null,h("span",{className:"sl-result sl-"+result},result))) }),
++   h("tbody",null,...games.map(g=>{const hs=g.homeScore,as=g.awayScore,scored=Number.isFinite(hs)&&Number.isFinite(as);const result=formResult(g);
++   return h("tr",{key:g.id},h("td",{title:g.competitionName||g.league||""},g.competitionName||g.league||g.competition||"—"),h("td",null,dateTR(g.date)),h("td",{className:"sl-game"},h("span",null,crest(g.home,15),g.home),h("span",null,crest(g.away,15),g.away)),h("td",{className:"sl-score"},h("span",{className:"sl-score-pill"},scored?hs+"–"+as:"—")),h("td",null,h("span",{className:"sl-result sl-"+result},result))) }),
+    !games.length&&h("tr",null,h("td",{colSpan:5,className:"sl-empty",role:"status"},useArchive&&!archive.data&&!archive.error?"Yükleniyor…":archive.error?"Arşiv verisi alınamadı.":"Maç kaydı bulunamadı."))))));
+  }
+- return h("div",{id:"cap-stats",className:"sl-root"},h("style",null,STATS_LAYOUT_V1_CSS),auth!=="ok"?h("main",{className:"sl-auth"},h("h2",null,auth==="loading"?"Yetki kontrol ediliyor":auth==="denied"?"Yönetici yetkisi gerekli":"Yetki doğrulanamadı"),h(Link,{href:"/admin"},"Yönetim paneli")):
++ return h("div",{id:"cap-stats",className:"sl-root"},h("style",null,STATS_LAYOUT_V1_CSS+STATS_LAYOUT_V2_CSS),auth!=="ok"?h("main",{className:"sl-auth"},h("h2",null,auth==="loading"?"Yetki kontrol ediliyor":auth==="denied"?"Yönetici yetkisi gerekli":"Yetki doğrulanamadı"),h(Link,{href:"/admin"},"Yönetim paneli")):
+  h(React.Fragment,null,
+  h("header",{className:"sl-top"},h("button",{type:"button",className:"sl-brand",onClick:()=>{setSection("matches");setTab("form")},"aria-label":"CAPITALE Stats ana ekranı"},h("img",{src:"/capitale-premium-symbol.svg",alt:"",width:28,height:28}),h("div",null,h("strong",null,"CAPITALE"),h("small",null,"STATS"))),
+  h("nav",{className:"sl-nav","aria-label":"İstatistik bölümleri"},...nav.map(([k,n])=>h("button",{key:k,type:"button","aria-pressed":section===k,onClick:()=>setSection(k)},n))),h(Link,{href:"/admin",className:"sl-back"},"Yönetim")),
+@@ -824,11 +828,11 @@
+  h("aside",{className:"sl-sidebar"},
+  h("div",{className:"sl-side-head"},h("h2",null,date===termToday()?"Günün Maçları":"Maçlar"),h("select",{"aria-label":"Maç tarihi",value:date,onChange:e=>{setDate(e.target.value);setSelected(null);setOpen({});setSection("matches");setTab("form")}},...dates.map(d=>h("option",{key:d,value:d},dateTR(d)))),h("input",{type:"search",value:query,onChange:e=>setQuery(e.target.value),placeholder:"Maç veya takım ara","aria-label":"Maç ara"})),
+  h("div",{className:"sl-list"},...[...groups.entries()].map(([lg,ms])=>{const id=date+"|"+lg,expanded=open[id]??(!!query||ms.some(f=>f.key===fixture?.key));return h("section",{className:"sl-league",key:lg},h("button",{type:"button",className:"sl-league-toggle","aria-expanded":expanded,onClick:()=>setOpen(o=>({...o,[id]:!expanded}))},h("span",{className:"sl-chevron","aria-hidden":true},expanded?"⌄":"›"),h("span",null,lg),h("small",null,ms.length)),expanded&&h("div",null,...ms.map(f=>h("button",{type:"button",className:"sl-fixture","aria-pressed":section==="matches"&&f.key===fixture?.key,key:f.key,onClick:()=>select(f)},h("div",{className:"sl-fixture-teams"},h("span",null,crest(f.home,17),f.home),h("span",null,crest(f.away,17),f.away)),h("span",{className:"sl-fixture-time"},f.status==="finished"?"MS":f.status==="started"?"CANLI":termTime(f)||"—")))))}),!shown.length&&h("p",{className:"sl-empty"},"Maç bulunamadı."))),
+- h("main",{className:"sl-main"},section!=="matches"?h("section",{className:"sl-blank"},h("h2",null,nav.find(([k])=>k===section)?.[1])):fixture?h(React.Fragment,null,
++ h("main",{className:"sl-main"},section!=="matches"?emptyPanel(nav.find(([k])=>k===section)?.[1]):fixture?h(React.Fragment,null,
+  h("section",{className:"sl-match-head"},h("div",{className:"sl-match-meta"},h("span",null,termLeagueLabel(fixture)),h("span",null,dateTR(fixture.date)),h("span",null,(termTime(fixture)||"—")+(termTime(fixture)?" CET":""))),
+- h("div",{className:"sl-match-teams"},h("div",{className:"sl-home"},crest(fixture.home,45),h("strong",null,fixture.home)),h("div",{className:"sl-match-status"},h("b",null,Number.isFinite(fixture.homeScore)&&Number.isFinite(fixture.awayScore)?fixture.homeScore+" – "+fixture.awayScore:"–"),h("small",null,status(fixture))),h("div",{className:"sl-away"},h("strong",null,fixture.away),crest(fixture.away,45)))),
++ h("div",{className:"sl-match-teams"},h("div",{className:"sl-home"},crest(fixture.home,45),h("strong",null,fixture.home)),h("div",{className:"sl-match-status","data-status":status(fixture)==="Canlı"?"live":"other"},h("b",null,Number.isFinite(fixture.homeScore)&&Number.isFinite(fixture.awayScore)?fixture.homeScore+" – "+fixture.awayScore:"–"),h("small",null,status(fixture))),h("div",{className:"sl-away"},h("strong",null,fixture.away),crest(fixture.away,45)))),
+  h("nav",{className:"sl-tabs","aria-label":"Maç bölümleri"},...tabs.map(([k,n])=>h("button",{key:k,type:"button","aria-pressed":tab===k,onClick:()=>setTab(k)},n))),
+- tab==="form"?h("section",{className:"sl-form"},h("div",{className:"sl-section-title"},h("h2",null,"Son 10 Maç")),h("div",{className:"sl-form-grid"},lastTen(fixture.home,hd),lastTen(fixture.away,ad))):h("section",{className:"sl-blank","aria-label":tabs.find(([k])=>k===tab)?.[1]})):h("section",{className:"sl-blank"},h("h2",null,"Maç seçin"))))));
++ tab==="form"?h("section",{className:"sl-form"},h("div",{className:"sl-section-title"},h("h2",null,"Son 10 Maç"),h("span",null,"G: Galibiyet · B: Beraberlik · M: Mağlubiyet")),h("div",{className:"sl-form-grid"},lastTen(fixture.home,hd),lastTen(fixture.away,ad))):emptyPanel(tabs.find(([k])=>k===tab)?.[1])):emptyPanel("Maç seçin")))));
+ }
+ const STATS_LAYOUT_V1_CSS=`
+ #cap-stats.sl-root{--bg:#171a1f;--panel:#1d2025;--line:#343a43;--muted:#9da8b7;--text:#e6ebf1;--accent:#e8771f;min-height:100vh;background:var(--bg);color:var(--text);font:13px/1.45 Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}
+@@ -903,4 +907,141 @@
+ @media(max-width:760px){#cap-stats .sl-top{position:relative;grid-template-columns:1fr}#cap-stats .sl-brand{border:0;border-bottom:1px solid var(--line)}#cap-stats .sl-nav button{padding:11px 14px}#cap-stats .sl-shell{display:block}#cap-stats .sl-sidebar{position:relative;top:0;max-height:310px;border-right:0;border-bottom:1px solid var(--line)}#cap-stats .sl-side-head{grid-template-columns:1fr 130px;padding:10px 12px;align-items:center}#cap-stats .sl-side-head h2{margin:0}#cap-stats .sl-side-head input{grid-column:1/-1}#cap-stats .sl-match-head{padding:14px 12px 18px}#cap-stats .sl-match-teams{gap:7px;grid-template-columns:minmax(0,1fr) 65px minmax(0,1fr)}#cap-stats .sl-home,#cap-stats .sl-away{font-size:13px;gap:6px}#cap-stats .sl-home img,#cap-stats .sl-away img{width:30px;height:30px}#cap-stats .sl-match-status b{font-size:20px}#cap-stats .sl-tabs button{padding:11px 14px}#cap-stats .sl-form-grid{grid-template-columns:1fr;gap:22px}#cap-stats .sl-table{min-width:0}#cap-stats .sl-form{padding:18px 12px}}
+ `;
+ 
++const STATS_LAYOUT_V2_CSS=`
++/* V2 — layered graphite / midnight navy, machined controls, restrained copper light. */
++#cap-stats.sl-root{
++ --bg:#101620;--panel:#1c2531;--line:#344254;--muted:#a5b4c5;--text:#eff3f9;--accent:#ee9854;
++ --rim:inset 0 1px 0 #ffffff0b;--lift:0 12px 28px #03070e48,0 2px 5px #0005;
++ background:radial-gradient(ellipse at 76% 8%,#263649 0,transparent 43%),radial-gradient(ellipse at 2% 80%,#202a39 0,transparent 38%),linear-gradient(145deg,#131b27,#10151e 68%,#171f2b);
++ letter-spacing:.05px;color-scheme:dark;
++}
++#cap-stats .sl-top{
++ grid-template-columns:264px minmax(0,1fr) auto;min-height:76px;padding:0 16px 0 0;
++ background:linear-gradient(180deg,#2a3442,#1b2430 78%,#161d28);
++ border-color:#405064;box-shadow:0 5px 22px #0007,inset 0 1px #ffffff12;
++}
++#cap-stats .sl-brand{padding:14px 21px;border-right:1px solid #ffffff0e;gap:13px}
++#cap-stats .sl-brand img{width:32px;height:32px;filter:drop-shadow(0 3px 7px #e8771f44)}
++#cap-stats .sl-brand strong{letter-spacing:1.4px;font-size:23px;text-shadow:0 2px 5px #0008}
++#cap-stats .sl-brand small{color:#efad77;letter-spacing:3.5px;font-weight:700}
++#cap-stats .sl-nav{align-items:center;gap:8px;padding:8px 14px}
++#cap-stats .sl-nav button,#cap-stats .sl-tabs button{
++ position:relative;border:1px solid #465466;border-bottom:2px solid #141b24;border-radius:8px;padding:11px 15px;
++ color:#c4d0dd;background:linear-gradient(180deg,#354355,#253141 58%,#202a37);
++ box-shadow:inset 0 1px 0 #ffffff16,0 3px 0 #111821,0 5px 9px #0005;
++ transition:background .16s ease,box-shadow .16s ease,transform .16s ease;color-scheme:dark;
++}
++#cap-stats .sl-nav button:hover,#cap-stats .sl-tabs button:hover{background:linear-gradient(180deg,#43546a,#2d3a4b);color:#fff;transform:translateY(-1px)}
++#cap-stats .sl-nav button:active,#cap-stats .sl-tabs button:active{transform:translateY(2px);box-shadow:inset 0 2px 5px #0006}
++#cap-stats .sl-nav button[aria-pressed=true],#cap-stats .sl-tabs button[aria-pressed=true]{
++ color:#ffe4cb;border-color:#ca854e;border-bottom-color:#6e3d21;
++ background:linear-gradient(180deg,#765136,#49382e 65%,#3a302b);
++ box-shadow:inset 0 1px 0 #ffcda249,inset 0 -2px 0 #ee9854,0 3px 0 #201910,0 5px 12px #0005,0 0 14px #e8771f14;
++}
++#cap-stats .sl-back{align-self:center;border:1px solid #405064;border-radius:7px;padding:9px 14px;background:linear-gradient(#303d4d,#222d3a);box-shadow:inset 0 1px #ffffff12,0 3px 7px #0004;white-space:nowrap}
++#cap-stats .sl-shell{grid-template-columns:264px minmax(0,1fr);min-height:calc(100vh - 76px);padding:15px;gap:16px}
++#cap-stats .sl-sidebar{top:91px;max-height:calc(100vh - 106px);border:1px solid #37475a;border-radius:12px;overflow:hidden;
++ background:linear-gradient(145deg,#293645,#1b2532 58%,#17212d);box-shadow:var(--lift),var(--rim)}
++#cap-stats .sl-side-head{background:linear-gradient(180deg,#313e4f,#222d3b);padding:16px 13px 14px;border-color:#3b4a5c;gap:10px;box-shadow:0 3px 9px #0003}
++#cap-stats .sl-side-head h2{font-size:16px;letter-spacing:.15px}
++#cap-stats .sl-side-head h2:before{content:"";display:inline-block;width:3px;height:15px;background:linear-gradient(#ffbe89,#ce7331);border-radius:2px;margin-right:9px;vertical-align:-2px;box-shadow:0 0 10px #e8771f40}
++#cap-stats .sl-side-head select,#cap-stats .sl-side-head input{background:linear-gradient(180deg,#121a24,#1e2936);border:1px solid #435368;border-radius:7px;padding:10px 11px;box-shadow:inset 0 2px 6px #0005,0 1px #ffffff09}
++#cap-stats .sl-side-head input::placeholder{color:#9eacbd}
++#cap-stats .sl-list{padding:10px 8px;scrollbar-color:#52637a #18212d}
++#cap-stats .sl-league{margin:0 0 8px;border:1px solid #3a4a5c;border-radius:8px;background:#192431;overflow:hidden;box-shadow:0 3px 6px #0003}
++#cap-stats .sl-league-toggle{background:linear-gradient(180deg,#334153,#283544 70%,#222e3c);border-bottom:1px solid #151e29;padding:12px 9px;box-shadow:inset 0 1px #ffffff13;transition:background .16s}
++#cap-stats .sl-league-toggle:hover{background:linear-gradient(#405169,#2f4052)}
++#cap-stats .sl-league-toggle[aria-expanded=true]{box-shadow:inset 3px 0 #ef9854,inset 0 1px #ffffff1c;background:linear-gradient(180deg,#3e4956,#2b3847)}
++#cap-stats .sl-league-toggle small{padding:2px 6px;background:#131b26;border:1px solid #435268;border-radius:5px;box-shadow:inset 0 1px 3px #0005}
++#cap-stats .sl-league-toggle[aria-expanded=true] .sl-chevron{color:#ffb785}
++#cap-stats .sl-fixture{width:calc(100% - 10px);margin:5px;border:1px solid #304054;border-radius:6px;min-height:56px;padding:9px 8px;
++ background:linear-gradient(180deg,#263344,#1f2a37);box-shadow:inset 0 1px #ffffff09,0 2px 4px #0003;transition:transform .15s,background .15s,border-color .15s}
++#cap-stats .sl-fixture:hover{background:linear-gradient(#344457,#273647);transform:translateY(-1px)}
++#cap-stats .sl-fixture[aria-pressed=true]{background:linear-gradient(110deg,#524032,#334353 63%,#273544);border-color:#b77f53;box-shadow:inset 3px 0 #ee9854,inset 0 1px #ffffff19,0 3px 8px #0004}
++#cap-stats .sl-fixture-time{font-size:10px;letter-spacing:.4px}
++#cap-stats .sl-main{min-height:calc(100vh - 106px);display:flex;flex-direction:column;gap:14px}
++#cap-stats .sl-match-head{position:relative;isolation:isolate;overflow:hidden;min-height:188px;border:1px solid #45566d;border-radius:13px;padding:22px 28px 27px;
++ background:radial-gradient(ellipse at 12% 72%,#4b536340,transparent 40%),radial-gradient(ellipse at 92% 65%,#4465894f,transparent 45%),linear-gradient(115deg,#2c394a,#1a2636 50%,#29394d);
++ box-shadow:var(--lift),inset 0 1px #ffffff19,inset 0 -1px #060a10aa}
++#cap-stats .sl-match-head:before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;opacity:.36;background:linear-gradient(120deg,transparent 35%,#ffffff09 35.2%,transparent 52%),repeating-linear-gradient(90deg,transparent 0,transparent 44px,#c7dfff0c 45px),repeating-linear-gradient(0deg,transparent 0,transparent 44px,#c7dfff0c 45px);mask-image:linear-gradient(0deg,#000,transparent)}
++#cap-stats .sl-match-head:after{content:"";position:absolute;top:0;left:18%;right:18%;height:1px;background:linear-gradient(90deg,transparent,#e2b98f88,transparent)}
++#cap-stats .sl-match-meta{margin-bottom:24px;gap:7px;font-size:11px}
++#cap-stats .sl-match-meta span{border:1px solid #52647c;border-radius:6px;padding:5px 10px;background:#101a27a6;box-shadow:inset 0 1px 0 #ffffff08;color:#c4d1df}
++#cap-stats .sl-match-meta span+span:before{content:none;margin:0}
++#cap-stats .sl-match-teams{grid-template-columns:minmax(0,1fr) 112px minmax(0,1fr);gap:18px}
++#cap-stats .sl-home,#cap-stats .sl-away{font-size:20px;gap:15px;text-shadow:0 2px 7px #0008}
++#cap-stats .sl-home>.cs-crest,#cap-stats .sl-away>.cs-crest,#cap-stats .sl-home>.cs-placeholder,#cap-stats .sl-away>.cs-placeholder{width:67px!important;height:67px!important;padding:10px;object-fit:contain;background:radial-gradient(circle at 50% 10%,#52657c,#233144 70%);border:1px solid #64768b;border-radius:16px;box-shadow:inset 0 1px 1px #ffffff23,0 6px 0 #121b27,0 9px 19px #0007}
++#cap-stats .sl-match-status{min-height:76px;padding:11px 5px;border:1px solid #495b71;border-radius:10px;background:linear-gradient(#131d2b,#212e3e);box-shadow:inset 0 3px 10px #0006,0 1px 0 #ffffff15}
++#cap-stats .sl-match-status b{font-size:28px;font-variant-numeric:tabular-nums;color:#fff}
++#cap-stats .sl-match-status small{font-size:10px;color:#d2deec;letter-spacing:.7px;text-transform:uppercase}
++#cap-stats .sl-match-status[data-status=live] small{color:#92e2b4}
++#cap-stats .sl-tabs{gap:9px;padding:11px 12px 14px;background:linear-gradient(180deg,#222f3f,#182331);border:1px solid #35465b;border-radius:11px;box-shadow:0 5px 15px #0004,var(--rim)}
++#cap-stats .sl-tabs button{flex:1 0 auto;padding:12px 16px;font-size:12px}
++#cap-stats .sl-form{padding:0}
++#cap-stats .sl-section-title{justify-content:space-between;gap:10px;padding:6px 4px 14px}
++#cap-stats .sl-section-title h2{font-size:18px;letter-spacing:.2px}
++#cap-stats .sl-section-title span{font-size:11px;color:var(--muted)}
++#cap-stats .sl-form-grid{gap:16px}
++#cap-stats .sl-form-team{border:1px solid #405169;border-radius:12px;overflow:hidden;background:linear-gradient(155deg,#273545,#1b2735 60%,#18222e);box-shadow:var(--lift),var(--rim)}
++#cap-stats .sl-form-heading{padding:15px 14px 12px;margin:0;background:linear-gradient(180deg,#354356,#293747);border-bottom:1px solid #46566c}
++#cap-stats .sl-form-heading h3{font-size:15px;text-shadow:0 1px #0007}
++#cap-stats .sl-form-heading>.cs-crest,#cap-stats .sl-form-heading>.cs-placeholder{width:34px!important;height:34px!important;padding:5px;border-radius:8px;border:1px solid #526278;background:#1c2939;box-shadow:inset 0 1px #ffffff15,0 2px 4px #0004}
++#cap-stats .sl-form-summary{padding:12px 13px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;background:#17223055;border-bottom:1px solid #405169}
++#cap-stats .sl-form-count{font-size:11px;color:#b4c1d0}
++#cap-stats .sl-form-strip{display:flex;gap:4px}
++#cap-stats .sl-form-strip .sl-result{width:22px;height:22px;font-size:10px}
++#cap-stats .sl-table-wrap{border-top:0;scrollbar-color:#52637a #1a2635}
++#cap-stats .sl-table th{background:linear-gradient(#303f50,#263444);color:#bdcada;padding:10px 7px;box-shadow:inset 0 1px #ffffff08,inset 0 -1px #526176;font-size:10px;letter-spacing:.2px}
++#cap-stats .sl-table td{padding:10px 7px;border-color:#ffffff0c;font-size:11px}
++#cap-stats .sl-table tbody tr:nth-child(even){background:#ffffff04}
++#cap-stats .sl-table tbody tr:hover{background:#89a9d017}
++#cap-stats .sl-table th:nth-child(1){width:22%}#cap-stats .sl-table th:nth-child(2){width:18%}#cap-stats .sl-table th:nth-child(3){width:37%}#cap-stats .sl-table th:nth-child(4){width:13%}#cap-stats .sl-table th:nth-child(5){width:10%}
++#cap-stats .sl-score-pill{display:inline-flex;align-items:center;justify-content:center;min-width:34px;min-height:24px;padding:2px 5px;border:1px solid #47596f;border-radius:6px;background:linear-gradient(#17212d,#27384a);box-shadow:inset 0 2px 4px #0006,0 1px #ffffff0c}
++#cap-stats .sl-result{border:1px solid #5b6a7e;background:linear-gradient(#435063,#333f50);box-shadow:inset 0 1px #ffffff16,0 2px 4px #0004;color:#dce4ee;font-size:11px}
++#cap-stats .sl-G{color:#a7e7c6;border-color:#3b8d70;background:linear-gradient(#285b4b,#1b4036)}
++#cap-stats .sl-M{color:#ffc0c2;border-color:#94515b;background:linear-gradient(#6b3d46,#472a36)}
++#cap-stats .sl-blank{min-height:370px;display:grid;place-items:center;position:relative;border-radius:12px;border:1px solid #3c4e65;
++ background:radial-gradient(ellipse at 50% 35%,#36496180,transparent 55%),repeating-linear-gradient(90deg,transparent,transparent 39px,#c5dcff07 40px),repeating-linear-gradient(0deg,transparent,transparent 39px,#c5dcff07 40px),linear-gradient(145deg,#243243,#182330);box-shadow:var(--lift),var(--rim)}
++#cap-stats .sl-placeholder-card{text-align:center;padding:24px;max-width:360px}
++#cap-stats .sl-placeholder-icon{display:grid;place-items:center;width:54px;height:54px;border:1px solid #596c84;border-radius:13px;margin:0 auto 18px;background:linear-gradient(#43546a,#263548);box-shadow:inset 0 1px #ffffff21,0 5px 0 #172333,0 9px 15px #0005;color:#e4ae80;font-size:24px}
++#cap-stats .sl-placeholder-card h2{font-size:19px;margin-bottom:9px}
++#cap-stats .sl-placeholder-card p{font-size:12px;color:#b0bed0;line-height:1.6;margin:0}
++@media(max-width:1120px){
++ #cap-stats .sl-top{grid-template-columns:228px minmax(0,1fr);padding-right:0}
++ #cap-stats .sl-shell{grid-template-columns:228px minmax(0,1fr);padding:11px;gap:12px}
++ #cap-stats .sl-nav{gap:7px;padding:8px 10px}#cap-stats .sl-nav button{padding:10px 11px;font-size:11px}
++ #cap-stats .sl-sidebar{top:87px;max-height:calc(100vh - 98px)}
++ #cap-stats .sl-match-head{padding:19px 19px 24px}
++ #cap-stats .sl-home,#cap-stats .sl-away{font-size:16px;gap:10px}
++ #cap-stats .sl-home>.cs-crest,#cap-stats .sl-away>.cs-crest,#cap-stats .sl-home>.cs-placeholder,#cap-stats .sl-away>.cs-placeholder{width:51px!important;height:51px!important;padding:7px;border-radius:12px}
++ #cap-stats .sl-tabs button{padding:11px 12px}
++ #cap-stats .sl-form-grid{gap:12px}
++}
++@media(max-width:960px) and (min-width:761px){#cap-stats .sl-form-grid{grid-template-columns:1fr}#cap-stats .sl-table{min-width:0}}
++@media(max-width:760px){
++ #cap-stats .sl-top{grid-template-columns:1fr;min-height:0}
++ #cap-stats .sl-brand{padding:12px 15px}
++ #cap-stats .sl-nav{padding:10px 9px 14px;gap:7px}#cap-stats .sl-nav button{padding:10px 12px}
++ #cap-stats .sl-shell{display:block;padding:10px}
++ #cap-stats .sl-sidebar{top:0;max-height:290px;margin-bottom:13px}
++ #cap-stats .sl-side-head{padding:10px}
++ #cap-stats .sl-main{gap:12px;min-height:0}
++ #cap-stats .sl-match-head{min-height:0;padding:13px 10px 20px}
++ #cap-stats .sl-match-meta{gap:4px;margin-bottom:18px}#cap-stats .sl-match-meta span{padding:4px 6px;font-size:10px}
++ #cap-stats .sl-match-teams{grid-template-columns:minmax(0,1fr) 68px minmax(0,1fr);gap:6px}
++ #cap-stats .sl-home,#cap-stats .sl-away{display:flex;flex-direction:column;gap:9px;text-align:center;font-size:12px;overflow-wrap:anywhere}
++ #cap-stats .sl-away>.cs-crest,#cap-stats .sl-away>.cs-placeholder{order:-1}
++ #cap-stats .sl-home>.cs-crest,#cap-stats .sl-away>.cs-crest,#cap-stats .sl-home>.cs-placeholder,#cap-stats .sl-away>.cs-placeholder{width:43px!important;height:43px!important;padding:6px;border-radius:9px}
++ #cap-stats .sl-match-status{min-height:62px;padding:9px 3px}#cap-stats .sl-match-status b{font-size:21px}#cap-stats .sl-match-status small{font-size:9px;letter-spacing:0}
++ #cap-stats .sl-tabs{padding:9px 8px 12px;gap:7px}#cap-stats .sl-tabs button{padding:10px 12px}
++ #cap-stats .sl-form-grid{grid-template-columns:1fr;gap:14px}
++ #cap-stats .sl-section-title{padding:4px 2px 12px}#cap-stats .sl-section-title h2{font-size:16px}#cap-stats .sl-section-title span{font-size:10px}
++ #cap-stats .sl-form-heading{padding:12px}
++ #cap-stats .sl-table th,#cap-stats .sl-table td{padding:8px 4px;font-size:10px}#cap-stats .sl-game span{gap:4px}#cap-stats .sl-game .cs-crest{width:13px;height:13px}
++ #cap-stats .sl-score-pill{min-width:27px;padding:2px 3px}
++ #cap-stats .sl-form-summary{padding:10px}#cap-stats .sl-form-strip{gap:3px}#cap-stats .sl-form-strip .sl-result{width:19px;height:19px}
++ #cap-stats .sl-blank{min-height:270px}
++}
++@media(prefers-reduced-motion:reduce){#cap-stats.sl-root *{transition:none!important;animation:none!important}}
++` ;
+ export default StatsLayoutV1;
