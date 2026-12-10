@@ -2,7 +2,7 @@
 
 **Sorumlu:** TASARIMCI  
 **Belge amacı:** CAPITALE tasarımcısının sohbetler arası kalıcı belleği; yapılan bütün bilinen tasarım işleri, sürümler, onaylar, uygulanmış değişiklikler, doğrulamalar, yedekler ve sıradaki görevler.  
-**Son güncelleme:** 23 Kasım 2026 · Match List V2 kupon saatini aynen gösterecek şekilde iki saat kaydırma ve Software saati override kaldırıldı; test 18:00→18:00; diğer sayfalar korundu
+**Son güncelleme:** 10 Aralık 2026 · CAPITALE Stats tasarım çalışması başlangıcı; geçmiş kayıt açığı henüz kapatılmadı.
 **Rol ve çalışma kuralları:** [tasarımcı.md](tasarımcı.md)  
 **Anayasa:** [AGENTS.md](AGENTS.md) · [MILESTONE.md](MILESTONE.md)
 
@@ -638,3 +638,11 @@ Her yeni işten sonra bu belgenin **1. bölümündeki güncel durumu** yenile ve
 \`\`\`
 
 **Not:** Bu günlük proje dosyasıdır; araç kimlik bilgisi, şifre, token, gizli URL, gerçek kullanıcının özel verileri veya yetkisiz erişim ayrıntıları burada tutulmaz.
+
+
+### 10 Aralık 2026 — CAPITALE Stats tasarım çalışması başlangıcı
+
+- Kullanıcı CAPITALE Stats sayfasını TASARIMCI ile birlikte tasarlamak istedi. Tasarım kararları kullanıcıyla aşamalı olarak alınacak; henüz sayfa kapsamı, veri içeriği veya yerleşim onaylanmadı.
+- Kullanıcı, her görüşmedeki önemli kararların ve yapılan işlerin bu günlüğe kaydedilmesinin zorunlu olduğunu tekrar teyit etti. Mevcut rol talimatındaki aynı oturumda güncelleme kuralı yürürlükte.
+- 23 Kasım sonrası eski çalışmaların günlükteki eksik kayıtları ayrı bir tamamlanmamış iş olarak duruyor. Bu başlangıç kaydı o arşiv boşluğunun kapatıldığı anlamına gelmez.
+- Bu oturumda Stats sayfası için kod, canlı site veya veri altyapısı değişikliği yapılmadı. İlk aşama: kullanıcının sayfanın amacı ve kapsamı hakkındaki görüşlerini almak; sonra tasarım seçeneklerini birlikte belirlemek.
