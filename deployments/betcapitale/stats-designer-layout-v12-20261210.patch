@@ -1,0 +1,116 @@
+--- a/terminal.js
++++ b/terminal.js
+@@ -836,7 +836,7 @@
+    return h("tr",{key:g.id},h("td",{title:g.competitionName||g.league||""},g.competitionName||g.league||g.competition||"—"),h("td",null,dateTR(g.date)),h("td",{className:"sl-game"},h("span",{className:g.venue==="H"?"sl-own":""},crest(g.home,16),displayName(g.home)),h("span",{className:g.venue==="A"?"sl-own":""},crest(g.away,16),displayName(g.away))),h("td",{className:"sl-score"},h("span",{className:"sl-score-pill"},scored?hs+"–"+as:"—")),h("td",null,h("span",{className:"sl-result sl-"+result},result))) }),
+    !games.length&&h("tr",null,h("td",{colSpan:5,className:"sl-empty",role:"status"},useArchive&&!archive.data&&!archive.error?"Yükleniyor…":archive.error?"Arşiv verisi alınamadı.":"Maç kaydı bulunamadı."))))));
+  }
+- return h("div",{id:"cap-stats",className:"sl-root"},h("style",null,STATS_LAYOUT_V1_CSS+STATS_LAYOUT_V3_CSS+STATS_LAYOUT_V5_CSS+STATS_LAYOUT_V6_CSS+STATS_LAYOUT_V8_CSS+STATS_LAYOUT_V9_CSS+STATS_LAYOUT_V10_CSS+STATS_LAYOUT_V11_CSS+DEMO_UI_CSS),auth!=="ok"?h("main",{className:"sl-auth"},h("h2",null,auth==="loading"?"Yetki kontrol ediliyor":auth==="denied"?"Yönetici yetkisi gerekli":"Yetki doğrulanamadı"),h(Link,{href:"/admin"},"Yönetim paneli")):
++ return h("div",{id:"cap-stats",className:"sl-root"},h("style",null,STATS_LAYOUT_V1_CSS+STATS_LAYOUT_V3_CSS+STATS_LAYOUT_V5_CSS+STATS_LAYOUT_V6_CSS+STATS_LAYOUT_V8_CSS+STATS_LAYOUT_V9_CSS+STATS_LAYOUT_V10_CSS+STATS_LAYOUT_V11_CSS+STATS_LAYOUT_V12_CSS+DEMO_UI_CSS),auth!=="ok"?h("main",{className:"sl-auth"},h("h2",null,auth==="loading"?"Yetki kontrol ediliyor":auth==="denied"?"Yönetici yetkisi gerekli":"Yetki doğrulanamadı"),h(Link,{href:"/admin"},"Yönetim paneli")):
+  h(React.Fragment,null,
+  h("header",{className:"sl-top"},h("button",{type:"button",className:"sl-brand",onClick:()=>{setSection("matches");setTab("form")},"aria-label":"CAPITALE Stats ana ekranı"},h("img",{src:"/capitale-premium-symbol.svg",alt:"",width:28,height:28}),h("div",null,h("strong",null,"CAPITALE"),h("small",null,"STATS"))),
+  h("nav",{className:"sl-nav","aria-label":"İstatistik bölümleri"},...nav.map(([k,n])=>h("button",{key:k,type:"button","aria-pressed":section===k,onClick:()=>setSection(k)},n))),h(Link,{href:"/admin",className:"sl-back"},"Yönetim")),
+@@ -1059,7 +1059,7 @@
+  const stateKeys=[["-2","2+ farkla geride"],["-1","1 farkla geride"],["0","Berabere"],["1","1 farkla önde"],["2","2+ farkla önde"]];
+  const states=stateKeys.map(([k,l])=>{const rows=observed.flatMap(g=>g.periods||[]).filter(p=>p.kind==="score_state"&&p.bucket===k&&!p.red&&p.minutes>0&&Number.isFinite(p.xg)&&Number.isFinite(p.xga)),m=rows.reduce((s,p)=>s+p.minutes,0);return [l,m?sl5Fmt(15*rows.reduce((s,p)=>s+p.xg,0)/m,2):"—",m?sl5Fmt(15*rows.reduce((s,p)=>s+p.xga,0)/m,2):"—",m?sl5Fmt(m,0):"—",m>0&&m<30?"Az örnek":""]});
+  return h("div",{className:"sl5-stack"},h(Sl5Card,{title:h("span",{className:"sl5-team"},crest(name,25),sl5Name(name)),sub:"Seçili dönem · gerçek maç kayıtları"},h("div",{className:"sl5-controls"},h(Sl5Switch,{label:"Dönem",items:sl5Ranges,value:range,onChange:setRange}),h(Sl5Switch,{label:"Saha",items:sl5Venues,value:venue,onChange:setVenue})),h("div",{className:"sl5-kpis"},...[["Maç",rec.n],["G / B / M",rec.n?rec.w+" / "+rec.d+" / "+rec.l:"—"],["Gol / maç",rec.n?sl5Fmt(rec.g/rec.n,2):"—"],["Yenen / maç",rec.n?sl5Fmt(rec.a/rec.n,2):"—"]].map(([k,v])=>h("div",{key:k},h("small",null,k),h("strong",null,v)))),h(Sl5Note,null,"Her ortalama yalnız verisi bulunan maçlardan hesaplanır. Örneklem sayıları aşağıda.")),
+- h(Sl10PairedHistory,{key:name,name,data,games,history,crest,logos,comps,setComps}),h(Sl8PeriodSummary,{data,venue}),
++ h(Sl12History,{key:name,name,data,games,history,crest,logos,comps,setComps}),h(Sl8PeriodSummary,{data,venue}),
+  h("div",{className:"sl5-columns"},...sl5Fields.map(([label,fields])=>h(Sl5Card,{key:label,title:label},h(Sl5Table,{headers:["Metrik","Ort.","Maç"],rows:fields.map(([k,n,suffix])=>{const a=sl5Mean(games,k);return [n,a.n?sl5Fmt(a.v,2)+(suffix||""):"—",a.n+" / "+games.length]})})))),
+  h(Sl5Card,{title:"15 dakikalık periyotlar",sub:"Gerçek arşiv periyotları · ortalama xG"},h(Sl5Table,{headers:["Periyot","xG","xGA","Örneklem (xG / xGA)"],rows:periods})),
+  h(Sl5Card,{title:"Skor durumuna göre oyun",sub:"Kırmızı kartlı aralıklar hariç · 15 dakika başına"},h(Sl5Table,{headers:["Durum","xG /15","xGA /15","Dakika","Not"],rows:states})));
+@@ -1485,5 +1485,95 @@
+ #cap-stats.sl-root .sl10-history.term-root .v34-history-table .cs-v15-team .cs-crest,#cap-stats.sl-root .sl10-history.term-root .v34-history-table .cs-v15-team .cs-placeholder{width:15px!important;height:15px!important;flex:none!important}
+ #cap-stats.sl-root .sl10-history.term-root .v34-history-table .cs-v15-team.cs-v15-selected .cs-v15-name{color:#f2c69b!important;font-weight:700!important}
+ `;
++// V12: responsive native dark-theme match history, no legacy table CSS.
++function Sl12History({name,data,games,history,crest,logos,comps,setComps}){
++ const [mode,setMode]=React.useState("paired"),[halves,setHalves]=React.useState({}),[modal,setModal]=React.useState(null),[sort,setSort]=React.useState({key:"date",side:0,dir:-1});
++ const base=[
++ ["xG","xg","xga","xg"],["Toplam şut","shots","shots_against"],["İsabetli şut","shots_on","shots_on_against"],["Topa sahip olma","possession","possession_against","percent"],["CS içi şut","shots_box","shots_box_against"],["CS teması","touches_box","touches_against"],["Korner","corners","corners_against"],["PPDA","ppda","ppda_against"],
++ ...(games.some(g=>Number.isFinite(g.buildup)||Number.isFinite(g.buildup_against))?[["Build-up %","buildup","buildup_against","percent"]]:[]),
++ ["Build-up adet","buildup_count","buildup_count_against"],["Direkt hücum","direct_attacks","direct_attacks_against"],["Field tilt","field_tilt","field_tilt_against","percent"],["Toplam pas","passes","passes_against"],["Şut / 100 pas","shots_per100","shots_per100_against"],["CS teması / 100 pas","touches_per100","touches_per100_against"],["KG","kg",null,"flag"],["2,5 gol","ou",null,"flag"]];
++ const extra=sl8Groups.flatMap(g=>g[2]).filter(([k],i,a)=>!base.some(b=>b[1]===k||b[2]===k)&&a.findIndex(b=>b[0]===k)===i).map(([k,l])=>[l,k,null,"single"]);
++ const fields=mode==="advanced"?[...base,...extra]:base;
++ const hist=new Map((history||[]).map(g=>[g.id,g.metrics||{}]));
++ const get=(g,f,i,half=false)=>{
++  const [label,k,o,type]=f,own=g.venue==="H"?0:g.venue==="A"?1:null,idx=i?1-own:own;
++  if(half){
++   const d=g.archiveHalf||(!g.archiveSource?pitchData.terminalDetails[g.id]:null),h=d?.halves?.FirstHalf||{},score=d?.halfScore;
++   if(type==="flag")return Array.isArray(score)&&score.length===2&&score.every(Number.isFinite)?Number(k==="kg"?score.every(v=>v>0):score[0]+score[1]>2):null;
++   if(own===null||type==="single"||!o&&i)return null;
++   const keys={xg:"expected_goals",shots:"total_shots",shots_on:"ShotsOnTarget",possession:"BallPossesion",shots_box:"shots_inside_box",touches_box:"touches_opp_box",corners:"corners",passes:"passes"};
++   const v=h[keys[k]]?.[idx],p=h.passes?.[idx],n=h[k==="shots_per100"?"total_shots":"touches_opp_box"]?.[idx];
++   if(k==="shots_per100"||k==="touches_per100")return Number.isFinite(n)&&n>=0&&Number.isFinite(p)&&p>0?100*n/p:null;
++   return Number.isFinite(v)&&v>=0&&(k!=="possession"||v<=100)?v:null;
++  }
++  if(type==="flag")return Number.isFinite(g.goals)&&Number.isFinite(g.goals_against)?Number(k==="kg"?g.goals>0&&g.goals_against>0:g.goals+g.goals_against>2):null;
++  if(i&&type==="single")return null;
++  let v=i?g[o]:g[k];
++  if(i&&k==="possession"&&!Number.isFinite(v)&&Number.isFinite(g[k]))v=100-g[k];
++  if(i&&k==="shots_box"&&!Number.isFinite(v))v=boxOppByMatch[g.id]?.[g.venue];
++  if(!Number.isFinite(v))v=hist.get(g.id)?.[i?o:k];
++  return Number.isFinite(v)?v:null;
++ };
++ const fmt=(v,f)=>!Number.isFinite(v)?"—":f[3]==="flag"?(f[1]==="kg"?(v?"Var":"Yok"):(v?"Üst":"Alt")):(f[3]==="percent"?"%":"")+v.toLocaleString("tr-TR",{minimumFractionDigits:f[3]==="xg"?2:0,maximumFractionDigits:f[3]==="xg"||f[3]==="single"?2:1});
++ const rows=games.slice().sort((a,b)=>{const f=fields.find(f=>f[1]===sort.key);if(!f)return sort.dir*String(a.kickoffUTC||a.date).localeCompare(String(b.kickoffUTC||b.date))||String(b.id).localeCompare(String(a.id));const x=get(a,f,sort.side),y=get(b,f,sort.side);return x===null||y===null?(x===null?y===null?0:1:-1):sort.dir*(x-y)||String(b.date).localeCompare(String(a.date))});
++ const rec=sl5Record(rows),choose=(k,side=0)=>setSort(s=>({key:k,side,dir:s.key===k&&s.side===side?-s.dir:-1}));
++ const comp=h("div",{className:"sl5-controls sl12-controls"},h("div",{className:"sl5-switch","aria-label":"Müsabaka"},h("button",{type:"button","aria-pressed":comps.length===compKeys.length,onClick:()=>setComps(compKeys)},"Tüm müsabakalar"),...compOptions.map(([k,n])=>h("button",{key:k,type:"button","aria-pressed":comps.length!==compKeys.length&&comps.includes(k),onClick:()=>setComps(p=>p.length===compKeys.length?[k]:p.includes(k)?p.filter(v=>v!==k):[...p,k])},n))),h(Sl5Switch,{label:"Tablo görünümü",items:[["paired","Takım / Rakip"],["advanced","Gelişmiş analiz"]],value:mode,onChange:k=>{setMode(k);setSort({key:"date",side:0,dir:-1})}}));
++ const result=(a,b)=>Number.isFinite(a)&&Number.isFinite(b)?a>b?"G":a===b?"B":"M":"—";
++ const teamLine=(n,selected)=>h("div",{className:"sl12-teamline"+(selected?" own":"")},crest(n,16),h("span",null,sl5Name(n)));
++ function row(g,half=false){
++  const d=g.archiveHalf||(!g.archiveSource?pitchData.terminalDetails[g.id]:null),sc=half?d?.halfScore:[g.homeScore??(g.venue==="H"?g.goals:g.goals_against),g.awayScore??(g.venue==="H"?g.goals_against:g.goals)],valid=Array.isArray(sc)&&sc.length===2&&sc.every(Number.isFinite),home=g.venue==="H",r=valid?result(sc[home?0:1],sc[home?1:0]):"—";
++  const info=h("div",{className:"sl12-info"},half?h("div",{className:"sl12-half-info"},h("b",null,"İlk yarı · 45′"),h("span",null,valid?sc.join("–"):"—"),h("span",{className:"sl-result sl-"+r},r)):h(React.Fragment,null,h("div",{className:"sl12-meta"},h("span",null,dateTR(g.date)+" · "+(home?"İ":"D")),h("span",{title:g.source||"Arşiv"},g.competitionName||g.league||"—")),h("div",{className:"sl12-match"},h("button",{type:"button",className:"sl12-open",onClick:()=>setModal(g),title:"Maç detayını aç"},teamLine(g.home,home),teamLine(g.away,!home)),h("div",{className:"sl12-score"},h("b",null,valid?sc.join("–"):"—"),h("span",{className:"sl-result sl-"+r},r))),h("button",{type:"button",className:"sl12-iy","aria-expanded":!!halves[g.id],onClick:()=>setHalves(s=>({...s,[g.id]:!s[g.id]}))},"İY "+(halves[g.id]?"−":"+"))));
++  return h("div",{key:g.id+(half?"-half":""),className:"sl12-row"+(half?" sl12-half":""),...(half?{"data-half-for":g.id}:{"data-match-id":g.id})},info,...fields.map(f=>h("div",{key:f[1],className:"sl12-stat","data-metric":f[1]},h("span",{className:"sl12-mobile-label"},f[0]),h("div",{className:"sl12-pair"},h("span",{className:"sl12-own",title:f[0]+" · Takım","data-side":"team"},fmt(get(g,f,0,half),f)),!["flag","single"].includes(f[3])&&h("span",{className:"sl12-opp",title:f[0]+" · Rakip","data-side":"opponent"},fmt(get(g,f,1,half),f))))));
++ }
++ return h(Sl5Card,{title:"Maç maç performans",sub:rows.length+" maç · "+rec.w+" G / "+rec.d+" B / "+rec.l+" M"},comp,h("div",{className:"sl12-legend"},h("span",null,h("i",{className:"sl12-dot own"}),sl5Name(name)+" · üst değer"),h("span",null,h("i",{className:"sl12-dot opp"}),"Rakip · alt değer"),h("span",null,"— Veri yok"),h("select",{"aria-label":"Maç sıralaması",value:sort.key+"|"+sort.side+"|"+sort.dir,onChange:e=>{const [key,side,dir]=e.target.value.split("|");setSort({key,side:+side,dir:+dir})}},h("option",{value:"date|0|-1"},"En yeni"),h("option",{value:"date|0|1"},"En eski"),...fields.flatMap(f=>[0,...(["flag","single"].includes(f[3])?[]:[1])].flatMap(side=>[-1,1].map(dir=>h("option",{key:f[1]+side+dir,value:f[1]+"|"+side+"|"+dir},f[0]+" · "+(side?"Rakip":"Takım")+(dir===-1?" ↓":" ↑"))))))),
++ h("div",{className:"sl12-container"},h("div",{className:"sl12-grid"+(mode==="advanced"?" sl12-expanded":""),style:{"--cols":fields.length}},h("div",{className:"sl12-header"},h("button",{type:"button",onClick:()=>choose("date")},"Karşılaşma / Tarih"),...fields.map(f=>h("button",{key:f[1],type:"button",onClick:()=>choose(f[1]),title:f[0]+" · takım değerine göre sırala"},f[0],sort.key===f[1]&&h("span",null,sort.dir===-1?" ↓":" ↑")))),...rows.flatMap(g=>[row(g),...(halves[g.id]?[row(g,true)]:[])]),!rows.length&&h(Sl5Note,null,"Kayıt bulunamadı."))),h(Sl5Note,null,"Takım ve rakip değerleri her metrikte alt alta. İY ilk yarıyı açar; takım adına tıklayarak detayları inceleyebilirsin."),modal&&h(React.Fragment,null,h("style",null,TERM_CSS+V27_CSS+V34_CSS),h(TermModal,{key:modal.id,game:modal,logos:logos||termLogoRegistry,onClose:()=>setModal(null)})));
++}
++
++const STATS_LAYOUT_V12_CSS=`#cap-stats .sl12-container{container-type:inline-size;min-width:0;width:100%;max-width:100%}
++#cap-stats .sl12-grid{min-width:0;width:100%;font-variant-numeric:tabular-nums}
++#cap-stats .sl12-header,#cap-stats .sl12-row{display:grid;grid-template-columns:minmax(172px,2.95fr) repeat(var(--cols),minmax(0,1fr));align-items:stretch;min-width:0}
++#cap-stats .sl12-header{background:#1b2129;border-block:1px solid #292f39}
++#cap-stats .sl12-header button{border:0;background:transparent;color:#adb8c6;font-size:10px;font-weight:650;line-height:1.25;padding:10px 2px;overflow-wrap:anywhere;white-space:normal;min-width:0}
++#cap-stats .sl12-header button:first-child{text-align:left;padding-left:12px}
++#cap-stats .sl12-row{border-bottom:1px solid #262d36;background:#12161c}
++#cap-stats .sl12-row:nth-child(odd){background:#151a21}
++#cap-stats .sl12-row:hover{background:#19212b}
++#cap-stats .sl12-info{min-width:0;padding:8px 8px 7px 12px;display:grid;align-content:center;gap:5px;border-right:1px solid #292f39}
++#cap-stats .sl12-meta{display:flex;flex-wrap:wrap;gap:3px 7px;font-size:10px;color:#a4aeba;line-height:1.25}
++#cap-stats .sl12-match{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:5px}
++#cap-stats .sl12-open{border:0;padding:0;display:grid;gap:3px;background:transparent;text-align:left;color:#d2dae5;min-width:0}
++#cap-stats .sl12-teamline{display:flex;align-items:center;gap:5px;min-width:0;font-size:11px;line-height:1.25;overflow-wrap:anywhere}
++#cap-stats .sl12-teamline.own{color:#f3f5f7;font-weight:700}
++#cap-stats .sl12-teamline .cs-crest,#cap-stats .sl12-teamline .cs-placeholder{flex:none}
++#cap-stats .sl12-score{display:flex;flex-direction:column;align-items:center;gap:4px;font-size:12px;white-space:nowrap}
++#cap-stats .sl12-iy{justify-self:start;border:1px solid #34404d;border-radius:5px;background:#1b2129;color:#c1cbd8;font-size:10px;padding:2px 7px;line-height:1.3}
++#cap-stats .sl12-iy[aria-expanded=true]{color:#ffa45c;border-color:#895c38}
++#cap-stats .sl12-stat{min-width:0;display:grid;align-content:center;justify-items:center;padding:5px 2px;border-right:1px solid #222933}
++#cap-stats .sl12-stat:last-child{border-right:0}
++#cap-stats .sl12-pair{display:grid;gap:5px;justify-items:center;min-width:0;width:100%}
++#cap-stats .sl12-pair span{font-size:11px;line-height:1.25;max-width:100%;overflow-wrap:anywhere}
++#cap-stats .sl12-own{color:#f3bd89;font-weight:700}
++#cap-stats .sl12-opp{color:#aab5c3}
++#cap-stats .sl12-mobile-label{display:none}
++#cap-stats .sl12-half{background:#1b2730!important}
++#cap-stats .sl12-half-info{display:flex;flex-wrap:wrap;align-items:center;gap:7px;color:#b5d6e8;font-size:11px}
++#cap-stats .sl12-legend{display:flex;align-items:center;gap:10px 16px;flex-wrap:wrap;padding:8px 14px 12px;font-size:11px;color:#a4aeba}
++#cap-stats .sl12-legend>span{display:inline-flex;align-items:center;gap:5px}
++#cap-stats .sl12-dot{width:7px;height:7px;border-radius:50%;display:inline-block;background:#aab5c3}
++#cap-stats .sl12-dot.own{background:#f3bd89}
++#cap-stats .sl12-legend select{margin-left:auto;max-width:100%;min-width:0;background:#191e26;color:#d5dbe4;border:1px solid #2b333e;border-radius:6px;padding:6px;font-size:11px}
++#cap-stats .sl12-expanded .sl12-header{display:none}
++#cap-stats .sl12-expanded .sl12-row{grid-template-columns:repeat(auto-fit,minmax(min(100%,84px),1fr));padding:8px;gap:4px;margin:8px;border:1px solid #292f39;border-radius:8px}
++#cap-stats .sl12-expanded .sl12-info{grid-column:1/-1;border:0;border-bottom:1px solid #292f39;padding:5px 4px 9px}
++#cap-stats .sl12-expanded .sl12-mobile-label{display:block;text-align:center;font-size:10px;color:#a4aeba;line-height:1.3;margin-bottom:5px;overflow-wrap:anywhere}
++#cap-stats .sl12-expanded .sl12-stat{border:0;background:#191e26;border-radius:5px;padding:8px 3px}
++@container (max-width:1030px){
++ #cap-stats .sl12-header{display:none}
++ #cap-stats .sl12-row{grid-template-columns:repeat(auto-fit,minmax(min(100%,84px),1fr));padding:8px;gap:4px;margin:8px;border:1px solid #292f39;border-radius:8px}
++ #cap-stats .sl12-info{grid-column:1/-1;border:0;border-bottom:1px solid #292f39;padding:5px 4px 9px}
++ #cap-stats .sl12-mobile-label{display:block;text-align:center;font-size:10px;color:#a4aeba;line-height:1.3;margin-bottom:5px;overflow-wrap:anywhere}
++ #cap-stats .sl12-stat{border:0;background:#191e26;border-radius:5px;padding:8px 3px}
++}
++`;
+ function StatsDesignRoute(){return h(new URLSearchParams(window.location.search).get("view")==="legacy"?TermTerminal:StatsLayoutV1)}
+ export default StatsDesignRoute;
