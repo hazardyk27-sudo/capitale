@@ -2,7 +2,7 @@
 
 **Sorumlu:** TASARIMCI  
 **Belge amacı:** CAPITALE tasarımcısının sohbetler arası kalıcı belleği; yapılan bütün bilinen tasarım işleri, sürümler, onaylar, uygulanmış değişiklikler, doğrulamalar, yedekler ve sıradaki görevler.  
-**Son güncelleme:** 10 Aralık 2026 · Stats V17 kompakt kadro ekranı canlı.
+**Son güncelleme:** 10 Aralık 2026 · Stats V18 tek satırlı maç performansı canlı.
 **Rol ve çalışma kuralları:** [tasarımcı.md](tasarımcı.md)  
 **Anayasa:** [AGENTS.md](AGENTS.md) · [MILESTONE.md](MILESTONE.md)
 
@@ -777,3 +777,10 @@ Her yeni işten sonra bu belgenin **1. bölümündeki güncel durumu** yenile ve
 - Kullanıcı kadro ekranının düzenlenmesini istedi. Ev sahibi solda, deplasman sağda; takım arması, diziliş, TD ve kadro durumu kompakt üst alanda. İlk 11 rating özeti tek şerit, forma numarası ve isim tek sütun. Son Maç / Son 5 / Son 10 / Sezon Geneli sırası ve kaynak rating hesapları korunur. Kesin, tahmini, kesinleşmemiş ve son maç kadroları açıkça etiketlenir. Dar ekranlarda iki panel alt alta gelir, tablo yatay taşmaz. Oyuncu mevkileri ve saha üzerinde diziliş eklenmedi; kaynakta doğrulanmış konum yok.
 - Canlı asset /assets/admin-stats-terminal-v41-designer-v17-5f08a0b4e01aba88.js. Yedek /opt/capitale-stats-v2/designer-layout-v17-20261210/index.before.html ve terminal.before.js. Patch deployments/betcapitale/stats-designer-layout-v17-20261210.patch, commit 0aa3129af16a4ef85e7b56437c52ca38b673cab2.
 - Staging/live QA: Anderlecht ve Hoffenheim 22 oyuncu, gerçek arşiv son maç ratingleri ve ilk 11 ortalamaları eşleşti. 320–1920px sekiz ekran genişliğinde taşma yok. Test tarayıcısında admin/software cevapları taklit edildi, gerçek salt okunur arşiv kullanıldı. AUTH 401. Backend SHA-256 11cf1a8566bb48f56c7c92b4a228eea7bb01acbe711f035f8356db7dfb3285bc aynı. Yalnız kadro frontend görünümü değişti.
+
+
+### 10 Aralık 2026 — Stats V18 tek satırlı maç performansı
+
+- Kullanıcı çift satırlı maç ve metrik görünümünü ve Gelişmiş Analiz sekmesini reddetti; önceki mesajdaki tek satır önerisini onayladı. Ev sahibi – skor – deplasman aynı satırda, tarih/lig/İY küçük alt satırda. Metrikler ev sahibi – deplasman sırasıyla aynı yatay hücrede; seçili takım kalın beyaz, rakip gri. Yüzde birimi başlıkta, sayılarda binlik ayırıcı yok. Uzun takım adları dar alanda kısaltılabilir; tam isim tooltip ve maç detayında. Takım/Rakip ve Gelişmiş Analiz görünüm seçenekleri kaldırıldı, temel 16 metrik (varsa buildup yüzdesi de) korunuyor. Eski ayrıntılı maç modalı, İY, müsabaka/saha/dönem filtreleri ve takım/rakip bazlı sıralama korunuyor. İçerik 1030px ve altındaysa tüm metrikler etiketli alt satırlara yerleşir, yatay kaydırma yok. Diğer bölümler ve mevcut BSD validation V34 kodu korunur.
+- Canlı asset /assets/admin-stats-terminal-v41-designer-v18-9284d1ef8b34f2f6.js. Yedek /opt/capitale-stats-v2/designer-layout-v18-20261210/index.before.html ve terminal.before.js. Patch deployments/betcapitale/stats-designer-layout-v18-20261210.patch, commit d8add19f6cef2b94a10272292f5bdd4185345630.
+- Staging/live QA: HOME_AWAY_PASS (3 iç saha, 7 deplasman), HALF_ORDER_PASS, INLINE_VALUES_PASS, SORT_PASS, DETAIL_PASS, SINGLE_VIEW_PASS, PROFILE_CONTROLS_PASS, ALL_VISIBLE_PASS. 320–1920px sekiz genişlikte metrik ve sayfa taşması yok; gerçek salt okunur arşiv kullanıldı, test tarayıcısında admin/software cevapları taklit edildi. Backend SHA-256 yayın öncesi doğrulandı: 11cf1a8566bb48f56c7c92b4a228eea7bb01acbe711f035f8356db7dfb3285bc. Yalnız frontend değişti.
