@@ -2,7 +2,7 @@
 
 **Sorumlu:** TASARIMCI  
 **Belge amacı:** CAPITALE tasarımcısının sohbetler arası kalıcı belleği; yapılan bütün bilinen tasarım işleri, sürümler, onaylar, uygulanmış değişiklikler, doğrulamalar, yedekler ve sıradaki görevler.  
-**Son güncelleme:** 10 Aralık 2026 · Stats V14 İY butonu konumu güncellendi.
+**Son güncelleme:** 10 Aralık 2026 · Stats V15 kompakt takım profili üst alanı canlı.
 **Rol ve çalışma kuralları:** [tasarımcı.md](tasarımcı.md)  
 **Anayasa:** [AGENTS.md](AGENTS.md) · [MILESTONE.md](MILESTONE.md)
 
@@ -756,3 +756,10 @@ Her yeni işten sonra bu belgenin **1. bölümündeki güncel durumu** yenile ve
 - Kullanıcının isteğiyle İY butonu skor/G-B-M alanından tarih ve lig bilgilerinin altına taşındı. Açık durumda turuncu vurgu, hover ve klavye odak stili. Mevcut skorlar, metrikler, İY veri mantığı ve BSD Board V2 korunur. Yalnız frontend.
 - Canlı asset /assets/admin-stats-terminal-v41-designer-v14-737a7d057254b8a5.js. Yedek /opt/capitale-stats-v2/designer-layout-v14-20261210/index.before.html ve terminal.before.js. Patch deployments/betcapitale/stats-designer-layout-v14-20261210.patch, commit 8144fff557a471af35f9aeeda1f6f4b80f49715e.
 - Staging/live QA IY_POSITION_PASS ve ALL_VISIBLE_PASS; İY aç/kapat, detay, filtre, gerçek arşiv değerleri ve sekiz ekran genişliğinde taşmasız görünüm doğrulandı (test tarayıcısında admin/software yanıtları taklit edildi). Backend SHA-256 11cf1a8566bb48f56c7c92b4a228eea7bb01acbe711f035f8356db7dfb3285bc aynı.
+
+
+### 10 Aralık 2026 — Stats V15 takım profili üst alan düzeni
+
+- Kullanıcı takım seçimi, dönem/saha, özet ve müsabaka filtrelerinin dağınık görünümünü düzenlemeyi istedi. Takım Profili üst alanı tek kompakt panelde birleştirildi. Armalı takım seçimi başlıkta, dönem/saha/müsabaka filtreleri etiketli gruplar halinde aynı alanda; özet 4 bölmeli tek şerit, G/B/M renkli. Müsabaka filtresi hesaplamaları eskisi gibi etkiler, çoklu seçim korunur. Maç performansı başlığında görünüm ve sıralama birlikte; tekrar eden özet kaldırıldı. Tablo, İY, detay, metrikler ve siyah tema korunur. Takım İstatistikleri ortak profil bileşeni de yeni düzeni kullanır.
+- Canlı asset /assets/admin-stats-terminal-v41-designer-v15-3fc85614b97ffba4.js. Yedek /opt/capitale-stats-v2/designer-layout-v15-20261210/index.before.html ve terminal.before.js. Patch deployments/betcapitale/stats-designer-layout-v15-20261210.patch, commit a452be60b6138476afcee71950198db696863e44.
+- Staging/live QA: PROFILE_LAYOUT (250px, 3 filtre, 2 takım, 4 özet), PROFILE_CONTROLS_PASS (takım ve dönem geçişi), IY_POSITION_PASS, ALL_VISIBLE_PASS; gerçek salt okunur arşiv ve sekiz ekran genişliği. Test tarayıcısında admin/software yanıtları taklit edildi. Backend SHA-256 11cf1a8566bb48f56c7c92b4a228eea7bb01acbe711f035f8356db7dfb3285bc aynı. Yalnız frontend değişti.
