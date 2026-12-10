@@ -1,0 +1,139 @@
+--- a/terminal.js
++++ b/terminal.js
+@@ -772,4 +772,135 @@
+ #cap-stats.term-root .term-modal .mi-grid .mi-panel td.mi-value{white-space:nowrap!important;overflow-wrap:normal}
+ #cap-stats.term-root .term-modal .mi-scroll table{min-width:450px!important}
+ `;
+-export default TermTerminal;
++// CAPITALE STATS — designer layout V1, 2026-12-10.
++// Only presentation changes. Existing auth, fixture registry and archive read functions are reused.
++function StatsLayoutV1(){
++ const [auth,setAuth]=React.useState("loading"),[fixtures,setFixtures]=React.useState(initialTermRegistry.fixtures),[date,setDate]=React.useState(termToday),[selected,setSelected]=React.useState(null),[section,setSection]=React.useState("matches"),[tab,setTab]=React.useState("form"),[open,setOpen]=React.useState({}),[query,setQuery]=React.useState("");
++ React.useEffect(()=>{let active=true,tid=null,software=[],calendar=null,busy=false;const ac=new AbortController();
++ const update=async()=>{if(!active||busy)return;busy=true;try{
++ const r=await fetch("/assets/stats-calendar-v1.json",{credentials:"same-origin",cache:"no-store",signal:ac.signal});
++ if(r.ok){const next=await r.json();if(next.version===1&&Array.isArray(next.fixtures)&&Array.isArray(next.coveredDates))calendar=next}
++ }catch(e){}finally{busy=false}
++ if(active)setFixtures(termFixtureRegistry(software,calendar).fixtures);
++ };
++ (async()=>{try{const r=await fetch("/api/admin/me",{credentials:"same-origin",cache:"no-store",signal:ac.signal});if(!active)return;if(!r.ok){setAuth(r.status===401||r.status===403?"denied":"error");return}setAuth("ok");
++ try{const r=await fetch("/api/admin/software",{credentials:"same-origin",cache:"no-store",signal:ac.signal});if(r.ok){const data=await r.json();software=Array.isArray(data?.items)?data.items:[]}}catch(e){}
++ if(!active)return;await update();if(active)tid=setInterval(update,60000);
++ }catch(e){if(active)setAuth(a=>a==="ok"?a:"error")}})();return()=>{active=false;ac.abort();if(tid!==null)clearInterval(tid)}},[]);
++ const dates=[...new Set([termToday(),...fixtures.map(f=>f.date)])].sort().reverse();
++ const dayFixtures=fixtures.filter(f=>f.date===date);
++ const fixture=dayFixtures.find(f=>f.key===selected)||dayFixtures[0]||null;
++ const shown=dayFixtures.filter(f=>[f.home,f.away,f.league].join(" ").toLocaleLowerCase("tr").includes(query.toLocaleLowerCase("tr")));
++ const groups=new Map();for(const f of shown){const k=termLeagueLabel(f);if(!groups.has(k))groups.set(k,[]);groups.get(k).push(f)}
++ const useArchive=!!(fixture?.pitch&&/^t_[A-Za-z0-9]+$/.test(fixture.homeId||"")&&/^t_[A-Za-z0-9]+$/.test(fixture.awayId||""));
++ const archive=useArchiveHistory(useArchive?[fixture.homeId,fixture.awayId]:[],fixture?.date||termToday(),"current",auth==="ok"&&section==="matches"&&tab==="form"&&useArchive);
++ const [catalogLogos,setCatalogLogos]=React.useState({});
++ React.useEffect(()=>{if(auth!=="ok")return;let active=true;const ac=new AbortController();
++ Promise.all(["/team-logos/current-fixture-coverage-auto.json","/team-logos/stats-pitch-logos.json"].map(async path=>{try{const r=await fetch(path,{credentials:"same-origin",signal:ac.signal});return r.ok?(await r.json()).logos||{}:{}}catch(e){return {}}})).then(catalogs=>{if(!active)return;const out={},conflicts=new Set();
++ for(const catalog of catalogs)for(const [name,path] of Object.entries(catalog)){const id=registryResolve(name);if(!id||typeof path!=="string"||!/^\/team-logos\/[A-Za-z0-9_-]+\.(png|svg|webp)$/.test(path))continue;if(out[id]&&out[id]!==path)conflicts.add(id);else out[id]=path}
++ for(const id of conflicts)delete out[id];setCatalogLogos(out);
++ });return()=>{active=false;ac.abort()}},[auth]);
++ const logos={...catalogLogos,...termLogoRegistry};
++ const hd=fixture?(useArchive?archiveRows(archive.data?.teams?.[fixture.homeId]):termHistory(fixture.home,fixture.date,compKeys)):null;
++ const ad=fixture?(useArchive?archiveRows(archive.data?.teams?.[fixture.awayId]):termHistory(fixture.away,fixture.date,compKeys)):null;
++ const select=f=>{setSelected(f.key);setSection("matches");setTab("form");setOpen(o=>({...o,[date+"|"+termLeagueLabel(f)]:true}))};
++ const status=f=>f.status==="finished"?"Bitti":f.status==="started"||f.status==="live"?"Canlı":f.status==="postponed"?"Ertelendi":f.status==="cancelled"||f.status==="canceled"?"İptal":"Başlamadı";
++ const nav=[["leagues","Lig İstatistikleri"],["teams","Takım İstatistikleri"],["players","Oyuncu İstatistikleri"],["coaches","TD İstatistikleri"]];
++ const tabs=[["form","Form"],["profile","Takım Profili"],["compare","Karşılaştırma"],["squad","Kadro"],["live","Canlı"],["standings","Lig Sıralaması"]];
++ function crest(name,size){return h(TermCrest,{name,logos,size})}
++ function lastTen(name,data){
++  const games=(data?.games||[]).slice().sort((a,b)=>String(b.kickoffUTC||b.date).localeCompare(String(a.kickoffUTC||a.date))||String(b.id).localeCompare(String(a.id))).slice(0,10);
++  return h("section",{className:"sl-form-team"},h("div",{className:"sl-form-heading"},crest(name,25),h("h3",null,name)),
++   h("div",{className:"sl-table-wrap"},h("table",{className:"sl-table"},h("thead",null,h("tr",null,...["Lig","Tarih","Maç","Skor","G/B/M"].map(x=>h("th",{key:x,scope:"col"},x)))),
++   h("tbody",null,...games.map(g=>{const hs=g.homeScore,as=g.awayScore,scored=Number.isFinite(hs)&&Number.isFinite(as);const own=g.venue==="H"?hs:as,opp=g.venue==="H"?as:hs;const result=scored?(own>opp?"G":own===opp?"B":"M"):"—";
++   return h("tr",{key:g.id},h("td",{title:g.competitionName||g.league||""},g.competitionName||g.league||g.competition||"—"),h("td",null,dateTR(g.date)),h("td",{className:"sl-game"},h("span",null,crest(g.home,15),g.home),h("span",null,crest(g.away,15),g.away)),h("td",{className:"sl-score"},scored?hs+"–"+as:"—"),h("td",null,h("span",{className:"sl-result sl-"+result},result))) }),
++   !games.length&&h("tr",null,h("td",{colSpan:5,className:"sl-empty",role:"status"},useArchive&&!archive.data&&!archive.error?"Yükleniyor…":archive.error?"Arşiv verisi alınamadı.":"Maç kaydı bulunamadı."))))));
++ }
++ return h("div",{id:"cap-stats",className:"sl-root"},h("style",null,STATS_LAYOUT_V1_CSS),auth!=="ok"?h("main",{className:"sl-auth"},h("h2",null,auth==="loading"?"Yetki kontrol ediliyor":auth==="denied"?"Yönetici yetkisi gerekli":"Yetki doğrulanamadı"),h(Link,{href:"/admin"},"Yönetim paneli")):
++ h(React.Fragment,null,
++ h("header",{className:"sl-top"},h("button",{type:"button",className:"sl-brand",onClick:()=>{setSection("matches");setTab("form")},"aria-label":"CAPITALE Stats ana ekranı"},h("img",{src:"/capitale-premium-symbol.svg",alt:"",width:28,height:28}),h("div",null,h("strong",null,"CAPITALE"),h("small",null,"STATS"))),
++ h("nav",{className:"sl-nav","aria-label":"İstatistik bölümleri"},...nav.map(([k,n])=>h("button",{key:k,type:"button","aria-pressed":section===k,onClick:()=>setSection(k)},n))),h(Link,{href:"/admin",className:"sl-back"},"Yönetim")),
++ h("div",{className:"sl-shell"},
++ h("aside",{className:"sl-sidebar"},
++ h("div",{className:"sl-side-head"},h("h2",null,date===termToday()?"Günün Maçları":"Maçlar"),h("select",{"aria-label":"Maç tarihi",value:date,onChange:e=>{setDate(e.target.value);setSelected(null);setOpen({});setSection("matches");setTab("form")}},...dates.map(d=>h("option",{key:d,value:d},dateTR(d)))),h("input",{type:"search",value:query,onChange:e=>setQuery(e.target.value),placeholder:"Maç veya takım ara","aria-label":"Maç ara"})),
++ h("div",{className:"sl-list"},...[...groups.entries()].map(([lg,ms])=>{const id=date+"|"+lg,expanded=open[id]??(!!query||ms.some(f=>f.key===fixture?.key));return h("section",{className:"sl-league",key:lg},h("button",{type:"button",className:"sl-league-toggle","aria-expanded":expanded,onClick:()=>setOpen(o=>({...o,[id]:!expanded}))},h("span",{className:"sl-chevron","aria-hidden":true},expanded?"⌄":"›"),h("span",null,lg),h("small",null,ms.length)),expanded&&h("div",null,...ms.map(f=>h("button",{type:"button",className:"sl-fixture","aria-pressed":section==="matches"&&f.key===fixture?.key,key:f.key,onClick:()=>select(f)},h("div",{className:"sl-fixture-teams"},h("span",null,crest(f.home,17),f.home),h("span",null,crest(f.away,17),f.away)),h("span",{className:"sl-fixture-time"},f.status==="finished"?"MS":f.status==="started"?"CANLI":termTime(f)||"—")))))}),!shown.length&&h("p",{className:"sl-empty"},"Maç bulunamadı."))),
++ h("main",{className:"sl-main"},section!=="matches"?h("section",{className:"sl-blank"},h("h2",null,nav.find(([k])=>k===section)?.[1])):fixture?h(React.Fragment,null,
++ h("section",{className:"sl-match-head"},h("div",{className:"sl-match-meta"},h("span",null,termLeagueLabel(fixture)),h("span",null,dateTR(fixture.date)),h("span",null,(termTime(fixture)||"—")+(termTime(fixture)?" CET":""))),
++ h("div",{className:"sl-match-teams"},h("div",{className:"sl-home"},crest(fixture.home,45),h("strong",null,fixture.home)),h("div",{className:"sl-match-status"},h("b",null,Number.isFinite(fixture.homeScore)&&Number.isFinite(fixture.awayScore)?fixture.homeScore+" – "+fixture.awayScore:"–"),h("small",null,status(fixture))),h("div",{className:"sl-away"},h("strong",null,fixture.away),crest(fixture.away,45)))),
++ h("nav",{className:"sl-tabs","aria-label":"Maç bölümleri"},...tabs.map(([k,n])=>h("button",{key:k,type:"button","aria-pressed":tab===k,onClick:()=>setTab(k)},n))),
++ tab==="form"?h("section",{className:"sl-form"},h("div",{className:"sl-section-title"},h("h2",null,"Son 10 Maç")),h("div",{className:"sl-form-grid"},lastTen(fixture.home,hd),lastTen(fixture.away,ad))):h("section",{className:"sl-blank","aria-label":tabs.find(([k])=>k===tab)?.[1]})):h("section",{className:"sl-blank"},h("h2",null,"Maç seçin"))))));
++}
++const STATS_LAYOUT_V1_CSS=`
++#cap-stats.sl-root{--bg:#171a1f;--panel:#1d2025;--line:#343a43;--muted:#9da8b7;--text:#e6ebf1;--accent:#e8771f;min-height:100vh;background:var(--bg);color:var(--text);font:13px/1.45 Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}
++#cap-stats.sl-root *{box-sizing:border-box}
++#cap-stats.sl-root button,#cap-stats.sl-root input,#cap-stats.sl-root select{font:inherit;color:inherit}
++#cap-stats.sl-root button{cursor:pointer}
++#cap-stats.sl-root button:focus-visible,#cap-stats.sl-root a:focus-visible,#cap-stats.sl-root input:focus-visible,#cap-stats.sl-root select:focus-visible{outline:2px solid var(--accent);outline-offset:-2px}
++#cap-stats .sl-top{display:grid;grid-template-columns:264px minmax(0,1fr) auto;align-items:stretch;min-height:65px;background:var(--panel);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:10}
++#cap-stats .sl-brand{display:flex;align-items:center;gap:11px;padding:12px 19px;background:transparent;border:0;border-right:1px solid var(--line);text-align:left}
++#cap-stats .sl-brand img{object-fit:contain}
++#cap-stats .sl-brand strong{display:block;font:600 22px/1.05 Georgia,serif;letter-spacing:1.1px}
++#cap-stats .sl-brand small{display:block;margin-top:3px;font-size:9px;letter-spacing:2.4px;color:var(--muted)}
++#cap-stats .sl-nav,#cap-stats .sl-tabs{display:flex;align-items:stretch;overflow:auto;min-width:0;scrollbar-width:thin}
++#cap-stats .sl-nav button,#cap-stats .sl-tabs button{flex:0 0 auto;padding:14px 20px;border:0;border-bottom:2px solid transparent;background:transparent;color:var(--muted);font-weight:600;white-space:nowrap}
++#cap-stats .sl-nav button[aria-pressed=true],#cap-stats .sl-tabs button[aria-pressed=true]{color:var(--text);border-bottom-color:var(--accent)}
++#cap-stats .sl-nav button:hover,#cap-stats .sl-tabs button:hover{background:#252a31;color:var(--text)}
++#cap-stats .sl-back{display:flex;align-items:center;padding:0 18px;color:var(--muted);text-decoration:none;font-size:12px}
++#cap-stats .sl-shell{display:grid;grid-template-columns:264px minmax(0,1fr);min-height:calc(100vh - 65px)}
++#cap-stats .sl-sidebar{min-width:0;background:var(--panel);border-right:1px solid var(--line);position:sticky;top:65px;align-self:start;display:flex;flex-direction:column;max-height:calc(100vh - 65px)}
++#cap-stats .sl-side-head{padding:15px 15px 12px;display:grid;gap:9px;border-bottom:1px solid var(--line)}
++#cap-stats h2,#cap-stats h3{margin:0;font-weight:650}
++#cap-stats .sl-side-head h2{font-size:15px;margin-bottom:2px}
++#cap-stats .sl-side-head input,#cap-stats .sl-side-head select{min-width:0;width:100%;background:#22262d;border:1px solid var(--line);border-radius:4px;padding:8px 9px;font-size:12px}
++#cap-stats .sl-list{overflow:auto;min-height:0;scrollbar-width:thin}
++#cap-stats .sl-league{border-bottom:1px solid var(--line)}
++#cap-stats .sl-league-toggle{display:grid;grid-template-columns:12px minmax(0,1fr) auto;align-items:center;gap:7px;width:100%;background:#22262d;border:0;padding:11px 13px;text-align:left;font-size:12px;font-weight:650}
++#cap-stats .sl-league-toggle small{color:var(--muted);font-size:11px;font-weight:400}
++#cap-stats .sl-chevron{color:var(--muted);font-size:17px;line-height:1}
++#cap-stats .sl-fixture{width:100%;display:flex;align-items:center;justify-content:space-between;gap:8px;text-align:left;background:transparent;border:0;border-top:1px solid #2a3038;padding:9px 12px 9px 19px;min-height:52px}
++#cap-stats .sl-fixture[aria-pressed=true]{background:#2b3038;box-shadow:inset 3px 0 var(--accent)}
++#cap-stats .sl-fixture:hover{background:#292e36}
++#cap-stats .sl-fixture-teams{display:grid;gap:4px;min-width:0;flex:1;font-size:12px}
++#cap-stats .sl-fixture-teams span,#cap-stats .sl-game span{display:flex;align-items:center;gap:7px;min-width:0}
++#cap-stats .sl-fixture-time{color:var(--muted);font-size:10px;font-variant-numeric:tabular-nums;white-space:nowrap}
++#cap-stats .cs-crest{object-fit:contain;flex-shrink:0;display:inline-block}
++#cap-stats .cs-placeholder{display:inline-flex;align-items:center;justify-content:center;flex-shrink:0;border:1px solid var(--line);border-radius:50%;color:var(--muted);font-size:9px}
++#cap-stats .sl-main{min-width:0;min-height:calc(100vh - 65px)}
++#cap-stats .sl-match-head{background:var(--panel);padding:20px 25px 24px;border-bottom:1px solid var(--line)}
++#cap-stats .sl-match-meta{display:flex;justify-content:center;gap:13px;flex-wrap:wrap;color:var(--muted);font-size:12px;margin-bottom:20px}
++#cap-stats .sl-match-meta span+span:before{content:"·";margin-right:13px;color:#697585}
++#cap-stats .sl-match-teams{display:grid;grid-template-columns:minmax(0,1fr) 100px minmax(0,1fr);gap:20px;align-items:center}
++#cap-stats .sl-home,#cap-stats .sl-away{display:flex;align-items:center;gap:12px;min-width:0;font-size:18px}
++#cap-stats .sl-away{justify-content:flex-end;text-align:right}
++#cap-stats .sl-match-status{text-align:center;display:grid;gap:4px}
++#cap-stats .sl-match-status b{font-size:25px;line-height:1}
++#cap-stats .sl-match-status small{color:var(--muted);font-size:11px}
++#cap-stats .sl-tabs{background:var(--panel);border-bottom:1px solid var(--line)}
++#cap-stats .sl-tabs button{padding:13px 18px}
++#cap-stats .sl-form{padding:21px 24px}
++#cap-stats .sl-section-title{display:flex;justify-content:center;align-items:center;padding:0 0 17px}
++#cap-stats .sl-section-title h2{font-size:14px;font-weight:650}
++#cap-stats .sl-form-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;align-items:start}
++#cap-stats .sl-form-team{min-width:0}
++#cap-stats .sl-form-heading{display:flex;align-items:center;gap:9px;margin-bottom:12px}
++#cap-stats .sl-form-heading h3{font-size:15px}
++#cap-stats .sl-table-wrap{overflow:auto;border-top:1px solid var(--line);scrollbar-width:thin}
++#cap-stats .sl-table{width:100%;border-collapse:collapse;font-size:11px;table-layout:fixed}
++#cap-stats .sl-table th{color:var(--muted);text-align:left;font-weight:550;background:#1d2025;padding:8px 5px}
++#cap-stats .sl-table td{border-bottom:1px solid #2b3138;padding:9px 5px;overflow-wrap:anywhere;vertical-align:middle}
++#cap-stats .sl-table th:nth-child(1){width:22%}#cap-stats .sl-table th:nth-child(2){width:19%}#cap-stats .sl-table th:nth-child(3){width:37%}#cap-stats .sl-table th:nth-child(4){width:11%}#cap-stats .sl-table th:nth-child(5){width:11%}
++#cap-stats .sl-table th:nth-child(n+4),#cap-stats .sl-table td:nth-child(n+4){text-align:center}
++#cap-stats .sl-game span+span{margin-top:4px}
++#cap-stats .sl-score{font-weight:650;font-variant-numeric:tabular-nums;white-space:nowrap}
++#cap-stats .sl-result{display:inline-flex;align-items:center;justify-content:center;width:23px;height:23px;border-radius:4px;background:#303640;font-weight:700}
++#cap-stats .sl-G{color:#80d3ac;background:#213a32}#cap-stats .sl-B{color:#c2cad5}#cap-stats .sl-M{color:#ee9ca2;background:#452b31}
++#cap-stats .sl-empty{padding:15px!important;color:var(--muted);text-align:center}
++#cap-stats .sl-blank{min-height:340px;padding:24px}
++#cap-stats .sl-blank h2{font-size:17px}
++#cap-stats .sl-auth{padding:25px}
++#cap-stats .sl-auth a{color:var(--muted)}
++@media(max-width:1120px){#cap-stats .sl-top,#cap-stats .sl-shell{grid-template-columns:220px minmax(0,1fr)}#cap-stats .sl-back{display:none}#cap-stats .sl-form-grid{gap:15px}#cap-stats .sl-form{padding:18px 14px}#cap-stats .sl-table{min-width:345px}#cap-stats .sl-nav button{padding:14px 13px}}
++@media(max-width:760px){#cap-stats .sl-top{position:relative;grid-template-columns:1fr}#cap-stats .sl-brand{border:0;border-bottom:1px solid var(--line)}#cap-stats .sl-nav button{padding:11px 14px}#cap-stats .sl-shell{display:block}#cap-stats .sl-sidebar{position:relative;top:0;max-height:310px;border-right:0;border-bottom:1px solid var(--line)}#cap-stats .sl-side-head{grid-template-columns:1fr 130px;padding:10px 12px;align-items:center}#cap-stats .sl-side-head h2{margin:0}#cap-stats .sl-side-head input{grid-column:1/-1}#cap-stats .sl-match-head{padding:14px 12px 18px}#cap-stats .sl-match-teams{gap:7px;grid-template-columns:minmax(0,1fr) 65px minmax(0,1fr)}#cap-stats .sl-home,#cap-stats .sl-away{font-size:13px;gap:6px}#cap-stats .sl-home img,#cap-stats .sl-away img{width:30px;height:30px}#cap-stats .sl-match-status b{font-size:20px}#cap-stats .sl-tabs button{padding:11px 14px}#cap-stats .sl-form-grid{grid-template-columns:1fr;gap:22px}#cap-stats .sl-table{min-width:0}#cap-stats .sl-form{padding:18px 12px}}
++`;
++
++export default StatsLayoutV1;
