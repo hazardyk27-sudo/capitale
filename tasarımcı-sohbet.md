@@ -2,7 +2,7 @@
 
 **Sorumlu:** TASARIMCI  
 **Belge amacı:** CAPITALE tasarımcısının sohbetler arası kalıcı belleği; yapılan bütün bilinen tasarım işleri, sürümler, onaylar, uygulanmış değişiklikler, doğrulamalar, yedekler ve sıradaki görevler.  
-**Son güncelleme:** 10 Aralık 2026 · Stats V23 barlar kaldırıldı, sade sayısal tablo canlı.
+**Son güncelleme:** 10 Aralık 2026 · Stats V24 bağımsız maç tablosu canlı.
 **Rol ve çalışma kuralları:** [tasarımcı.md](tasarımcı.md)  
 **Anayasa:** [AGENTS.md](AGENTS.md) · [MILESTONE.md](MILESTONE.md)
 
@@ -826,3 +826,10 @@ Her yeni işten sonra bu belgenin **1. bölümündeki güncel durumu** yenile ve
 
 - Kullanıcı çok sayıda revizyona rağmen profesyonel görünüm elde edilmediğini belirtti ve mevcut ekranı inceleyerek dürüst değerlendirme istedi. Aktif V23 asset doğrulandı, canlı QA ekran görüntüsü (1440×1000) incelendi. Bulgular: küçük tipografi, zayıf hiyerarşi, sıkışık karşılaşma bilgileri, çok sayıda sıcak renk vurgusu, dağınık filtreler ve yönetim paneli görünümü. Açıklama satırında `[object Object]` render hatası görüldü.
 - V23 görsel olarak onaylanmış kabul edilmemeli. Yeni revizyonda aynı tabloya ek dekorasyon yerine yerleşim ve tipografi yeniden ele alınmalı; barlar ve gereksiz renk vurguları kullanılmamalı, takım/rakip bağımsız sıralaması ve tüm gerçek metrikler korunmalı. Bu tur yalnız değerlendirme yapıldı; canlı frontend/backend değiştirilmedi.
+
+
+### 10 Aralık 2026 — Stats V24 bağımsız tablo tasarımı
+
+- Kullanıcı V23 görsel kalite değerlendirmesi sonrasında yeni tasarıma onay verdi. Sl24History bağımsız bileşen ve stil ile oluşturuldu; önceki tabloya yeni CSS yaması uygulanmadı. Görsel önizleme iki kez incelendi, ilk önizlemede sıkışan takım adları için tarih/lig/İY bilgisi ikinci satıra taşındı. Ev sahibi solda, deplasman sağda, skor sabit merkezde; metrikler takım/rakip perspektifinde sabit sütunlarda. xG öncelikli tipografi, nötr renkler, barlar ve keyfî fark eşikleri yok. [object Object] render hatası giderildi. Takım/rakip bağımsız başlık sıralaması, İY, maç detayı ve tüm filtreler korunuyor. 30 metrik Özet/Temel/Gelişmiş seçeneklerinde, en fazla 7 metrik/sütun sayfası; oklar ve mevcut aralık/toplam bilgisiyle diğer sütunlara geçiliyor. Bu tasarım kararı okunabilirlik için alındı; dar içerikte etiketli metrikler alt satırlara yerleşir, uzun adlar tooltip ile tam gösterilir. Profil üst alanında tipografi iyileştirildi. Diğer bölümler ve eski sayfa korunur.
+- Canlı asset /assets/admin-stats-terminal-v41-designer-v24-be841d228dfd421b.js. Yedek /opt/capitale-stats-v2/designer-layout-v24-20261210/index.before.html ve terminal.before.js. Patch deployments/betcapitale/stats-designer-layout-v24-20261210.patch, commit 1a9ea77ec66645ec35f6c3a8d88718e47bf5c15f.
+- Staging/live QA PASS: PROFILE_CONTROLS_PASS, TEAM_RIVAL_VALUES_PASS, CLEAN_RENDER_PASS, COLUMN_SORT_PASS her iki taraf/yön, HALF_PASS, GROUPS_PASS 30 metrik, MOBILE_SORT_PASS, ALL_PASS. Tüm metrik sayfaları 320/390/1024/1280/1440/1920px taşma kontrolünden geçti. Gerçek arşiv yanıtları ve tarayıcı testinde taklit admin/software cevapları kullanıldı. Önizleme ekran görüntüsü görsel olarak incelendi. Backend SHA-256 11cf1a8566bb48f56c7c92b4a228eea7bb01acbe711f035f8356db7dfb3285bc aynı. Kullanıcının görsel onayı henüz alınmadı.
