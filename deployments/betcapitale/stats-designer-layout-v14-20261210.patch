@@ -1,0 +1,26 @@
+--- a/terminal.js
++++ b/terminal.js
+@@ -1578,7 +1578,7 @@
+  function row(g,half=false){
+   const d=g.archiveHalf||(!g.archiveSource?pitchData.terminalDetails[g.id]:null),sc=half?d?.halfScore:[g.homeScore??(g.venue==="H"?g.goals:g.goals_against),g.awayScore??(g.venue==="H"?g.goals_against:g.goals)],valid=Array.isArray(sc)&&sc.length===2&&sc.every(Number.isFinite),home=g.venue==="H",r=valid?result(sc[home?0:1],sc[home?1:0]):"—";
+   const own=home?g.home:g.away,opp=home?g.away:g.home;
+-  const info=h("div",{className:"sl12-info"},h("div",{className:"sl13-date"},h("b",null,half?"İlk yarı":dateTR(g.date)+(home?" İ":" D")),h("small",{title:leagueShort(g)},half?"45′":leagueShort(g))),h("div",{className:"sl13-teams"},half?h("div",{className:"sl13-halfscore"},h("span",null,valid?sc[home?0:1]:"—"),h("span",null,valid?sc[home?1:0]:"—")):h("button",{type:"button",className:"sl12-open",onClick:()=>setModal(g),title:"Maç detayını aç"},teamLine(own,true,valid?sc[home?0:1]:null),teamLine(opp,false,valid?sc[home?1:0]:null))),h("div",{className:"sl13-actions"},h("span",{className:"sl-result sl-"+r},r),!half&&h("button",{type:"button",className:"sl12-iy","aria-label":"İlk yarı: "+sl5Name(opp),"aria-expanded":!!halves[g.id],onClick:()=>setHalves(s=>({...s,[g.id]:!s[g.id]}))},"İY",h("span",null,halves[g.id]?"−":"+"))),!half&&h("span",{className:"sl13-venue",title:home?"İç saha":"Deplasman"},home?"İ":"D"));
++  const info=h("div",{className:"sl12-info"},h("div",{className:"sl13-date"},h("b",null,half?"İlk yarı":dateTR(g.date)+(home?" İ":" D")),h("small",{title:leagueShort(g)},half?"45′":leagueShort(g)),!half&&h("button",{type:"button",className:"sl12-iy","aria-label":"İlk yarı: "+sl5Name(opp),"aria-expanded":!!halves[g.id],onClick:()=>setHalves(s=>({...s,[g.id]:!s[g.id]}))},"İY",h("span",null,halves[g.id]?"−":"+"))),h("div",{className:"sl13-teams"},half?h("div",{className:"sl13-halfscore"},h("span",null,valid?sc[home?0:1]:"—"),h("span",null,valid?sc[home?1:0]:"—")):h("button",{type:"button",className:"sl12-open",onClick:()=>setModal(g),title:"Maç detayını aç"},teamLine(own,true,valid?sc[home?0:1]:null),teamLine(opp,false,valid?sc[home?1:0]:null))),h("div",{className:"sl13-actions"},h("span",{className:"sl-result sl-"+r},r)),!half&&h("span",{className:"sl13-venue",title:home?"İç saha":"Deplasman"},home?"İ":"D"));
+   return h("div",{key:g.id+(half?"-half":""),className:"sl12-row"+(half?" sl12-half":""),...(half?{"data-half-for":g.id}:{"data-match-id":g.id})},info,...fields.map(f=>{
+    const single=["flag","single"].includes(f[3]),value=get(g,f,0,half);
+    return h("div",{key:f[1],className:"sl12-stat"+(single?" sl13-single":""),"data-metric":f[1]},h("span",{className:"sl12-mobile-label"},f[0]),h("div",{className:"sl12-pair"},h("span",{className:"sl12-own"+(f[3]==="flag"&&Number.isFinite(value)?(value?" sl13-positive":" sl13-negative"):""),title:f[0]+" · Takım","data-side":"team"},fmt(value,f)),!single&&h("span",{className:"sl12-opp",title:f[0]+" · Rakip","data-side":"opponent"},fmt(get(g,f,1,half),f))));
+@@ -1644,6 +1644,14 @@
+  #cap-stats .sl12-mobile-label{display:block;text-align:center;font-size:10px;color:#a4aeba;line-height:1.15;margin-bottom:3px;overflow-wrap:anywhere}
+  #cap-stats .sl12-stat{border:0!important;background:#191e26;border-radius:4px;padding:5px 2px}
+ }
++
++/* V14: first-half control belongs to match metadata, not score/result. */
++#cap-stats .sl13-date{gap:3px}
++#cap-stats .sl13-date .sl12-iy{justify-self:start;min-height:20px;min-width:42px;gap:7px;padding:3px 6px;font-size:10px;font-weight:650;background:#1b2129;color:#bcc8d6;border:1px solid #35404e;border-radius:4px}
++#cap-stats .sl13-date .sl12-iy:hover{color:#ffb579;border-color:#a16b3f;background:#30271f}
++#cap-stats .sl13-date .sl12-iy[aria-expanded=true]{color:#ffb579;border-color:#a16b3f;background:#30271f}
++#cap-stats .sl13-date .sl12-iy:focus-visible{outline:2px solid #e7842a;outline-offset:2px}
++#cap-stats .sl13-actions{align-self:center}
+ `;
+ function StatsDesignRoute(){return h(new URLSearchParams(window.location.search).get("view")==="legacy"?TermTerminal:StatsLayoutV1)}
+ export default StatsDesignRoute;
