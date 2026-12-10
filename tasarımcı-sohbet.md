@@ -2,7 +2,7 @@
 
 **Sorumlu:** TASARIMCI  
 **Belge amacı:** CAPITALE tasarımcısının sohbetler arası kalıcı belleği; yapılan bütün bilinen tasarım işleri, sürümler, onaylar, uygulanmış değişiklikler, doğrulamalar, yedekler ve sıradaki görevler.  
-**Son güncelleme:** 10 Aralık 2026 · Stats V10 takım/rakip geçmiş maç tablosu canlı.
+**Son güncelleme:** 10 Aralık 2026 · Stats V11 temiz takım adları ve kompakt tablo canlı.
 **Rol ve çalışma kuralları:** [tasarımcı.md](tasarımcı.md)  
 **Anayasa:** [AGENTS.md](AGENTS.md) · [MILESTONE.md](MILESTONE.md)
 
@@ -728,3 +728,10 @@ Her yeni işten sonra bu belgenin **1. bölümündeki güncel durumu** yenile ve
 - Kullanıcı eski tasarımdaki ekran görüntüsünde bulunan tüm takım/rakip istatistiklerini Takım Profili'nde istedi. Mevcut MatchHistory bileşeni yeni siyah profil içinde varsayılan Takım / Rakip görünümü olarak bağlandı. xG, şut, isabet, topa sahip olma, ceza sahası içi şut/temas, korner, PPDA, buildup, direkt hücum, field tilt, pas, 100 pas başına şut/temas, KG, 2,5 gol; kaynakta mevcut sütunlar korunur. Gelişmiş sütunlar varsayılan açık, müsabaka filtreleri profil hesaplarına da uygulanır. Son Maç/5/10/Sezon Geneli ve saha filtreleri korunur; varsayılan Son 10. Maç satırı detay modalını açar, İY bağımsız açılır. V9 gelişmiş analiz ayrı görünüm olarak korunur. Tablo en yeniden eskiye varsayılan sıralıdır; başlıkla sıralama değiştirilebilir. Tablo kendi içinde yatay kaydırılır; eksik ölçümler —.
 - Yalnız frontend kaynak terminal.js ve Stats importmap değişti. Asset /assets/admin-stats-terminal-v41-designer-v10-c0c51b7cf948bea6.js. Önceki collapsed-leagues sürümü ve legacy bağlantısı korunur. Yedekler /opt/capitale-stats-v2/designer-layout-v10-20261210/index.before.html ve terminal.before.js. Patch deployments/betcapitale/stats-designer-layout-v10-20261210.patch, commit dd7375adca275b4c1a72915964b463c6d8358fad.
 - Staging/live QA PASS: 15 grup başlığı, gerçek Anderlecht arşivi ilk 10 maç kimliği ve seçili takım/rakip metrikleri birebir, İY aç/kapat, 5 detay sekmesi, müsabaka ve sezon filtreleri, gelişmiş görünüm geçişi. 1920/1440/1024/390/320px sayfa taşması yok; geniş tablo kendi içinde kaydırılabilir. Test tarayıcısında admin/software yanıtları taklit edildi, gerçek salt okunur arşiv kullanıldı. Backend SHA-256 11cf1a8566bb48f56c7c92b4a228eea7bb01acbe711f035f8356db7dfb3285bc değişmedi.
+
+
+### 10 Aralık 2026 — Stats V11 geçmiş maç tablosu isim ve görünüm düzeltmesi
+
+- Kullanıcı V10 geçmiş maç tablosunda teknik takım ID son eklerinin görünmesini ve parçalanmış takım isimlerini reddetti. Yeni görünümde Sl11MatchHistory ayrı bileşeni kullanıldı; takım adları yalnız görüntüde temizlenir, kaynak kimlikleri ve veri eşleşmeleri korunur. Mevcut crest çözümleyici kullanılır; eksik arma baş harf fallback. Karşılaşma sütununda iki takım alt alta, kesintisiz isim ve uzun isimde ellipsis/full title; kompakt satırlar. İki başlık satırı tablo içi kaydırmada sabit, metrik sütunları ve İY/detay/filtreler korunur. Tablo kendi içinde yatay/dikey kaydırılır. Legacy görünüm ve son BSD-wide entegrasyonu korunmuştur.
+- Canlı asset /assets/admin-stats-terminal-v41-designer-v11-4b81ce4f12f0c355.js. Yedek /opt/capitale-stats-v2/designer-layout-v11-20261210/index.before.html ve terminal.before.js. Patch deployments/betcapitale/stats-designer-layout-v11-20261210.patch, commit 85fc1675dcc2410793af73ddf6a9bc4140d41847. Yalnız frontend değişti.
+- Staging/live QA PASS: temiz Anderlecht, Royal Antwerp, OFI Crete vb. isimler, seçili takım arması yüklendi, gerçek arşiv takım/rakip ölçümleri ve kronoloji, İY ve modal, filtreler, sticky başlık 150px kaydırmada doğrulandı. 1920/1440/1024/390/320px sayfa taşması yok. Test tarayıcısında admin/software yanıtları taklit edildi, gerçek salt okunur arşiv kullanıldı. Backend SHA-256 11cf1a8566bb48f56c7c92b4a228eea7bb01acbe711f035f8356db7dfb3285bc aynı.
