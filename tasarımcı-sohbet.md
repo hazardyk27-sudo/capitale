@@ -2,7 +2,7 @@
 
 **Sorumlu:** TASARIMCI  
 **Belge amacı:** CAPITALE tasarımcısının sohbetler arası kalıcı belleği; yapılan bütün bilinen tasarım işleri, sürümler, onaylar, uygulanmış değişiklikler, doğrulamalar, yedekler ve sıradaki görevler.  
-**Son güncelleme:** 10 Aralık 2026 · Stats V13 kompakt hizalı geçmiş maç tablosu canlı.
+**Son güncelleme:** 10 Aralık 2026 · Stats V14 İY butonu konumu güncellendi.
 **Rol ve çalışma kuralları:** [tasarımcı.md](tasarımcı.md)  
 **Anayasa:** [AGENTS.md](AGENTS.md) · [MILESTONE.md](MILESTONE.md)
 
@@ -749,3 +749,10 @@ Her yeni işten sonra bu belgenin **1. bölümündeki güncel durumu** yenile ve
 - Kullanıcı V12 görünümünü reddetti. V13 sadece geçmiş maç görünümünü yeniden düzenler: ayrı tarih/lig, takım isimleri ve takım başına skor, kompakt G/B/M ve İY kontrolü; incelenen takım üstte, rakip altta (ev/deplasman İ/D etiketi ile). İstatistikler aynı iki satıra karşılık gelir; takım değerleri beyaz, rakip gri, yalnız gol durumları ve sonuçlar ölçülü renkli. Gereksiz dikey çizgiler kaldırıldı, kısa metrik başlıklarının tam adı tooltip'te. Masaüstü testinde satır yaklaşık 62 px. Dar içerik genişliğinde (990px altı) ve gelişmiş görünümde tüm metrikler alt satırlara yerleşir. Yatay kaydırma ve veri gizleme yok. V12'deki filtreler, kronoloji, sıralama, İY ve detay modalı korunur; eski TD ayırıcıları/sabit başlık eklenmedi. Skor gösterimi artık ev-deplasman tek skor yerine seçili takım/rakip başına hizalı gol sayısıdır.
 - Canlı asset /assets/admin-stats-terminal-v41-designer-v13-91a2afcbda52d836.js. Yedek /opt/capitale-stats-v2/designer-layout-v13-20261210/index.before.html ve terminal.before.js. Patch deployments/betcapitale/stats-designer-layout-v13-20261210.patch, commit a3fecf4d4ab994d3e4066963c2aad345e9cafe8a. Yalnız frontend değişti.
 - Staging/live QA PASS: gerçek Anderlecht arşivi maç ID'leri, takım ve rakip gol sayıları, xG/şut/PPDA, İY ve detay, müsabaka filtreleri; 1920/1600/1440/1280/1024/768/390/320px her iki görünümde sıfır yatay taşma/kesilen metrik. 1440px 1066px içerik, 16 metrik; gelişmiş 30 metrik. Test tarayıcısında admin/software yanıtları taklit, gerçek salt okunur arşiv yanıtları kullanıldı. Backend SHA-256 11cf1a8566bb48f56c7c92b4a228eea7bb01acbe711f035f8356db7dfb3285bc aynı.
+
+
+### 10 Aralık 2026 — Stats V14 İY butonu konumu
+
+- Kullanıcının isteğiyle İY butonu skor/G-B-M alanından tarih ve lig bilgilerinin altına taşındı. Açık durumda turuncu vurgu, hover ve klavye odak stili. Mevcut skorlar, metrikler, İY veri mantığı ve BSD Board V2 korunur. Yalnız frontend.
+- Canlı asset /assets/admin-stats-terminal-v41-designer-v14-737a7d057254b8a5.js. Yedek /opt/capitale-stats-v2/designer-layout-v14-20261210/index.before.html ve terminal.before.js. Patch deployments/betcapitale/stats-designer-layout-v14-20261210.patch, commit 8144fff557a471af35f9aeeda1f6f4b80f49715e.
+- Staging/live QA IY_POSITION_PASS ve ALL_VISIBLE_PASS; İY aç/kapat, detay, filtre, gerçek arşiv değerleri ve sekiz ekran genişliğinde taşmasız görünüm doğrulandı (test tarayıcısında admin/software yanıtları taklit edildi). Backend SHA-256 11cf1a8566bb48f56c7c92b4a228eea7bb01acbe711f035f8356db7dfb3285bc aynı.
