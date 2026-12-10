@@ -1,0 +1,93 @@
+--- a/terminal.js
++++ b/terminal.js
+@@ -836,7 +836,7 @@
+    return h("tr",{key:g.id},h("td",{title:g.competitionName||g.league||""},g.competitionName||g.league||g.competition||"—"),h("td",null,dateTR(g.date)),h("td",{className:"sl-game"},h("span",{className:g.venue==="H"?"sl-own":""},crest(g.home,16),displayName(g.home)),h("span",{className:g.venue==="A"?"sl-own":""},crest(g.away,16),displayName(g.away))),h("td",{className:"sl-score"},h("span",{className:"sl-score-pill"},scored?hs+"–"+as:"—")),h("td",null,h("span",{className:"sl-result sl-"+result},result))) }),
+    !games.length&&h("tr",null,h("td",{colSpan:5,className:"sl-empty",role:"status"},useArchive&&!archive.data&&!archive.error?"Yükleniyor…":archive.error?"Arşiv verisi alınamadı.":"Maç kaydı bulunamadı."))))));
+  }
+- return h("div",{id:"cap-stats",className:"sl-root"},h("style",null,STATS_LAYOUT_V1_CSS+STATS_LAYOUT_V3_CSS+STATS_LAYOUT_V5_CSS+STATS_LAYOUT_V6_CSS+STATS_LAYOUT_V8_CSS+STATS_LAYOUT_V9_CSS+STATS_LAYOUT_V10_CSS+STATS_LAYOUT_V11_CSS+STATS_LAYOUT_V12_CSS+STATS_LAYOUT_V15_CSS+DEMO_UI_CSS),auth!=="ok"?h("main",{className:"sl-auth"},h("h2",null,auth==="loading"?"Yetki kontrol ediliyor":auth==="denied"?"Yönetici yetkisi gerekli":"Yetki doğrulanamadı"),h(Link,{href:"/admin"},"Yönetim paneli")):
++ return h("div",{id:"cap-stats",className:"sl-root"},h("style",null,STATS_LAYOUT_V1_CSS+STATS_LAYOUT_V3_CSS+STATS_LAYOUT_V5_CSS+STATS_LAYOUT_V6_CSS+STATS_LAYOUT_V8_CSS+STATS_LAYOUT_V9_CSS+STATS_LAYOUT_V10_CSS+STATS_LAYOUT_V11_CSS+STATS_LAYOUT_V12_CSS+STATS_LAYOUT_V15_CSS+STATS_LAYOUT_V17_CSS+DEMO_UI_CSS),auth!=="ok"?h("main",{className:"sl-auth"},h("h2",null,auth==="loading"?"Yetki kontrol ediliyor":auth==="denied"?"Yönetici yetkisi gerekli":"Yetki doğrulanamadı"),h(Link,{href:"/admin"},"Yönetim paneli")):
+  h(React.Fragment,null,
+  h("header",{className:"sl-top"},h("button",{type:"button",className:"sl-brand",onClick:()=>{setSection("matches");setTab("form")},"aria-label":"CAPITALE Stats ana ekranı"},h("img",{src:"/capitale-premium-symbol.svg",alt:"",width:28,height:28}),h("div",null,h("strong",null,"CAPITALE"),h("small",null,"STATS"))),
+  h("nav",{className:"sl-nav","aria-label":"İstatistik bölümleri"},...nav.map(([k,n])=>h("button",{key:k,type:"button","aria-pressed":section===k,onClick:()=>setSection(k)},n))),h(Link,{href:"/admin",className:"sl-back"},"Yönetim")),
+@@ -848,7 +848,7 @@
+  (tab==="live"&&fixture.bsdCapture)?null:h("section",{className:"sl-match-head"},h("div",{className:"sl-match-meta"},leagueMark(fixture),h("span",null,termLeagueLabel(fixture)),h("span",null,dateTR(fixture.date)),h("span",null,(termTime(fixture)||"—")+(termTime(fixture)?" CET":""))),
+  h("div",{className:"sl-match-teams"},h("div",{className:"sl-home"},crest(fixture.home,45),h("strong",null,displayName(fixture.home))),h("div",{className:"sl-match-status","data-status":status(fixture)==="Canlı"?"live":"other"},h("b",null,Number.isFinite(fixture.homeScore)&&Number.isFinite(fixture.awayScore)?fixture.homeScore+" – "+fixture.awayScore:"–"),h("small",null,status(fixture))),h("div",{className:"sl-away"},h("strong",null,displayName(fixture.away)),crest(fixture.away,45)))),
+  h("nav",{className:"sl-tabs","aria-label":"Maç bölümleri"},...tabs.map(([k,n])=>h("button",{key:k,type:"button","aria-pressed":tab===k,onClick:()=>setTab(k)},n))),
+- fixture.bsdNative&&tab!=="live"&&tab!=="standings"?h(Sl5Card,{title:"PitchAPI arşiv bağlantısı yok"},h(Sl5Note,null,"Bu maç BSD fikstüründen geliyor. Doğrulanmış PitchAPI takım ve maç eşleşmesi yok; geçmiş istatistikler gösterilmiyor.")):tab==="form"?h("section",{className:"sl-form"},h("div",{className:"sl-section-title"},h("h2",null,"Son 10 Maç"),h("span",null,"G: Galibiyet · B: Beraberlik · M: Mağlubiyet")),h("div",{className:"sl-form-grid"},lastTen(fixture.home,hd),lastTen(fixture.away,ad))):tab==="live"?h(Sl5Live,{key:fixture.id,fixture,logos}):useArchive&&!archive.data?h(Sl5Card,{title:tabs.find(([k])=>k===tab)?.[1]},h(Sl5Note,null,archive.error?"Arşiv verisi alınamadı.":"Arşiv yükleniyor…")):tab==="profile"?h(Sl5Profile,{key:fixture.key+"|"+profileSide,name:fixture[profileSide],data:profileSide==="home"?hd:ad,history:archive.data?.teams?.[fixture[profileSide+"Id"]]?.history,crest,logos,teamSelector:h("div",{className:"sl5-switch","aria-label":"Takım"},...["home","away"].map(side=>h("button",{key:side,type:"button","aria-pressed":profileSide===side,onClick:()=>setProfileSide(side)},crest(fixture[side],17),displayName(fixture[side]))))}):tab==="compare"?h(Sl5Compare,{key:fixture.key,fixture,hd,ad,crest}):tab==="squad"?h("div",{className:"sl5-columns"},...["home","away"].map(side=>h(Sl5SquadSide,{key:fixture.key+"|"+side,fixture,side,data:side==="home"?hd:ad,crest}))):tab==="standings"?h(Sl5League,{key:fixture.key,fixtures,fixture,date,crest,onSelect:select,standings:true,hd,ad}):emptyPanel(tabs.find(([k])=>k===tab)?.[1])):emptyPanel("Maç seçin")))));
++ fixture.bsdNative&&tab!=="live"&&tab!=="standings"?h(Sl5Card,{title:"PitchAPI arşiv bağlantısı yok"},h(Sl5Note,null,"Bu maç BSD fikstüründen geliyor. Doğrulanmış PitchAPI takım ve maç eşleşmesi yok; geçmiş istatistikler gösterilmiyor.")):tab==="form"?h("section",{className:"sl-form"},h("div",{className:"sl-section-title"},h("h2",null,"Son 10 Maç"),h("span",null,"G: Galibiyet · B: Beraberlik · M: Mağlubiyet")),h("div",{className:"sl-form-grid"},lastTen(fixture.home,hd),lastTen(fixture.away,ad))):tab==="live"?h(Sl5Live,{key:fixture.id,fixture,logos}):useArchive&&!archive.data?h(Sl5Card,{title:tabs.find(([k])=>k===tab)?.[1]},h(Sl5Note,null,archive.error?"Arşiv verisi alınamadı.":"Arşiv yükleniyor…")):tab==="profile"?h(Sl5Profile,{key:fixture.key+"|"+profileSide,name:fixture[profileSide],data:profileSide==="home"?hd:ad,history:archive.data?.teams?.[fixture[profileSide+"Id"]]?.history,crest,logos,teamSelector:h("div",{className:"sl5-switch","aria-label":"Takım"},...["home","away"].map(side=>h("button",{key:side,type:"button","aria-pressed":profileSide===side,onClick:()=>setProfileSide(side)},crest(fixture[side],17),displayName(fixture[side]))))}):tab==="compare"?h(Sl5Compare,{key:fixture.key,fixture,hd,ad,crest}):tab==="squad"?h("div",{className:"sl17-squads"},...["home","away"].map(side=>h(Sl5SquadSide,{key:fixture.key+"|"+side,fixture,side,data:side==="home"?hd:ad,crest}))):tab==="standings"?h(Sl5League,{key:fixture.key,fixtures,fixture,date,crest,onSelect:select,standings:true,hd,ad}):emptyPanel(tabs.find(([k])=>k===tab)?.[1])):emptyPanel("Maç seçin")))));
+ }
+ const STATS_LAYOUT_V1_CSS=`
+ #cap-stats.sl-root{--bg:#171a1f;--panel:#1d2025;--line:#343a43;--muted:#9da8b7;--text:#e6ebf1;--accent:#e8771f;min-height:100vh;background:var(--bg);color:var(--text);font:13px/1.45 Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}
+@@ -1083,8 +1083,14 @@
+  const detail=state.data?.id===last?.id?state.data?.detail:null;
+  const previous=detail&&detail.score===last.homeScore+" – "+last.awayScore?detail.lineups?.[last.venue==="H"?"home":"away"]:null;
+  const l=hasCurrent?current:previous,caption=hasCurrent?(current.confirmed?"Kesin ilk 11":current.type==="predicted"?"Tahmini kadro":"Kaynak kadrosu · kesinleşmedi"):previous?"Son maç kadrosu · "+dateTR(last.date)+" · "+sl5Name(last.opponent):"Kadro açıklanmadı";
+- return h(Sl5Card,{title:h("span",{className:"sl5-team"},crest(fixture[side],28),sl5Name(fixture[side])),sub:caption},h("div",{className:"sl5-kpis"},h("div",null,h("small",null,"Teknik direktör"),h("strong",null,l?.coach||"—")),h("div",null,h("small",null,"Diziliş"),h("strong",null,l?.formation||"—"))),l?.starters?.length?h(Sl6SquadRatings,{fixture,side,lineup:l,last,hasCurrent}):h(Sl5Note,null,state.error?"Son maç kadrosu alınamadı.":!hasCurrent&&last&&!state.data?"Son maç kadrosu yükleniyor…":"Doğrulanmış ilk 11 bulunmuyor."));
++ const kind=hasCurrent?(current.confirmed?"confirmed":current.type==="predicted"?"predicted":"unconfirmed"):previous?"previous":"missing";
++ const status=kind==="confirmed"?"Kesin ilk 11":kind==="predicted"?"Tahmini ilk 11":kind==="unconfirmed"?"Kesinleşmedi":kind==="previous"?"Son maç kadrosu":"Kadro açıklanmadı";
++ return h("section",{className:"sl5-card sl17-squad","data-side":side},
++ h("div",{className:"sl17-head"},crest(fixture[side],34),h("div",{className:"sl17-heading"},h("small",null,side==="home"?"Ev sahibi":"Deplasman"),h("h2",null,sl5Name(fixture[side]))),h("span",{className:"sl17-formation",title:"Diziliş"},l?.formation||"—")),
++ h("div",{className:"sl17-meta"},h("div",{className:"sl17-status","data-kind":kind},h("b",null,status),kind==="previous"&&h("span",null,dateTR(last.date)+" · "+sl5Name(last.opponent))),h("div",{className:"sl17-coach"},"Teknik direktör: ",h("strong",null,l?.coach||"—"))),
++ l?.starters?.length?h(Sl6SquadRatings,{fixture,side,lineup:l,last,hasCurrent}):h(Sl5Note,null,state.error?"Son maç kadrosu alınamadı.":!hasCurrent&&last&&!state.data?"Son maç kadrosu yükleniyor…":"Doğrulanmış ilk 11 bulunmuyor."));
+ }
++
+ function Sl5League({fixtures,fixture,date,crest,onSelect,standings=false,hd,ad}){
+  const key=f=>f.leagueId||termLeagueLabel(f),day=fixtures.filter(f=>f.date===date),groups=new Map();
+  for(const f of day){const k=key(f);if(!groups.has(k))groups.set(k,[]);groups.get(k).push(f)}
+@@ -1360,7 +1366,10 @@
+  const keys=["last","five","ten","season"];
+  const summary=keys.map(k=>{const a=rows.map(r=>k==="last"?r.last:r[k].v).filter(Number.isFinite);return {k,v:a.length?a.reduce((s,v)=>s+v,0)/a.length:null,n:a.length,total:rows.length}});
+  const label={last:"Son Maç",five:"Son 5",ten:"Son 10",season:"Sezon Geneli"};
+- return h(React.Fragment,null,h("div",{className:"sl6-lineup-summary"},...summary.map(a=>h("div",{key:a.k},h("small",null,label[a.k]),h(Sl6Rating,{value:a.v,n:a.n,total:a.total})))),h(Sl5Table,{headers:["No","İlk 11","Son Maç","Son 5","Son 10","Sezon Geneli"],rows:rows.map(r=>[r.p.shirt||"—",r.p.name,h(Sl6Rating,{value:r.last}),...["five","ten","season"].map(k=>h(Sl6Rating,{value:r[k].v,n:r[k].n,total:r[k].total}))])}),h(Sl5Note,null,state.error?"Rating verisi alınamadı veya son başarılı kayıt gösteriliyor.":enabled&&!d?"Ratingler yükleniyor…":!enabled?"Arşiv takım kimliği yok.":"İlk 11 ortalamaları ratingi bulunan oyuncular üzerinden eşit ağırlıklı hesaplanır. Son Maç: "+(hasCurrent?"her oyuncunun son kayıtlı maçı":"gösterilen geçmiş kadronun aynı maçı")+". Kadro ve oyuncu eşleşmesi kesin değilse — gösterilir."));
++ const headers=["İlk 11","Son Maç","Son 5","Son 10","Sezon Geneli"];
++ const summaryBar=h("div",{className:"sl17-overview"},h("small",null,"İlk 11 · Ortalama rating"),h("div",{className:"sl6-lineup-summary"},...summary.map(a=>h("div",{key:a.k},h("small",null,label[a.k]),h(Sl6Rating,{value:a.v,n:a.n,total:a.total})))));
++ const table=h("table",{className:"sl17-roster"},h("thead",null,h("tr",null,...headers.map(k=>h("th",{key:k,scope:"col"},k)))),h("tbody",null,...rows.map((r,i)=>h("tr",{key:r.p.id||i},h("td",null,h("div",{className:"sl17-player"},h("span",{className:"sl17-shirt"},r.p.shirt||"—"),h("span",{className:"sl17-name"},r.p.name))),h("td",null,h(Sl6Rating,{value:r.last})),...["five","ten","season"].map(k=>h("td",{key:k},h(Sl6Rating,{value:r[k].v,n:r[k].n,total:r[k].total})))))));
++ return h(React.Fragment,null,summaryBar,table,h(Sl5Note,null,state.error?"Rating verisi alınamadı veya son başarılı kayıt gösteriliyor.":enabled&&!d?"Ratingler yükleniyor…":!enabled?"Arşiv takım kimliği yok.":"Son Maç: "+(hasCurrent?"oyuncunun son kayıtlı maçı":"gösterilen kadronun aynı maçı")+". İlk 11 ortalaması ölçümü olan oyunculardan; n/toplam kapsama. —: veri yok."));
+ }
+ 
+ const STATS_LAYOUT_V6_CSS=`
+@@ -1703,5 +1712,44 @@
+ #cap-stats .sl15-history .sl12-legend{padding:8px 16px;gap:8px 15px}
+ @media(max-width:760px){#cap-stats .sl15-profile{padding:12px;gap:10px}#cap-stats .sl15-filters{gap:10px}#cap-stats .sl15-summary{grid-template-columns:1fr 1fr;gap:8px 0}#cap-stats .sl15-summary>div:nth-child(2){border:0}#cap-stats .sl15-summary strong{font-size:17px}#cap-stats .sl15-history-head{padding:10px 12px}#cap-stats .sl15-history .sl12-legend{padding:8px 12px}}
+ `;
++const STATS_LAYOUT_V17_CSS=`/* V17: squad-only compact comparison, no legacy panels. */
++#cap-stats .sl17-squads{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;align-items:start;min-width:0}
++#cap-stats .sl17-squad{min-width:0;container-type:inline-size}
++#cap-stats .sl17-head{display:flex;align-items:center;gap:10px;padding:14px 14px 10px;min-width:0}
++#cap-stats .sl17-head .cs-crest,#cap-stats .sl17-head .cs-placeholder{flex:none}
++#cap-stats .sl17-heading{min-width:0;flex:1;display:grid;gap:3px}
++#cap-stats .sl17-heading h2{margin:0;font-size:16px;line-height:1.25;overflow-wrap:anywhere}
++#cap-stats .sl17-heading small{font-size:10px;color:#9ca9ba}
++#cap-stats .sl17-formation{border:1px solid #34404e;background:#1b222b;color:#edf2f8;border-radius:6px;padding:5px 8px;font-size:13px;font-weight:700;white-space:nowrap}
++#cap-stats .sl17-meta{padding:0 14px 11px;display:grid;gap:5px}
++#cap-stats .sl17-status{display:flex;align-items:center;gap:7px;flex-wrap:wrap;color:#a4aeba;font-size:11px}
++#cap-stats .sl17-status b{font-size:10px;font-weight:650;border-radius:4px;padding:3px 6px;background:#29313c;color:#c5ced9}
++#cap-stats .sl17-status[data-kind=confirmed] b{background:#17392c;color:#9ce5bd}
++#cap-stats .sl17-status[data-kind=predicted] b{background:#413524;color:#f2d394}
++#cap-stats .sl17-coach{font-size:11px;color:#a4aeba}
++#cap-stats .sl17-coach strong{color:#e1e6ee;font-weight:650}
++#cap-stats .sl17-overview{padding:10px 12px;border-top:1px solid #262d36;background:#151a21}
++#cap-stats .sl17-overview>small{display:block;color:#a4aeba;font-size:10px;margin-bottom:7px;font-weight:600}
++#cap-stats .sl17-squad .sl6-lineup-summary{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;padding:0;border:1px solid #2b333e;border-radius:7px;background:#191e26}
++#cap-stats .sl17-squad .sl6-lineup-summary>div{border:0;border-right:1px solid #2b333e;border-radius:0;background:transparent;align-items:center;text-align:center;gap:5px;padding:8px 2px}
++#cap-stats .sl17-squad .sl6-lineup-summary>div:last-child{border-right:0}
++#cap-stats .sl17-squad .sl6-lineup-summary>div>small{font-size:10px;line-height:1.2}
++#cap-stats .sl17-squad .sl6-lineup-summary .sl6-rating{font-size:17px;padding:3px 5px;min-width:0}
++#cap-stats .sl17-squad .sl6-rating-cell>small{font-size:9px}
++#cap-stats .sl17-roster{width:100%;border-collapse:collapse;table-layout:fixed;font-variant-numeric:tabular-nums}
++#cap-stats .sl17-roster th{background:#1b2129;color:#aab4c1;font-size:10px;line-height:1.2;text-align:center;padding:9px 2px;font-weight:650;overflow-wrap:normal}
++#cap-stats .sl17-roster th:first-child{text-align:left;padding-left:12px;width:38%}
++#cap-stats .sl17-roster td{border-bottom:1px solid #242b34;padding:7px 2px;text-align:center;vertical-align:middle}
++#cap-stats .sl17-roster tbody tr:nth-child(even){background:#151a21}
++#cap-stats .sl17-roster tbody tr:hover{background:#1e2631}
++#cap-stats .sl17-roster tbody tr:last-child td{border-bottom:0}
++#cap-stats .sl17-player{display:flex;align-items:center;gap:6px;min-width:0;text-align:left;padding:0 4px 0 10px}
++#cap-stats .sl17-shirt{display:inline-grid;place-items:center;flex:none;width:23px;height:23px;border-radius:4px;background:#242d38;color:#afbbc9;font-size:10px;font-weight:650}
++#cap-stats .sl17-name{font-size:12px;font-weight:550;color:#e1e6ee;overflow-wrap:anywhere}
++#cap-stats .sl17-roster .sl6-rating{min-width:0;font-size:11px;padding:3px 4px}
++#cap-stats .sl17-squad .sl5-note{border-top:1px solid #262d36;padding:9px 12px;font-size:10px}
++@container(max-width:340px){#cap-stats .sl17-player{padding-left:5px;gap:4px}#cap-stats .sl17-name{font-size:10px}#cap-stats .sl17-shirt{width:18px;height:20px;font-size:9px}#cap-stats .sl17-roster th{font-size:9px}#cap-stats .sl17-roster th:first-child{width:37%;padding-left:6px}#cap-stats .sl17-roster .sl6-rating{font-size:10px;padding:3px 2px}#cap-stats .sl17-squad .sl6-lineup-summary>div>small{font-size:9px}#cap-stats .sl17-squad .sl6-lineup-summary .sl6-rating{font-size:15px}}
++@media(max-width:1180px){#cap-stats .sl17-squads{grid-template-columns:1fr}}
++`;
+ function StatsDesignRoute(){return h(new URLSearchParams(window.location.search).get("view")==="legacy"?TermTerminal:StatsLayoutV1)}
+ export default StatsDesignRoute;
