@@ -2,7 +2,7 @@
 
 **Sorumlu:** TASARIMCI  
 **Belge amacı:** CAPITALE tasarımcısının sohbetler arası kalıcı belleği; yapılan bütün bilinen tasarım işleri, sürümler, onaylar, uygulanmış değişiklikler, doğrulamalar, yedekler ve sıradaki görevler.  
-**Son güncelleme:** 10 Aralık 2026 · Stats V20 ayrı takım/rakip sıralaması canlı.
+**Son güncelleme:** 10 Aralık 2026 · Stats V21 sade tam metrik tablosu canlı.
 **Rol ve çalışma kuralları:** [tasarımcı.md](tasarımcı.md)  
 **Anayasa:** [AGENTS.md](AGENTS.md) · [MILESTONE.md](MILESTONE.md)
 
@@ -798,3 +798,11 @@ Her yeni işten sonra bu belgenin **1. bölümündeki güncel durumu** yenile ve
 - Kullanıcı V19 tek hücrede çift değer görünümünü anlaşılmaz buldu; her metrikte takım ve rakibe göre doğrudan sütun başlığından sıralama istedi. V20 aynı maç satırında iki ayrı alt sütun: Takım (incelenen takım, sıcak vurgu) ve Rakip (soğuk gri-mavi), her ikisi bağımsız artan/azalan sıralanabilir; aktif başlık ve sıralama metni, sıfırlama butonu. Karşılaşmada ev sahibi solda/deplasman sağda; metriklerde ev/deplasman sırası yerine sabit takım/rakip perspektifi uygulanır. Genel, Hücum, Savunma/Pres, Oyun karakteri, Pas/Bölge butonları; önceki 30 metrik gruplar içinde korunur. Rakip alanı kaynaksız gelişmiş metriklerde — ve ilgili sıralama devre dışı. Dar içeriklerde etiketli metrik kartları ve doğrudan sıralama butonları; yatay kaydırma yok. İY, detay, mevcut filtreler ve BSD PPDA V35 korunur.
 - Canlı asset /assets/admin-stats-terminal-v41-designer-v20-f6b3fef33feafdb1.js. Yedek /opt/capitale-stats-v2/designer-layout-v20-20261210/index.before.html ve terminal.before.js. Patch deployments/betcapitale/stats-designer-layout-v20-20261210.patch, commit 045ca2e1f600cd3d6287372c8927f9fa66b9f9db.
 - Staging/live QA PASS: TEAM_RIVAL_VALUES_PASS, COLUMN_SORT_PASS takım/rakip her iki yön, HALF_PASS, GROUPS_PASS (30 metrik), MOBILE_SORT_PASS, ALL_PASS. Altı ekran genişliğinde tüm gruplarda yatay taşma yok. Test tarayıcısı admin/software yanıtlarını taklit etti; gerçek salt okunur arşiv kullanıldı. Backend SHA-256 11cf1a8566bb48f56c7c92b4a228eea7bb01acbe711f035f8356db7dfb3285bc aynı. Yalnız frontend değişti.
+
+
+### 10 Aralık 2026 — Stats V21 sade maç tablosu
+
+- Kullanıcı V20 görünümünü reddetti. 16 temel metrik tekrar tek tabloda; diğer 14 gelişmiş metrik aynı tablonun ikinci sütun seçeneğinde. Renkli başlık kutuları ve beş kategori kaldırıldı; sabit T/R alt sütunları, bağımsız iki yönlü sıralama, seçili sütunda ölçülü turuncu vurgu. Takım ve skor hizası, İY ve maç detayı korunur. Dar içerikte etiketli alt satırlar; uzun takım isimleri kısaltılabilir.
+- Yayın öncesi eşzamanlı BSD Game V36 değişikliği tespit edildi; koruyucu doğrulama ilk yayını durdurdu. Yalnız profil bileşeni ve stil bölümü güncel kaynağa yeniden uygulandı, BSD V36 korunarak test ve yayın yapıldı.
+- Canlı asset /assets/admin-stats-terminal-v41-designer-v21-73870e4c951880b6.js. Yedek /opt/capitale-stats-v2/designer-layout-v21-20261210/index.before.html ve terminal.before.js. Patch deployments/betcapitale/stats-designer-layout-v21-20261210.patch, commit dfddb4a597194c6218611e7533ccac719a9d0ac8.
+- Staging/live QA: TEAM_RIVAL_VALUES_PASS, COLUMN_SORT_PASS her iki taraf ve yön, HALF_PASS, GROUPS_PASS 30 metrik, MOBILE_SORT_PASS, ALL_PASS. Altı genişlikte taşma kontrolü, gerçek salt okunur arşiv ve testte taklit admin yanıtları. Backend SHA-256 11cf1a8566bb48f56c7c92b4a228eea7bb01acbe711f035f8356db7dfb3285bc aynı.
