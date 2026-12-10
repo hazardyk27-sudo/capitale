@@ -2,7 +2,7 @@
 
 **Sorumlu:** TASARIMCI  
 **Belge amacı:** CAPITALE tasarımcısının sohbetler arası kalıcı belleği; yapılan bütün bilinen tasarım işleri, sürümler, onaylar, uygulanmış değişiklikler, doğrulamalar, yedekler ve sıradaki görevler.  
-**Son güncelleme:** 10 Aralık 2026 · Stats V16 gerçek ev/deplasman sırası canlı.
+**Son güncelleme:** 10 Aralık 2026 · Stats V17 kompakt kadro ekranı canlı.
 **Rol ve çalışma kuralları:** [tasarımcı.md](tasarımcı.md)  
 **Anayasa:** [AGENTS.md](AGENTS.md) · [MILESTONE.md](MILESTONE.md)
 
@@ -770,3 +770,10 @@ Her yeni işten sonra bu belgenin **1. bölümündeki güncel durumu** yenile ve
 - Kullanıcı incelenen takımın bütün maçlarda üstte gösterilmesini reddetti. Sl12History artık ev sahibini üstte ve deplasmanı altta gösterir. Tam maç/İY skorları ve tüm çift taraflı metrikler aynı sırada, seçili takım kalın beyaz/rakip gri. Tek taraflı gelişmiş metrikler seçili takımın satırında, rakip değer yoksa —; KG ve 2,5 gol maç düzeyinde kalır. Sıralama ve G/B/M hesabı seçili takım perspektifini korur. Açıklamalar güncellendi. V15 filtreleri ve tasarımı korunur.
 - Canlı asset /assets/admin-stats-terminal-v41-designer-v16-7d60bcfe3f8c2d54.js. Yedek /opt/capitale-stats-v2/designer-layout-v16-20261210/index.before.html ve terminal.before.js. Patch deployments/betcapitale/stats-designer-layout-v16-20261210.patch, commit 1ad42eff393c1be19b67237cf3d5c2d9020fce48.
 - Staging/live QA: gerçek arşivden Anderlecht 3 iç saha ve 7 deplasman maçında takım adları, skorlar, vurgu ve metrik sıralaması doğrulandı; iç/deplasman İY skor/metrik kontrolleri, profil filtreleri ve 320–1920px taşmasız görünüm PASS. Test tarayıcısında admin/software yanıtları taklit edildi, gerçek salt okunur arşiv kullanıldı. Backend SHA-256 11cf1a8566bb48f56c7c92b4a228eea7bb01acbe711f035f8356db7dfb3285bc aynı. Yalnız frontend değişti.
+
+
+### 10 Aralık 2026 — Stats V17 kadro ekranı
+
+- Kullanıcı kadro ekranının düzenlenmesini istedi. Ev sahibi solda, deplasman sağda; takım arması, diziliş, TD ve kadro durumu kompakt üst alanda. İlk 11 rating özeti tek şerit, forma numarası ve isim tek sütun. Son Maç / Son 5 / Son 10 / Sezon Geneli sırası ve kaynak rating hesapları korunur. Kesin, tahmini, kesinleşmemiş ve son maç kadroları açıkça etiketlenir. Dar ekranlarda iki panel alt alta gelir, tablo yatay taşmaz. Oyuncu mevkileri ve saha üzerinde diziliş eklenmedi; kaynakta doğrulanmış konum yok.
+- Canlı asset /assets/admin-stats-terminal-v41-designer-v17-5f08a0b4e01aba88.js. Yedek /opt/capitale-stats-v2/designer-layout-v17-20261210/index.before.html ve terminal.before.js. Patch deployments/betcapitale/stats-designer-layout-v17-20261210.patch, commit 0aa3129af16a4ef85e7b56437c52ca38b673cab2.
+- Staging/live QA: Anderlecht ve Hoffenheim 22 oyuncu, gerçek arşiv son maç ratingleri ve ilk 11 ortalamaları eşleşti. 320–1920px sekiz ekran genişliğinde taşma yok. Test tarayıcısında admin/software cevapları taklit edildi, gerçek salt okunur arşiv kullanıldı. AUTH 401. Backend SHA-256 11cf1a8566bb48f56c7c92b4a228eea7bb01acbe711f035f8356db7dfb3285bc aynı. Yalnız kadro frontend görünümü değişti.
