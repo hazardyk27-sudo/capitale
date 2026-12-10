@@ -2,7 +2,7 @@
 
 **Sorumlu:** TASARIMCI  
 **Belge amacı:** CAPITALE tasarımcısının sohbetler arası kalıcı belleği; yapılan bütün bilinen tasarım işleri, sürümler, onaylar, uygulanmış değişiklikler, doğrulamalar, yedekler ve sıradaki görevler.  
-**Son güncelleme:** 10 Aralık 2026 · CAPITALE Stats tasarım çalışması başlangıcı; geçmiş kayıt açığı henüz kapatılmadı.
+**Son güncelleme:** 10 Aralık 2026 · CAPITALE Stats Tasarım V1 canlı; frontend-only, backend değişmedi.
 **Rol ve çalışma kuralları:** [tasarımcı.md](tasarımcı.md)  
 **Anayasa:** [AGENTS.md](AGENTS.md) · [MILESTONE.md](MILESTONE.md)
 
@@ -646,3 +646,12 @@ Her yeni işten sonra bu belgenin **1. bölümündeki güncel durumu** yenile ve
 - Kullanıcı, her görüşmedeki önemli kararların ve yapılan işlerin bu günlüğe kaydedilmesinin zorunlu olduğunu tekrar teyit etti. Mevcut rol talimatındaki aynı oturumda güncelleme kuralı yürürlükte.
 - 23 Kasım sonrası eski çalışmaların günlükteki eksik kayıtları ayrı bir tamamlanmamış iş olarak duruyor. Bu başlangıç kaydı o arşiv boşluğunun kapatıldığı anlamına gelmez.
 - Bu oturumda Stats sayfası için kod, canlı site veya veri altyapısı değişikliği yapılmadı. İlk aşama: kullanıcının sayfanın amacı ve kapsamı hakkındaki görüşlerini almak; sonra tasarım seçeneklerini birlikte belirlemek.
+
+
+### 10 Aralık 2026 — CAPITALE Stats Tasarım V1 (canlı)
+
+- Kullanıcı el çizimiyle yeni Stats yerleşimini tarif etti: neredeyse boş sayfa, üstte marka ve yatay Lig / Takım / Oyuncu / TD İstatistikleri menüsü; solda Günün Maçları ve tıklayınca açılan lig grupları; sağda seçili maçın iki takım adı/logosu, lig, tarih, saat ve durum; altta Form / Takım Profili / Karşılaştırma / Kadro / Canlı / Lig Sıralaması sekmeleri. Form'da iki takımın son 10 maçı ayrı yan yana tabloda (lig, tarih, maç, skor, G/B/M). Okunması belirsiz son sekme Lig Sıralaması olarak yorumlandı. Koyu mevcut terminal paleti korundu; küçük turuncu marka vurgusu, responsive mobil düzen. Diğer sekmeler bilinçli olarak içeriksiz; sonraki kararlar kullanıcıyla birlikte verilecek.
+- Yalnız frontend: önceki TermTerminal ve veri yardımcıları kaldırılmadı, yeni StatsLayoutV1 export edildi. Var olan admin yetki kontrolü, PitchAPI takvim/kimlik kayıtları, Software ve salt okunur arşiv history bağlantıları kullanılır; mevcut logo katalogları güvenli eşleşme ile okunur, bulunamayan arma yerine takım baş harfleri. Sahte sonuç/metrik yok. Eski detay, canlı ve takım panelleri kaynakta korunuyor, yeni tasarımda henüz görünmüyor.
+- Canlı rota: https://betcapitale.com/admin/stats (admin erişimi). Frontend kaynak: /opt/capitale-stats-v2/terminal.js; yeni asset: /assets/admin-stats-terminal-v41-designer-v1-2c191bfce4255ba9.js. Sadece Stats importmap hedefi değiştirildi; v41 uyumlu ad ve kaynak güncellemesi gelecekteki frontend publish işlemi için. Patch: [deployments/betcapitale/stats-designer-layout-v1-20261210.patch](deployments/betcapitale/stats-designer-layout-v1-20261210.patch) (commit e576cf840e9cb1f185d477d4d0ffa95c44f163d3).
+- Yedekler: /opt/capitale-stats-v2/designer-layout-v1-20261210/index.before.html ve terminal.before.js. Eski asset /assets/admin-stats-terminal-v41-729b991d364dbd92.js duruyor. Aynı klasörde layout.js, staged dosyalar, manifest.json, desktop-live.png ve mobile-live.png mevcut.
+- QA: JS syntax PASS, staging ve canlı bundle tarayıcı testi PASS (yalnız test tarayıcısında admin/software yanıtı taklit edildi, gerçek yerel salt okunur arşiv yanıtları kullanıldı); iki takım için 10+10 kayıt, lig açma/kapatma, sekmeler, 1440/1024/768/390/320 px taşma yok, JS hata 0; gerçek yetkisiz admin ve archive HTTP 401, yetkisiz tarayıcı gate PASS, / ve /admin/stats HTTP 200. Backend SHA-256 11cf1a8566bb48f56c7c92b4a228eea7bb01acbe711f035f8356db7dfb3285bc değişmedi. Backend, arşiv DB, canlı motor, API ve timer dosyaları değiştirilmedi. Eski günlük kayıt açığı ayrıca duruyor.
