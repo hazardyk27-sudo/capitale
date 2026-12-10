@@ -2,7 +2,7 @@
 
 **Sorumlu:** TASARIMCI  
 **Belge amacı:** CAPITALE tasarımcısının sohbetler arası kalıcı belleği; yapılan bütün bilinen tasarım işleri, sürümler, onaylar, uygulanmış değişiklikler, doğrulamalar, yedekler ve sıradaki görevler.  
-**Son güncelleme:** 10 Aralık 2026 · Stats V7 rating dönem sıralaması canlı; backend değişmedi.
+**Son güncelleme:** 10 Aralık 2026 · Stats V8 kronolojik maç profili canlı; backend değişmedi.
 **Rol ve çalışma kuralları:** [tasarımcı.md](tasarımcı.md)  
 **Anayasa:** [AGENTS.md](AGENTS.md) · [MILESTONE.md](MILESTONE.md)
 
@@ -700,3 +700,10 @@ Her yeni işten sonra bu belgenin **1. bölümündeki güncel durumu** yenile ve
 - Kullanıcı rating dönemlerinin Son Maç → Son 5 → Son 10 → Sezon Geneli sıralanmasını istedi. Kadro iki takımın ilk 11 özet kartları ve oyuncu rating sütunları, Oyuncu İstatistikleri rating sütunları ve dönem seçimi bu sıraya getirildi. Mevcut açıklanmış kadro için Son Maç her oyuncunun son kayıtlı maçını; geçmiş kadro için aynı geçmiş maçın ratingini gösterir. Eksik son maç ratingi yerine eski rating kullanılmaz. Diğer sütunlar ve mevcut hesaplama mantığı korundu.
 - Yalnız Stats frontend terminal.js ve importmap hedefi değişti. Asset /assets/admin-stats-terminal-v41-designer-v7-73f9028fe6d39363.js. V6 yedekleri /opt/capitale-stats-v2/designer-layout-v7-20261210/index.before.html ve terminal.before.js. Patch [deployments/betcapitale/stats-designer-layout-v7-20261210.patch](deployments/betcapitale/stats-designer-layout-v7-20261210.patch), commit d4995ab08718b00f735e016102f1b1e8a860d31e.
 - QA staging/live: iki kadro kartı ve oyuncu sütun sırası doğrulandı, rating sıralaması ve gelişim grafiği çalışıyor; tüm paneller PASS, yetkisiz gate PASS. Backend değişmedi (SHA-256 11cf1a8566bb48f56c7c92b4a228eea7bb01acbe711f035f8356db7dfb3285bc). Diğer tasarım ve API altyapısı korunuyor.
+
+
+### 10 Aralık 2026 — CAPITALE Stats V8 takım profili maç bazlı görünüm (canlı)
+
+- Kullanıcı diğer bölümlerin de düzenlenmesini, özellikle takım profilindeki maçların yeniden eskiye sıralanmasını ve istatistiklerin yerleştirilmesini istedi. Takım Profili ve Takım İstatistikleri ortak profil bileşenine kronolojik maç tablosu eklendi. Genel, Hücum, Savunma / Pres, Oyun Karakteri gruplarında seçilebilir sütunlar; tarih, rakip/lig, saha, skor, G/B/M her grupta sabit. Rakip satırına tıklayınca seçili maçın takım/rakip karşılaştırması, ilk/ikinci yarı verileri ve gelişmiş istatistikleri açılır. Mevcut arşivde olmayan ölçümler — gösterilir. Son Maç, Son 5, Son 10, Sezon Geneli dönem karşılaştırma tablosu eklendi; filtreler bu sırada standartlaştırıldı (profil, karşılaştırma, TD). İç saha/deplasman filtresi önce, dönem sınırı sonra uygulanır. Eski metrik ortalamaları, periyotlar ve skor durumu tabloları korundu. Varsayılan profil Son 10. Renk ve genel sayfa yerleşimi aynı.
+- Yalnız frontend terminal.js ve Stats importmap hedefi değişti. Asset /assets/admin-stats-terminal-v41-designer-v8-8dd8288302d75c68.js. V7 yedekleri /opt/capitale-stats-v2/designer-layout-v8-20261210/index.before.html ve terminal.before.js. Patch [deployments/betcapitale/stats-designer-layout-v8-20261210.patch](deployments/betcapitale/stats-designer-layout-v8-20261210.patch), commit 292c8a8ae2ebb445ca0aba87f9ab3e73686bf457.
+- QA staging/live: Anderlecht son 10 maç ID sırası gerçek API ile birebir, ilk maç 29.11 Royal Antwerp, xG 1,59/xGA 0,20, topa sahip %52, şut 18, isabet 5, PPDA 11,12, field tilt %62,7. Son Maç/5/10/sezon ve saha filtreleri, detay açma, grup değişimi doğrulandı. Tüm paneller ve yetkisiz gate PASS. Test tarayıcısında admin/software yanıtları taklit edildi; gerçek salt okunur arşiv yanıtları kullanıldı. Backend SHA-256 11cf1a8566bb48f56c7c92b4a228eea7bb01acbe711f035f8356db7dfb3285bc aynı. Lig sıralaması için resmî puan tablosu bağlantısı hâlâ ayrı açık konu.
