@@ -343,6 +343,8 @@ Son güncelleme: 2026-12-07 (TSİ). Çalışma sürekliliği; resmî metodoloji 
 
 - 11 Aralık owner requested next-match coach separator directly below first upcoming fixture rather than above all upcoming rows. Published admin-stats-terminal-v41-coach-position-05b3dcf3009040ab.js; staged/live isolated browser QA passed exact adjacent IDs bsd_215672 then coach bar then bsd_215682, Sevilla no false warning, no other behavior changed. Rollback /opt/capitale-stats-v2/upcoming-coach-position-20261211.
 
+- 11 Aralık owner corrected upcoming fixture date ordering: default descending dates now farthest of next3 first, nearest last immediately above past section; ascending date sort places historical section first and upcoming in ascending order. Coach warning remains directly below nearest upcoming fixture by ID, not index. Published admin-stats-terminal-v41-upcoming-order-4cb9dc7d2bd3944c.js; staged and live isolated browser QA both date directions, Elche coach bar, Sevilla no warning, past counts and mobile overflow pass. No backend or unrelated changes. Rollback /opt/capitale-stats-v2/upcoming-date-order-20261211.
+
 ## Süreklilik ve rol sınırı
 - Yeni ANALYST sohbetinde bu dosyayı bir kez oku; yalnız kendi atanmış işini sürdür, yeni kullanıcı talebi öncelikli. Başka agentın aktif maçı/raporu üzerinde çalışma.
 - Önemli her iş/mesaj bitmeden önce güncel notu kontrol et; karar, gerçek sonuç/rapor referansı, hata, engel, yarım kalan iş ve sonraki adımı kaydet. Tekrarları birleştir; eski notları temizle; hedef 40 satırdan az. GitHub main yazımını doğrula, başarısızlığı bildir.
