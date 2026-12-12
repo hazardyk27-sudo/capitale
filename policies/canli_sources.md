@@ -23,3 +23,7 @@ The above shared data/source requirements apply to both. References to RULE meth
 
 ## VISION — BSD primary live authority (owner decision 2026-12-12)
 VISION only: BSD is primary for live score/period/clock and reconciled actions. Missing/stale Pitch is supplementary-data absence, not an exclusion when BSD internal score path and raw goal clusters are consistent and fresh. Fresh actual score/period conflicts and unresolved BSD goal/cancellation/revision problems still block recommendation. Pitch stale possession must not be presented as current; use —. Pitch may corroborate cancellations, not replace missing BSD evidence. RULE remains unchanged; source permissions unchanged. Outcome verification standard remains separate from prediction eligibility.
+
+
+## RULE v1.2 — BSD primary alignment (owner decision, 2026-12-12)
+RULE K12 now also uses BSD as primary live authority; earlier VISION-only scope does not prohibit this RULE change. Stale/missing Pitch or matching score with lagging clock is auxiliary absence; fresh actual score/period disagreement blocks. BSD identity, mapped fixture, fresh event/actions, uniquely matched goal path, revision/quarantine and explicit cancellation corroboration remain mandatory. Current BSD possession if valid and fresh, otherwise fresh matching Pitch, otherwise missing; never infer period possession. Historical missing is context, not score truth. No new sources or change to outcome standard. VISION unchanged.
