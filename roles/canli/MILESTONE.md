@@ -40,3 +40,6 @@ Calendar midnight gap fixed using final live-engine fallback until durable archi
 
 ## 2026-12-12 — Grouped STATS performance table (deployed, owner authorized)
 Three normal metric groups, paired team/opponent, omitted normal metrics moved to advanced, second half then first half expansion. Read projection exposes validated full xT and provider half setpiece xG; no invented half advanced values. Stage/live QA PASS on Elche, alignment and mobile horizontal scroll verified; auth intercepted, user's session untested. Backup /opt/capitale-stats-v2/grouped-history-20261212. No collection/model/DB mutation.
+
+## 2026-12-12 — Independent team history for BSD-only fixtures (deployed, owner authorized)
+Separated verified archive club IDs from fixture identity; removed blanket native UI history block, actual BSD result/H2H fallback, explicitly labeled prior-season fallback for native current-empty. Stage/live QA PASS Hull/Spurs, Feirense, Amiens, Bolton regression. Native Dec12 coverage 2 both/5 one/50 neither of57; true data/identity gaps remain, not fabricated. Backup /opt/capitale-stats-v2/native-team-history-20261212. No DB/collector changes; read service active. See sohbet.md.
