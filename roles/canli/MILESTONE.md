@@ -95,3 +95,6 @@ K7 requires verified match-to-date possession percentages for both teams in ever
 
 ## 2026-12-12 — Possession field mandatory (ACTIVE)
 Owner requested possession in every output. K7 and startup add both teams' match-wide observed possession in a separate short line with source clock; missing/stale explicitly identified. No inferred rolling possession or model change.
+
+## 2026-12-12 — Kalan süre kapısı (ACTIVE owner decision)
+Owner requires goal recommendations account for remaining time, explicitly no first-half goal recommendation at minute44. K8 mandatory: conservative implementation minimum5 regular minutes (40:00/85:00 cutoff), same-half full10-minute horizon only if available, distinct shorter half-end target if >=5min and all evidence gates pass; no stoppage-time assumption/override, explicit remaining time and target. Not a validated performance threshold. No production/model changes.
