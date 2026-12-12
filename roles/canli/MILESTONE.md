@@ -68,3 +68,7 @@ Actual tactical prior tested 15 leagues8272 paired team rows,31/114 team-side co
 
 ## 2026-12-12 — Historical score-state prior (EXPERIMENTAL)
 138 teams,5363 candidate historical team-match rows,5684 eligible score states and4006 postgoal rows. Reused157 windows; complete state37,postgoal8. Dec11 reaction .940383 -> +state .914461; Dec12 .914775 -> .914909. Historical path/venue/opponent/ingestion as-of limitations; no independent gain. /opt/capitale-stats-v2/research/goal-score-prior-v1/. No deployment.
+
+
+## 2026-12-12 — CANLI son10 ve çizgi grafik (ACTIVE presentation)
+Owner requested additional last10 stats and explicitly rejected bar chart in favor of line chart. Method I and startup updated: two-team last10 shots/raw xG by origin and supported box/open entry waves, then two-line rolling 5-minute raw xG plotted each minute over last10 with real clock, coverage/missing caveats. H otherwise unchanged. No production or prediction model changes.
