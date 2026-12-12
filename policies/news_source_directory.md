@@ -1,11 +1,17 @@
 # CAPITALE — NEWS closed source directory
 Status: CANONICAL closed allowlist for NEWS v2.1
-Version: 2.0
+Version: 2.1
 Effective: 2026-11-24
 
-The existing named entries below are unchanged. They are the only allowed NEWS research sources. For each match scan all applicable entries for both clubs' domestic countries plus all international entries, deduplicating shared URLs. Use relevant local-language queries and source-restricted search. UEFA is an existing listed source. Do not discover or use unlisted sources, including previously suggested dynamic official/local/social channels. If a country is absent use the international list only. The owner alone can expand the list.
+The existing named editorial entries below are unchanged. Together with the explicitly approved BSD availability source below, they are the only allowed NEWS research sources. For each match scan all applicable entries for both clubs' domestic countries plus all international entries, deduplicating shared URLs. Use relevant local-language queries and source-restricted search. UEFA is an existing listed source. Do not discover or use unlisted sources, including previously suggested dynamic official/local/social channels. If a country is absent use the international list only. The owner alone can expand the list.
 
 Entry access checks below are historical 2026-11-24 observations, not live article access guarantees. Try each applicable entry; if blocked or empty, record and move on. Do not bypass access restrictions or require new sources to compensate.
+
+## Primary structured availability source — owner-approved 2026-12-12
+
+- BSD (Bzzoiro Sports Data), international/all covered competitions: `https://sports.bzzoiro.com/api/v2/events/{event_id}/lineups/` (authorized existing server access; no credentials in reports). First check for both teams' player availability and lineups. Source observations only; verify independently against the listed editorial outlets. Live pre-match access verified on three fixtures on 2026-12-12; complete league coverage not established.
+
+For every neutral fixture, first attempt the authorized BSD (Bzzoiro Sports Data) `GET /api/v2/events/{event_id}/lineups/` endpoint. Verify fixture/team identity and record event ID, retrieval time, provider `updated_at`, `lineup_status`, and both teams' `unavailable_players` (player ID/name, status, reason). Use the configured server credential without exposing it; respect quotas. BSD is the first structured availability source, not independent confirmation of its own claims. During the mandatory approved-outlet scan, seek current independent confirmation of each material BSD absence/return/rotation claim for the target fixture; preserve conflicts and source dates. If not corroborated, explicitly label BSD-only / unverified (UNKNOWN or DOUBTFUL as supported), never CONFIRMED_OUT solely from an injury-list entry. An empty list is not proof of full fitness; missing, stale, unmapped or inaccessible responses are coverage limitations. Predicted lineups are not confirmed starters. No future data, odds, other-role reports or new unlisted outlets. No infinite retries; actual attempt plus disclosed limitation is valid.
 
 ## Named source entries
 
@@ -66,4 +72,4 @@ Entry access checks below are historical 2026-11-24 observations, not live artic
 | Slovakia | Slovak | Sportnet | https://sportnet.sme.sk/futbal/ | READABLE | Slovak football; some premium |
 
 ## Scan rule
-Actually search each applicable outlet, open accessible relevant articles, cite direct article URLs and record a compact outcome per outlet. Follow relevant article updates only within this list. No external discovery, all-world scan, forced news count, JSON audit or validator. Missing access or no news is a valid completed attempt. Preserve the date/cutoff distinction and uncertainty. See methods/news_methodology.md.
+First attempt BSD, then actually search each applicable outlet, open accessible relevant articles, cite direct article URLs and record a compact outcome per outlet. Follow relevant article updates only within this list. No external discovery, all-world scan, forced news count, JSON audit or validator. Missing access or no news is a valid completed attempt. Preserve the date/cutoff distinction and uncertainty. See methods/news_methodology.md.
