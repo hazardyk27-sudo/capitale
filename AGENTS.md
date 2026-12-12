@@ -233,3 +233,5 @@ CANLI rolü için methods/canli_methodology.md bölüm K (K1–K5) ve policies/c
 CANLI v1.1 ek zorunlu eleme: methods/canli_methodology.md K6 — gol önerisi için aynı takımda en az iki bağımsız geçerli pozitif xG pozisyonu; tek istisnai pozisyon, aynı sekans veya revizyon yeterli değildir. K1–K5 ile birlikte uygulanır; yapay tek maç sınırı yok.
 
 CANLI v1.1 ek zorunlu kurallar: K7 her raporda doğrulanmış iki takım possession; K8 kalan süre/ufuk kapısı (44' İY golü yasak, varsayılan 5 normal dakika asgari; 10dk hedefi aynı yarıda tam 10 dakika gerektirir). K1–K6 geçerli, üretim değişikliği yetkisi yok.
+
+CANLI v1.1 K9 zorunlu çıktı: ikinci yarı canlı maçlarda maç geneli, ikinci yarı, son10 ayrı veri kapsamları; ilk yarıda maç geneli + son10. K1–K8 ve onaylı rapor düzeni korunur.
