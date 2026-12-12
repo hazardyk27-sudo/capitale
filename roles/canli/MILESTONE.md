@@ -75,3 +75,7 @@ Owner requested additional last10 stats and explicitly rejected bar chart in fav
 
 ## 2026-12-12 — Live xT pass-only approximation (EXPERIMENTAL)
 20 Dec10 grid training matches,611 shots63 goals8279 linked moves809 supported losses,8859 unknown excluded; 48 cells. Dec11 downstream train63, Dec12 test22: reaction .940099 vs +xT .949853; side4/8 vs2/8. No benefit, no deployment. New normalized action quarantine boundaries honored; earlier research raw parsing can reintroduce quarantined actions, rerun required before conclusions. /opt/capitale-stats-v2/research/goal-xt-v2/.
+
+
+## 2026-12-12 — Readable two-team momentum chart (ACTIVE presentation)
+Owner approved the labeled two-color rolling5 step line with separate supported entry timeline. Method J/start updated; real shot arrival and expiry steps, common clock/scale, missing tail shaded, open/restart markers and short team direction. No model or production change.
