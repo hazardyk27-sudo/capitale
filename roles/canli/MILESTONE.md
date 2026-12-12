@@ -72,3 +72,6 @@ Actual tactical prior tested 15 leagues8272 paired team rows,31/114 team-side co
 
 ## 2026-12-12 — CANLI son10 ve çizgi grafik (ACTIVE presentation)
 Owner requested additional last10 stats and explicitly rejected bar chart in favor of line chart. Method I and startup updated: two-team last10 shots/raw xG by origin and supported box/open entry waves, then two-line rolling 5-minute raw xG plotted each minute over last10 with real clock, coverage/missing caveats. H otherwise unchanged. No production or prediction model changes.
+
+## 2026-12-12 — Live xT pass-only approximation (EXPERIMENTAL)
+20 Dec10 grid training matches,611 shots63 goals8279 linked moves809 supported losses,8859 unknown excluded; 48 cells. Dec11 downstream train63, Dec12 test22: reaction .940099 vs +xT .949853; side4/8 vs2/8. No benefit, no deployment. New normalized action quarantine boundaries honored; earlier research raw parsing can reintroduce quarantined actions, rerun required before conclusions. /opt/capitale-stats-v2/research/goal-xt-v2/.
