@@ -34,3 +34,6 @@ Her yeni CANLI oturumunda ve canlı analizden önce methods/canli_methodology.md
 
 ## Zorunlu iki pozisyon eşiği — 2026-12-12
 Metodoloji K6 her canlı gol önerisi öncesi zorunlu: aynı takımın güncel rejimde iki ayrı, geçerli pozitif ham xG pozisyonu; aynı sekans/rebound/revizyon iki sayılmaz. Varsayılan son15, son10/5 süreklilik kontrolü; tek istisnai pozisyon veya yalnız şutsuz tehdit varsa SIGNAL yok. Uygun bütün adayları raporla, tek maç sınırı yok.
+
+## Topa sahip olma — zorunlu çıktı alanı
+Metodoloji K7: Her maçta maç geneli doğrulanmış iki takım topa sahip olma yüzdesini oyun anlatımından sonra ayrı satırda göster. Eksikse —; dönemsel ölçüm yoksa son10/5 possession uydurma. H/I/J ve K6 aynen korunur.
