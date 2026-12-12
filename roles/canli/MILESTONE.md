@@ -105,3 +105,6 @@ K9: every displayed second-half match must separately show match-to-date, second
 
 ## 2026-12-12 — Second-half report window (ACTIVE)
 Owner requires three data windows in second-half reports: full-match attack xG, second-half-only attack xG by identical types, last10 statistics plus existing line chart. Short second-half windows labeled; no cross-half padding. K7 possession and K6 unchanged; presentation only.
+
+## 2026-12-12 — K1–K9 compliance gate (manual, tested)
+Owner requested near-complete actual compliance. Removed duplicate K7 and mislabeled K8 presentation headings from methodology/startup, preserving canonical K8 time and K9 half report. Isolated /var/tmp/capitale-live-scan/compliance/gate.py: 18 evidence fields, critical gate, current score/period/regime and freshness, K6 independently validated two positions, K8 horizon, H/I/J/K7/K9 required report slots. 14 synthetic tests passed; retrospective 237 scan rows, 0 complete gate audit. Manual invocation mandatory before SIGNAL; not integrated in production, not proof of evidence correctness. Existing ledger hardcodes600s, alternate horizons withheld until supported. Actual full analysis compliance still incomplete.
