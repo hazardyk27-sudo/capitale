@@ -62,3 +62,6 @@ Kullanıcı Pisa–Ascoli 13' örneğini yeniden ve açıkça zorunlu format ola
 
 ## 2026-12-12 — Commentary numeric ablation and manual forecast ledger
 69 matches157 reused windows. Dec12 base .941419 / reaction+persistence .914775 / plus numeric commentary .916083; conditional side5/8,5/8,3/8. No proven gain, qualitative WS+ remains primary. 106/157 complete commentary features. Research ledger append-only API/hash-chain, 5 synthetic checks, Pisa retrospective WATCH review (not prospective success), 2 verified records. No automated settlement/deployment. /opt/capitale-stats-v2/research/{goal-commentary-v2,canli-forecast-ledger}/.
+
+## 2026-12-12 — Opponent-style prior and shotless sequence ablations (EXPERIMENTAL)
+Actual tactical prior tested 15 leagues8272 paired team rows,31/114 team-side coverage,23/157 complete windows. Dec12 reaction+persistence .914775 vs +style .914306; Dec11 worse .980691 vs .940383. Shotless closed linked box-entry/no-retained-shot features complete107/157, Dec12 .898442 vs .914775, Dec11 worse .947196 vs .940383, conditional side unchanged5/8 on Dec12. No proven generalizable uplift. Both reused developmental windows, no deployment. /opt/capitale-stats-v2/research/{goal-tactical-v1,goal-shotless-v1}/. See sohbet for method and caveats.
