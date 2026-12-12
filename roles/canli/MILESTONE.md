@@ -43,3 +43,6 @@ Three normal metric groups, paired team/opponent, omitted normal metrics moved t
 
 ## 2026-12-12 — Independent team history for BSD-only fixtures (deployed, owner authorized)
 Separated verified archive club IDs from fixture identity; removed blanket native UI history block, actual BSD result/H2H fallback, explicitly labeled prior-season fallback for native current-empty. Stage/live QA PASS Hull/Spurs, Feirense, Amiens, Bolton regression. Native Dec12 coverage 2 both/5 one/50 neither of57; true data/identity gaps remain, not fabricated. Backup /opt/capitale-stats-v2/native-team-history-20261212. No DB/collector changes; read service active. See sohbet.md.
+
+## 2026-12-12 — Goal Engine V2 initial state-sensitive diagnostic (EXPERIMENTAL)
+Actual isolated two-stage test, train105/275, partial Dec12 holdout14/30 with7 goals. V1 context loss .735068 vs V2 context .736632, raw live .752183, state .691700; state Brier .376525, conditional side5/7 vs V1 3/7. No >=.60 goal signals. Small sample, state completeness12/30, 19 final/score conflict matches,207 uncertain windows; live counter semantics and archive prior as-of unverified. Dec12 partial holdout consumed. No publication. Files /opt/capitale-stats-v2/research/goal-engine-v2-20261212; see sohbet for hashes and caveats.
