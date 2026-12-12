@@ -88,3 +88,6 @@ Owner closed current research round and requested mandatory GitHub rules. Canoni
 
 ## 2026-12-12 — Zorunlu iki bağımsız pozisyon kapısı (ACTIVE, owner approved)
 Owner rejected recommendation based on one exceptional chance; K6 mandates at least two independent valid positive raw-xG positions by the same team, default current score/card regime within last15 same half (implementation choice, not user-specified), recent10/5 continuity and all K gates. Same possession/rebound/revision not multiple; no sum across teams for match goal. No automatic recommendation from threshold alone. Report all qualified candidates, no single-match cap. Documentation only; no production/model change.
+
+## 2026-12-12 — Possession display (ACTIVE owner decision)
+K7 requires verified match-to-date possession percentages for both teams in every displayed match, separate line after narrative; no inferred interval possession or missing-as-zero. Existing H/I/J, K1–K6 unchanged. Documentation only.
