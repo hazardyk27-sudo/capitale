@@ -1,7 +1,7 @@
 # CAPITALE — System Constitution
 
 Status: CANONICAL
-Version: 1.28
+Version: 1.29
 Last updated: 2026-12-12
 
 > **CURRENT DEFAULT — REAL BROWSER UI 2026-11-20:** SXF → ANALYST → NEWS → FINAL; each specialist **opens its own authenticated /admin/software?agent=<role> page, enters its COMPLETE report in its OWN on-page editor and clicks Save**. FINAL reads the three full original reports visually on the site and saves its final decision in a separate FINAL box. The old CLI report uploader, JSON API and private inbox are NOT the default agent workflow. Live SXF FINAL_SIGNAL source sync still runs automatically. At least 1–3 verified SXF findings per match/selection; source isolation intact. Login and real browser-control capability are mandatory; never claim clicks/verified site save if browser interaction was unavailable. See `prompts/manual_report_chain.md` v4.10.
@@ -43,7 +43,7 @@ Only FINAL may see all four completed department reports at the same time.
 
 ANALYST may use historical/current-season football performance, match, statistical, and tactical evidence permitted by its source policy. HUMAN material is researched by the same ANALYST after the DATA baseline is frozen; use only separable football observations, ignore/log accidental prohibited exposure, and independently verify. HUMAN is a source category, not an agent. It may not use current news, betting/odds/market-flow data, SmartXFlow, or Polymarket.
 
-NEWS may use only the named entries in policies/news_source_directory.md, not new or dynamically discovered outlets. Scan both countries' applicable listed sources and the international list; neutral fixture until report freeze. No odds, market flow, SmartXFlow, Polymarket or other departments.
+NEWS may use only the named entries in policies/news_source_directory.md, including the owner-approved BSD structured availability endpoint (operational revision 2.1.2, 2026-12-12). First attempt BSD for both teams, then independently verify material claims within the mandatory scan of both countries' applicable listed outlets and the international list; no new or dynamically discovered outlets. Uncorroborated BSD records are not confirmed absences. Neutral fixture until report freeze. No odds, market flow, SmartXFlow, Polymarket or other departments.
 
 SXF may use SmartXFlow data only. It may not use team form, current news, Polymarket, or other department reports. Its current DRAFT v0.4 core engines and exact per-match as-of rule are defined in its role/method/schema files.
 
