@@ -79,3 +79,6 @@ Owner requested additional last10 stats and explicitly rejected bar chart in fav
 
 ## 2026-12-12 — Readable two-team momentum chart (ACTIVE presentation)
 Owner approved the labeled two-color rolling5 step line with separate supported entry timeline. Method J/start updated; real shot arrival and expiry steps, common clock/scale, missing tail shaded, open/restart markers and short team direction. No model or production change.
+
+## 2026-12-12 — Quarantine fix, corrected replay, disjoint validation and first prospective shadow record
+Research safe parser fixes raw/normalized type mismatch and preserves quarantine boundaries; unit test passed. Replayed matched157 windows and 135 old shot windows, reran shotless and corrected downstream fits. Dec12 reaction+persistence .893770 vs base .941419, side5/8 unchanged. Separate disjoint5 matches11 windows baseline1.009051 vs combined1.070892, all side3/5, no evidence of uplift. Corrected frozen candidates saved; one-shot shadow recorded Wieczysta–Radomiak61:36 2–1, outcome pending, ledger3 verified records. Research only, no automatic service/production changes. /opt/capitale-stats-v2/research/goal-quality-fix-20261212/. Prior affected metrics superseded; see sohbet.
