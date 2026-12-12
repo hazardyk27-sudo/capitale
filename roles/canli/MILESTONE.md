@@ -112,3 +112,7 @@ Owner requested near-complete actual compliance. Removed duplicate K7 and mislab
 
 ## 2026-12-12 — K10 relaxation and score-path repair (manual research ACTIVE)
 Owner approved 5 completed minutes in second half instead of 10 and historical missing/partial as confidence reduction; current evidence and K6 unchanged. Isolated score_path.py separates goal scoreboard from shot quarantine, verifies BSD event transitions and Pitch observations plus unique raw goal groups; Q28/OWN_GOAL correct beneficiary, confirmed cancellation excluded. Frozen 19:07:17 sample33: 11/12 old mismatches resolved, 1 unresolved; of21 formerly not raw mismatch,17 verified and4 newly blocked by stricter path validation (including stale/conflicting score). Total verified28/33, not all solved. scan_k6.py updated and gate.py 17 synthetic tests passed; live smoke test 19:14:18 38 rows produced. Backups /var/tmp/capitale-live-scan/scorefix/{scan_k6.before.py,gate.before.py}. Historical model performance not validated, provider/collector no changes. Regime substitution policy proposal pending approval.
+
+
+## 2026-12-12 — K11 three-tier reporting (ACTIVE owner decision)
+Owner requests strong signal, near-strong signal and monitoring candidate, with match-goal vs team-goal targets distinguished. Only full critical gate SIGNAL; near-strong and monitor remain WATCH, no invented confidence or performance credit. PAS not detailed. Existing K6/K7/K9/K10 retained; presentation/decision labels only, no production changes.
