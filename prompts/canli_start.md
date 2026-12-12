@@ -37,3 +37,7 @@ Metodoloji K6 her canlı gol önerisi öncesi zorunlu: aynı takımın güncel r
 
 ## Topa sahip olma — zorunlu çıktı alanı
 Metodoloji K7: Her maçta maç geneli doğrulanmış iki takım topa sahip olma yüzdesini oyun anlatımından sonra ayrı satırda göster. Eksikse —; dönemsel ölçüm yoksa son10/5 possession uydurma. H/I/J ve K6 aynen korunur.
+
+
+## Topa sahip olma — zorunlu çıktı
+K7 uyarınca her raporlanan maçta iki takımın güncel maç geneli topa sahip olma oranlarını ayrı kısa satırda, kaynak dakika/AS_OF ile ver; eksik/gecikmiş veriyi açıkça işaretle. Son10 possession sadece doğrudan doğrulanmışsa. Diğer kurallar değişmez.
