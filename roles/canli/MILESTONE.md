@@ -59,3 +59,6 @@ Implemented and tested 69 matches157 windows, Dec12 10/22 baseline .941419 vs pe
 
 ## 2026-12-12 — Nihai CANLI rapor şablonu H (ACTIVE, owner approved)
 Kullanıcı Pisa–Ascoli 13' örneğini yeniden ve açıkça zorunlu format olarak verdi. Metodoloji H, önceki E/F/G sunumlarını geçersiz kılar: tek maç başlığı, 2–3 cümle, üç sütunlu maç geneli hücum xG tablosu (kanat organizasyonu ve belirsiz ayrı), ardından ayrı Gol adayı, Neden ve gerekiyorsa PAS satırları. Örnek tam olarak metodolojiye eklendi. Varsayılan 10 maç dakikası ufku ve kaynak/analiz kuralları korunuyor; bu yalnız çıktı biçimi değişikliğidir, model veya üretim değişikliği yok.
+
+## 2026-12-12 — Commentary numeric ablation and manual forecast ledger
+69 matches157 reused windows. Dec12 base .941419 / reaction+persistence .914775 / plus numeric commentary .916083; conditional side5/8,5/8,3/8. No proven gain, qualitative WS+ remains primary. 106/157 complete commentary features. Research ledger append-only API/hash-chain, 5 synthetic checks, Pisa retrospective WATCH review (not prospective success), 2 verified records. No automated settlement/deployment. /opt/capitale-stats-v2/research/{goal-commentary-v2,canli-forecast-ledger}/.
