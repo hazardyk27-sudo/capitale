@@ -1,7 +1,7 @@
 # CAPITALE — Milestone Log
 
 Status: CANONICAL PROJECT HISTORY
-Last updated: 2026-11-06
+Last updated: 2026-12-12
 
 This file records active state, decisions, superseded rules, technical debt, and next work. Historical decisions are never deleted; replaced rules are marked SUPERSEDED.
 
@@ -1153,3 +1153,6 @@ Independent video: created archive-v1/video_validation_v1.md, video_validation_c
 
 ## 2026-12-12 — CANLI / Canlıcı v1.0 role bootstrap (owner-approved)
 User requested separate live specialist for tactical match analysis, goal prediction research, planning, and mandatory GitHub conversation continuity. Created roles/canli.md, prompts/canli_start.md, roles/canli/SYSTEM.md, roles/canli/MILESTONE.md, roles/canli/sohbet.md, methods/canli_methodology.md, policies/canli_sources.md and roles/canli/history/analyst-live-handoff-2026-12-12.md. AGENTS registry now recognizes seventh independent role; “sen canlıcısın” selects CANLI, not automatic live scan. Existing live experiment history copied from ANALYST, preserved in original; ongoing live research belongs in CANLI files. Current next task is proposed Goal Engine V2 two-stage hazard/conditional next scorer, team-normal live deviations and fresh chronological validation; previous models did not beat overall baseline. Documentation-only: no production changes, model training, collector, Software, other role method or scheduled agent. Future per-turn notes belong in CANLI sohbet, role milestones in its own MILESTONE; root log for project-level changes.
+
+## 2026-12-12 — NEWS v2.1.2 BSD-first (ACTIVE)
+Owner approved BSD as the first structured availability source, using existing authorized `/api/v2/events/{event_id}/lineups/` access. Actual pre-match responses verified for Levante–Alavés, Cagliari–Venezia and Köln–Leipzig, with injury/suspension records. The general fixture catalog did not contain unavailable_players. Independent verification against the existing approved editorial list remains mandatory to attempt; BSD-only claims remain unverified. No broader source expansion, scoring, other-role or delivery changes. Supersedes only conflicting closed-list/order wording in earlier NEWS revisions; historical reports immutable. Full league coverage and automated pre-match collection are not yet implemented/verified.
