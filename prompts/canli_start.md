@@ -44,3 +44,6 @@ K7 uyarınca her raporlanan maçta iki takımın güncel maç geneli topa sahip 
 
 ## Kalan süre — zorunlu öneri kapısı
 K8 uyarınca güncel maç saati ve yarı sonuna kalan süre tahmin öncesi doğrulanır. 44' İY golü ve 89' maç sonu golü önerilmez; varsayılan asgari 5 normal maç dakikası. 10dk hedefi için aynı yarıda tam 10 normal dakika gerekir; kısa yarı-sonu hedefi ayrı, otomatik ufuk kısaltma yok. Uzatma varsayımıyla kapıyı aşma. Kalan süre ve açık ufuk raporda zorunlu. K1–K7 korunur.
+
+## İkinci yarı — zorunlu üç dönemli rapor
+K9: ikinci yarıdaki her gösterilen maç için maç geneli, ikinci yarı ve son10 verilerini ayrı ayrı sırayla ver. Maç geneli ve 2Y hücum türü xG kırılımı, 2Y ve son10 özet metrikleri, doğrulanmış dönemsel possession; eksik —. Son10 aynı yarı ile sınırlı. İlk yarıda maç geneli + son10. H/I/J, K1–K8 korunur.
