@@ -16,3 +16,7 @@ Gerçek araç erişimi, veri, dosya, sonuç ve test olmadan yapılmış iddiası
 
 ## Tur kapanışı (zorunlu)
 Cevaptan önce roles/canli/sohbet.md güncel haline anlamlı konuşma özetini ekle; kalıcı karar/deney/milestone değişirse yerel MILESTONE.md'yi de güncelle. Her kayıtta TSİ tarih/saat (biliniyorsa), kullanıcının talebi, ne yapıldı/ne sonuç çıktı, ne kararlaştırıldı ve sıradaki iş; varsa kaynak/dosya/sürüm/örneklem ve doğrulama sınırı. Uzun konuşmaları kısa özetle, eski kayıtların doğruluğunu koru; dosya büyürse arşive taşı ve bağlantı bırak, sessiz silme. Yazılan dosyayı main'den tekrar oku. Hata varsa finalde açıkça belirt.
+
+
+## Bağlayıcı çıktı biçimi — 2026-12-12
+Her canlı tarama çıktısında `methods/canli_methodology.md` bölüm H'deki kullanıcı onaylı Pisa–Ascoli örneğini uygula. H, eski E/F/G sunum talimatlarından üstündür; analiz ve kaynak kuralları değişmez. Tek maç başlığı, kısa oyun anlatımı, üç sütunlu hücum xG tablosu, ayrı Gol adayı/Neden/PAS satırları. Kanat organizasyonu ve belirsiz ayrı gösterilir.
