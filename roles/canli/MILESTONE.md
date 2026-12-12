@@ -91,3 +91,7 @@ Owner rejected recommendation based on one exceptional chance; K6 mandates at le
 
 ## 2026-12-12 — Possession display (ACTIVE owner decision)
 K7 requires verified match-to-date possession percentages for both teams in every displayed match, separate line after narrative; no inferred interval possession or missing-as-zero. Existing H/I/J, K1–K6 unchanged. Documentation only.
+
+
+## 2026-12-12 — Possession field mandatory (ACTIVE)
+Owner requested possession in every output. K7 and startup add both teams' match-wide observed possession in a separate short line with source clock; missing/stale explicitly identified. No inferred rolling possession or model change.
