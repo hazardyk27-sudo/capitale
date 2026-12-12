@@ -1,0 +1,27 @@
+# CANLI — Milestone
+ACTIVE ROLE v1.0 | 2026-12-12
+CANLI'nın teknik kararları, gerçek deneyleri ve açık işleri; geçmişi silme, eski sürümü superseded olarak işaretle. Ayrıntılı tarihsel kaynak: history/analyst-live-handoff-2026-12-12.md.
+
+## 2026-12-11 — Manuel V1.5 + Attack V3 (EXPERIMENTAL)
+İki tarafın kronolojik oyun mekanizması, tekrar eden tehlike, skor sonrası rejim, son 15/10/5, possession ve şut türü/raw xG tablosu. Tek duran top veya toplam xG ile seçim yapma. V3 46 canlı exportta unknown 671/1134→315/1134; 11 manuel regresyon ve yapısal testler geçti. Bu kapsama artışı, bağımsız sınıflandırma doğruluğu veya gol tahmini başarısı değildir. Şutsuz tür ve duplicate belirsizliği sürüyor.
+
+## 2026-12-12 — STATS tahmini geçiş xG (mevcut yayın)
+Şut bazlı Pitch FastBreak proxy: 38.945 test şutu, MAE .14151 vs .16391 sabit referans; 77 lig/385 maç kalite örneği, 598 tahmin,172 unavailable,3 geçerli sıfır. Bağımsız gerçek kontra etiketi yok; ayrı sağlayıcı değeri korunuyor. CANLI yeniden deploy etmedi.
+
+## 2026-12-12 — Goal Engine V1 ve Action Value V1 (EXPERIMENTAL)
+Goal Engine: 59 maç, Dec10 eğitim33/72 pencere, Dec11 test26/63. Logloss context .94325, Pitch .96329, BSD 1.01025, hybrid 1.00945. Referans geçilmedi. Action Value: 39 maç/54.420 aksiyon, 23/16 maç split. xT kapalı possession proxy Brier .006005 vs .005467; VAEP score logloss .081320 vs .080946 constant/.079835 location; concede .031932 vs .032909 constant. SPADL tam değil, receive-time ve final revizyon sorunu, canlı başarı yok. Yayın yok.
+
+## 2026-12-12 — Takım/rakip profili (EXPLORATORY)
+34.604 takım-maç/75 lig. Altı stil boyutu: territory, buildup, direct, press, regain, deep proxy. xG MAE .5926→.5783, xGA .5998→.5776. Küçük rakip alt grupları, coach/score-state eksik, tarihsel as-of doğrulanmadı. Diğer yetkili çalışmada STATS stil radar ekranı yayınlanmış (ANALYST son devir kaydı); bu yalnız tanımlayıcı profil, tahmin başarısı değil.
+
+## 2026-12-12 — Pitch-only değer prior (DIAGNOSTIC)
+62 eğitim maç/165 pencere,43 test maç/110 pencere; 43 gol,67 none. 4.003 geçmiş takım-maç/252 takım, xT/VAEP/PV çiftleri249/275 tam. Context logloss .941346, next-side 26/43; +live .973531,25/43; +historical value .943398,28/43; +live+value .978826,27/43; +full profile .984981,27/43. Genel iyileşme yok. Dec11 tekrar kullanıldı, bağımsız test değil; arşiv revizyonu as-of doğrulanmadı. /var/tmp/capitale-pitch-prior-diagnostic.py ve .json. Üretim değişmedi.
+
+## 2026-12-12 — CANLI rolü oluşturuldu (ACTIVE)
+Kullanıcı bağımsız canlı uzmanı, özel sohbet.md, milestone ve sistem dosyaları, yeni sohbette “sen canlıcısın” başlangıcı istedi. Geçmiş ANALYST kayıtları korunarak CANLI kapsamı devralındı. Dokümantasyon kurulumu; yeni model, otomatik servis veya production deploy değil.
+
+## Sıradaki çalışma (PROPOSED, NOT IMPLEMENTED)
+1. Kaynak kalitesi, receive-time ve gol etiketleri; ayrı Pitch-only/BSD-rich setleri.
+2. Takım normaline/rakip ve skor state'e göre canlı sapma. Geçmiş xT/VAEP/PV prior, canlı ölçüm değil.
+3. Goal Engine V2: ilk gol hazard + koşullu ilk gol tarafı; ablation, referans, kalibrasyon.
+4. Dec11 artık geliştirme; yeni dondurulmuş kronolojik holdout. Kapsam, belirsizlik ve başarısızlık dahil. Production için ayrı onay.
