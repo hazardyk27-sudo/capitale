@@ -33,3 +33,6 @@ Her taramada K1–K9 kanıtlı maç bazlı uygulama denetimi zorunlu; SIGNAL ön
 
 ## 2026-12-12 — Two independent models (owner approved)
 CANLI now has RULE (existing K1–K11 in methods/canli_methodology.md, unchanged) and VISION v1.0 (methods/canli_vision.md). Explicit VISION or paired comparison requests use that new method; all earlier RULE-specific K/gate obligations above apply only to RULE, not VISION. Shared sources, verification and H/I/J/K7/K9 reporting still bind both. For unqualified requests retain RULE default until owner explicitly selects a different default; report which model ran. Paired comparison uses identical frozen snapshot and separate independent decisions. No automatic service or validated predictive edge implied.
+
+## VISION BSD priority (owner approved 2026-12-12)
+VISION now uses BSD as primary live authority with Pitch supplementary. Missing/stale Pitch alone does not block otherwise verified BSD; real fresh contradictions and BSD internal inconsistency still block. See current VISION method and source policy. RULE unchanged.
