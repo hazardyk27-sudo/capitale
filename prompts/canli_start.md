@@ -39,9 +39,6 @@ Metodoloji K6 her canlı gol önerisi öncesi zorunlu: aynı takımın güncel r
 Metodoloji K7: Her maçta maç geneli doğrulanmış iki takım topa sahip olma yüzdesini oyun anlatımından sonra ayrı satırda göster. Eksikse —; dönemsel ölçüm yoksa son10/5 possession uydurma. H/I/J ve K6 aynen korunur.
 
 
-## Topa sahip olma — zorunlu çıktı
-K7 uyarınca her raporlanan maçta iki takımın güncel maç geneli topa sahip olma oranlarını ayrı kısa satırda, kaynak dakika/AS_OF ile ver; eksik/gecikmiş veriyi açıkça işaretle. Son10 possession sadece doğrudan doğrulanmışsa. Diğer kurallar değişmez.
-
 ## Kalan süre — zorunlu öneri kapısı
 K8 uyarınca güncel maç saati ve yarı sonuna kalan süre tahmin öncesi doğrulanır. 44' İY golü ve 89' maç sonu golü önerilmez; varsayılan asgari 5 normal maç dakikası. 10dk hedefi için aynı yarıda tam 10 normal dakika gerekir; kısa yarı-sonu hedefi ayrı, otomatik ufuk kısaltma yok. Uzatma varsayımıyla kapıyı aşma. Kalan süre ve açık ufuk raporda zorunlu. K1–K7 korunur.
 
@@ -49,5 +46,5 @@ K8 uyarınca güncel maç saati ve yarı sonuna kalan süre tahmin öncesi doğr
 K9: ikinci yarıdaki her gösterilen maç için maç geneli, ikinci yarı ve son10 verilerini ayrı ayrı sırayla ver. Maç geneli ve 2Y hücum türü xG kırılımı, 2Y ve son10 özet metrikleri, doğrulanmış dönemsel possession; eksik —. Son10 aynı yarı ile sınırlı. İlk yarıda maç geneli + son10. H/I/J, K1–K8 korunur.
 
 
-## K8 — İkinci yarı raporu
-İkinci yarıda her maç için sırasıyla maç geneli hücum xG, ikinci yarı hücum xG (aynı sınıflar), son10 istatistikleri ve mevcut çizgi grafiği ver. İlk yarıyı ikinci yarı penceresine taşıma. İkinci yarı 10 dakikadan kısaysa gerçek kapsama süresini yaz. K7 possession ve K6 bağımsız pozisyon şartı korunur.
+## Yayın öncesi zorunlu uygulama denetimi
+Metodoloji K1–K9 uygulama denetimi bağlayıcıdır. Her uygun maçın gerçek kanıtlı denetimini tamamla; tam/eksik sayısını ayır. SIGNAL öncesi izole compliance/gate.py kontrolü zorunlu; başarısız veya erişilemezse SIGNAL yok. Mevcut ledger yalnız 600 saniyeyi desteklediğinden diğer ufukları SIGNAL olarak kaydetme. Yeni üretim/deploy yok.
