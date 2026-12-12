@@ -11,3 +11,6 @@ Version 1.0 | ACTIVE role policy, 2026-12-12
 - Tarihsel profillerde maç tarihi, maç bitişi ve verinin gerçek elde edilme zamanı ayrı. Sonradan revize edilmiş arşivle retrospective çalışma etiketlenir; canlı-as-of başarısı iddia edilmez. Aynı maçın farklı pencereleri eğitim/test arasında bölünmez.
 - BSD tam değilse Pitch-only mod; aksiyon, pres, kontra, xT veya VAEP canlı değeri uydurma. WS+ yok diye kapsama dışı liglerde veri üretme iddiası yok.
 - Sunucu ve veri kaynakları salt okunur; credential, token, özel ham veri GitHub'a yazılmaz. Üretim müdahalesi, satın alma, yeni erişim ayrı kullanıcı onayı gerektirir.
+
+## WS+ kaynak önceliği (owner decision, 2026-12-12)
+Güncel ve doğrulanmış WS+ varsa aksiyon ve livedata commentary/situation birincil maç okuma kaynakları. Pitch geçmiş profiller ve skor kontrolü, WS+ yoksa ayrı Pitch-only. Anlatım aynı sağlayıcının genel dili; event/side/clock/coordinate desteği olmayan kayıt tek başına pres, kontra, atak, gol veya taraf kanıtı değildir. Raw receipt cutoff ve revision kalite kontrolü korunur. Araştırma eşleştirme kodu /opt/capitale-stats-v2/research/ws-commentary-v1/evidence.py (raw prefix, unresolved revisions; not production).
