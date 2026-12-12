@@ -235,3 +235,5 @@ CANLI v1.1 ek zorunlu eleme: methods/canli_methodology.md K6 — gol önerisi i�
 CANLI v1.1 ek zorunlu kurallar: K7 her raporda doğrulanmış iki takım possession; K8 kalan süre/ufuk kapısı (44' İY golü yasak, varsayılan 5 normal dakika asgari; 10dk hedefi aynı yarıda tam 10 dakika gerektirir). K1–K6 geçerli, üretim değişikliği yetkisi yok.
 
 CANLI v1.1 K9 zorunlu çıktı: ikinci yarı canlı maçlarda maç geneli, ikinci yarı, son10 ayrı veri kapsamları; ilk yarıda maç geneli + son10. K1–K8 ve onaylı rapor düzeni korunur.
+
+CANLI K1–K9 fiili uygulama denetimi zorunlu: her uygun maç için kanıtlı kontrol kaydı, gerçek tam/eksik kapsama, SIGNAL öncesi methodology'deki izole manuel compliance gate. Kritik eksik/araç yoksa SIGNAL yok. K8 süre, K9 ikinci yarı formatıdır. Üretim yetkileri değişmez.
