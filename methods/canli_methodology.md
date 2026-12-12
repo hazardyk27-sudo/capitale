@@ -33,3 +33,30 @@ Kullanıcının yüklediği gol(1).txt, bölüm 11: analiz derinliği değişmez
 
 ## G. Kullanıcının son rapor düzeltmesi (2026-12-12; F'nin çıktı biçimi yerine)
 Her gösterilen maç için tek kısa blok: maç adı, dakika, skor; 2–3 cümleyle iki takımın gerçek oyun karakterini ve güncel akışı anlat; ardından iki takımın hücum türüne göre ölçülmüş raw xG değerlerini kompakt biçimde göster (Direkt, Hızlı, Set, Kontra; duran top/restart ve diğer/belirsiz ayrı, veri yoksa —; toplam ve dönem açık). Son satırda gol beklenen takım/maç, açık tahmin ufku ve neden; güçlü kanıt yoksa PAS. Maç geneli ile güncel tehdit farkını kısa anlatımda belirt, son 15/10/5 ve son gol sonrası analiz arka planda devam eder. Kullanıcı istemedikçe büyük kartlar, grafikler, çoklu tablolar ve uzun açıklamalar yok. Önceki F iki kategori zorunluluğu yerine bu maç bazlı akış geçerli.
+
+
+## H. Zorunlu nihai çıktı şablonu — 2026-12-12 (OWNER APPROVED; G/F/E sunum biçimlerinin yerine)
+Kullanıcının aşağıda verdiği Pisa–Ascoli örneği birebir referanstır. Her gösterilen maç için sırasıyla: `### **Maç – Maç | dakika' | skor**`, iki takımın oyun mekanizmasını ve güncel ivmesini anlatan 2–3 kısa cümle, üç sütunlu tek Markdown tablosu, ayrı `🎯 **Gol adayı: Takım**` satırı, ayrı `**Neden:**` satırı ve gerekiyorsa ayrı `⚠️ ... şimdilik PAS.` satırı. Tablo başlığı **Hücum xG — Maç geneli**, diğer iki sütun gerçek takım adları. Sıra: Direkt, Hızlı, Set, Kontra, Duran top / restart, Kanat organizasyonu, varsa diğer ayrı ölçülmüş türler, Belirsiz, **Toplam**. Kanat organizasyonunu Belirsiz veya diğer ile birleştirme; sınıflandırılabilen diğer türleri de ayrı adlandır. Toplam ham xG, her şut yalnız bir sınıfta, ondalık virgül ve en çok üç ondalık; gerçek gözlenen sıfır `0`, eksik `—`. Topa sahip olma veya provider aggregate xG bu tabloya eklenmez; gerektiğinde kısa metinde ayrı kaynak olarak belirtilir. Üstte tek satır AS_OF TSİ ve kısa kapsam; varsayılan tahmin ufku sonraki 10 maç dakikası, farklı ufuk açıkça belirtilir; PAS bir tahmin değildir. Grafik, istatistik kartı, badge, ek eleme tablosu, zorunlu puan, uzun açıklama veya iki kategori düzeni yok. Son 15/10/5, skor sonrası rejim ve diğer zorunlu araştırma kontrolleri yapılır ama kullanıcı istemedikçe ayrı tablolarla gösterilmez. Bu değişiklik yalnız sunum biçimidir; kaynak ve tahmin disiplini aynen geçerlidir.
+
+### Kullanıcının verdiği bağlayıcı örnek (geçmiş kesit; yeni canlı tahmin değildir)
+
+### **Pisa – Ascoli | 13' | 0–0**
+
+Pisa kanat organizasyonlarıyla rakip savunmayı aşarak iki önemli fırsat buldu. Ancak son 5 dakikada hücum temposu düştü ve Ascoli hızlı çıkışlar yapmaya başladı.
+
+| Hücum xG — Maç geneli | Pisa | Ascoli |
+|---|---:|---:|
+| Direkt | 0 | 0 |
+| Hızlı | 0 | 0,049 |
+| Set | 0 | 0 |
+| Kontra | 0 | 0 |
+| Duran top / restart | 0,035 | 0 |
+| Kanat organizasyonu | 0,475 | 0 |
+| Belirsiz | 0,129 | 0 |
+| **Toplam** | **0,639** | **0,049** |
+
+🎯 **Gol adayı: Pisa**
+
+**Neden:** Kanat organizasyonlarıyla rakip savunmayı aşabiliyor.
+
+⚠️ Güncel hücum ivmesi düştüğü için şimdilik PAS.
