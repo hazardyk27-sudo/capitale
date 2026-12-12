@@ -73,3 +73,6 @@ Her anlamlı konuşma turu bitmeden tarihli kayıt ekle. Geçmişi değiştirme,
 
 
 - 2026-12-12 — Owner rejected the 17:46 output layout and requested GitHub format. Re-read methodology G and conversation record, which explicitly supersede oversized tables/cards and two-category layout. Reformat the frozen 17:46:10 TSİ snapshot only: one compact block per match, 2–3 sentences on both teams, two inline rows of attack-type raw xG, final horizon and PAS/WATCH reason; no dashboard, extra elimination table or new prediction. Red Star and Leipzig remain WATCH/PAS, no strong signal; historical scan limitations unchanged. No methodology or production change.
+
+
+- 2026-12-12 — Owner explicitly supplied the exact Pisa–Ascoli 13' example and requested immediate persistent correction. Canonical presentation updated in methods/canli_methodology.md section H, superseding E/F/G presentation: single match heading, 2–3 sentences, exact three-column match-wide raw xG table, separate wing organization and unknown rows, separate 🎯 Gol adayı, **Neden:** and ⚠️ PAS lines. Exact historical example retained as template. No possession row in xG table, dashboard/cards or extra elimination tables. Default next10 horizon and missing/zero distinction retained; only presentation changed, not prediction methodology, no new scan or production mutation. Role milestone updated.
