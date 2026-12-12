@@ -1,0 +1,30 @@
+# CANLI — Sistem ve veri haritası
+Snapshot: 2026-12-12. Canlı durum ve sayılar her araştırmada yeniden doğrulanır.
+
+## Capitale yapısı
+Repo hazardyk27-sudo/capitale, main: rol talimatları, metodoloji, kaynak politikaları ve süreklilik. AGENTS.md genel anayasa; root MILESTONE.md proje geçmişi. ANALYST/NEWS/SXF/POLY/FINAL pre-match iş akışı; ENGINEER teknik bakım/üretim. CANLI bağımsız canlı araştırma rolü, mevcut Software zincirinin dışında. SmartXFlow repo ve Hetzner üzerindeki STATS/BSD verileri araştırmanın fiziksel altyapısıdır; SXF para/oran sinyalleri CANLI girdisi değildir.
+
+## Yetkili araştırma ortamı
+Desktop Commander, smartxflow (Hetzner). Cihaz listesi üzerinden güncel bağlantı doğrulanır, kişisel bilgisayara dokunulmaz. Salt okunur SQLite bağlantısı: file:...?...mode=ro ve uri=True. Gerçek kaynak erişimini doğrula, eski snapshotı canlı sanma. Kimlik bilgilerini yazma/gösterme.
+
+| Kaynak | Konum ve içerik |
+|---|---|
+| Pitch canlı | /opt/capitale-stats-v2/archive-v1/live_engine.sqlite3 — fixtures, observations, snapshots, detail_observations, extension_observations |
+| Pitch geçmiş | /opt/capitale-stats-v2/archive-v1/archive.sqlite3 — matches, match_features, match_intelligence, raw_responses, current_response, quality, derived, archive_scope |
+| BSD ham | /var/lib/capitale-bsd-pilot/pilot.sqlite3 — fixtures, catalog_fixtures, raw_frames, actions, action_variants, latest_snapshots, match_health, capture_audit |
+| BSD arşiv | /var/lib/capitale-bsd-pilot/ai-exports/*.jsonl.gz, cold index; gerçek kapsamı denetle |
+| BSD collector | /opt/capitale-bsd-pilot/collector.py — capitale-bsd-pilot servisi; değiştirme |
+| STATS read | /opt/capitale-stats-v2/ — capitale-stats-read.service; değiştirme |
+
+Pitch canlı /live gömülü skor, saat, kadro, kart, olaylar, oyuncu ve takım kümülatif verisi; ayrı shots/momentum endpointleri boş ve advanced HTTP404 olabiliyor. BSD WS+ yalnız desteklenen/gerçekten yakalanan lig ve maçlarda. İki kaynağın eksikliği farklı şeylerdir. Eski canlı veri tam değildir, raw frame receive time ve revizyon gerekli. Postmatch ileri bilgi canlı tahmine girmez.
+
+Pitch geçmiş match_features içinde possession_value.xt_total, possession_value.vaep_total, possession_value.pv_total ve hücum/savunma, tempo, territory, pas, taşıma, yaratım alanları gerçekten doğrulandı. Geçmiş takım profilinde kullanılabilir; canlı xT/VAEP/PV ölçümü değildir. FastBreak xG (Pitch) sağlayıcı etiketi, gerçek kontra xG değil. Tahmini geçiş xG ayrı, geriye dönük model; eski maçlara ait tahminde eğitim zamanından önce kullanma.
+
+## Araştırma kodları ve çıktı yolları
+- /opt/capitale-stats-v2/research/attack-v3/ — classifier.py, base_v2.py, audit.py, checks.py, results.json; deneysel sınıflandırıcı.
+- /opt/capitale-stats-v2/research/goal-engine-v1/ — replay.py, checks.py, results.json ve model parametreleri.
+- /opt/capitale-stats-v2/research/action-value-v1/ — train.py, audit.py, results.json, audit.json, dataset.json.
+- /var/tmp/capitale-matchup-profile-v1/ — study.py, result.json; takım/rakip profili.
+- /var/tmp/capitale-pitch-prior-diagnostic.py ve .json — son Pitch-only deney; /var/tmp kalıcılık garantisi yok.
+- /opt/capitale-stats-v2/transition_xg.py ve transition_model.json — mevcut STATS tahmini geçiş xG.
+Bu yollar devir sırasında kayıtlardan doğrulandı; her çalıştırmadan önce güncel varlık, sürüm ve checksum kontrol et. Geçici dosyalar kaybolursa yeniden oluşturulduğunu açıkça belirt; kodun GitHub'da bulunduğunu varsayma. Ana araştırma verisini repo'ya kopyalama.
