@@ -48,3 +48,7 @@ K9: ikinci yarıdaki her gösterilen maç için maç geneli, ikinci yarı ve son
 
 ## Yayın öncesi zorunlu uygulama denetimi
 Metodoloji K1–K9 uygulama denetimi bağlayıcıdır. Her uygun maçın gerçek kanıtlı denetimini tamamla; tam/eksik sayısını ayır. SIGNAL öncesi izole compliance/gate.py kontrolü zorunlu; başarısız veya erişilemezse SIGNAL yok. Mevcut ledger yalnız 600 saniyeyi desteklediğinden diğer ufukları SIGNAL olarak kaydetme. Yeni üretim/deploy yok.
+
+
+## K10 — güncel uygulama
+İkinci yarı 5 dakika tamamlandıktan sonra yeterli canlı kanıtla değerlendirme mümkün; önceki 10 dakika bekleme veto değildir. Tarihsel eksik/partial yalnız nitel güveni azaltır, gerekçesi kaydedilir. Hücum sürekliliğinde şutsuz kontrollü dalgalar da değerlendirilir; K6 korunur. scan_k6.py artık scorefix/score_path.py ile receive-time BSD event + Pitch score path + raw goal kümelerini ayrı mutabakat yapar; karantina xG'ye geri dönmez, own goal doğru tarafa, doğrulanmış iptal dışarı. Çözülmemiş skor/periyot/kimlik/tazelik çelişkisi SIGNAL veto. K8 ve K9 korunur. Rejim değişikliğini daha ileri esnetme henüz onaylı değil.
