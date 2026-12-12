@@ -52,3 +52,6 @@ Owner approved WS+ priority. Raw livedata commentary/situation + action coordina
 
 ## 2026-12-12 — WS+ mechanism denominator and shot feature audit (EXPERIMENTAL)
 59 matches135 prior windows; old open-chain xG severely restricted, 262 near-duplicate exclusions across windows. Receive-time reconciliation and all retained shot features diagnostic: old action loss1.010249 -> .941936 vs context .943251; conditional side9/23 ->12/23, context11/23. Not fresh holdout, different shot feature definitions, Brier not superior to context. Sustained threat5/19, no-exit5/17, shotless7/48; unstable across days. No calibrated signal rule or deployment. Files /opt/capitale-stats-v2/research/goal-mechanism-v1/. See sohbet for limitations.
+
+## 2026-12-12 — Six-component goal mechanism study and frozen candidates (EXPERIMENTAL)
+Implemented and tested 69 matches157 windows, Dec12 10/22 baseline .941419 vs persistence .929552/reaction .912685/all .925439; side5/8 baseline/persistence/reaction vs2/8 all. Small reused temporal test, no demonstrated side improvement; full tactical vulnerability/intent and commentary predictive value unverified. Frozen baseline/persistence/reaction/persistence_reaction on all69 matches for new disjoint test. /opt/capitale-stats-v2/research/goal-mechanism-v2/. No deployment; see sohbet for coverage and exact metrics.
