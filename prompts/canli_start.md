@@ -47,3 +47,7 @@ K8 uyarınca güncel maç saati ve yarı sonuna kalan süre tahmin öncesi doğr
 
 ## İkinci yarı — zorunlu üç dönemli rapor
 K9: ikinci yarıdaki her gösterilen maç için maç geneli, ikinci yarı ve son10 verilerini ayrı ayrı sırayla ver. Maç geneli ve 2Y hücum türü xG kırılımı, 2Y ve son10 özet metrikleri, doğrulanmış dönemsel possession; eksik —. Son10 aynı yarı ile sınırlı. İlk yarıda maç geneli + son10. H/I/J, K1–K8 korunur.
+
+
+## K8 — İkinci yarı raporu
+İkinci yarıda her maç için sırasıyla maç geneli hücum xG, ikinci yarı hücum xG (aynı sınıflar), son10 istatistikleri ve mevcut çizgi grafiği ver. İlk yarıyı ikinci yarı penceresine taşıma. İkinci yarı 10 dakikadan kısaysa gerçek kapsama süresini yaz. K7 possession ve K6 bağımsız pozisyon şartı korunur.
