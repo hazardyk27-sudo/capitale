@@ -103,3 +103,7 @@ Uygulama varsayılanı: son 15 maç dakikası, aynı yarı ve son gol/kart sonra
 
 ## K7. Zorunlu topa sahip olma gösterimi (owner decision, 2026-12-12)
 H/I/J ve K5 rapor düzenine ek olarak her gösterilen maçta başlık ve kısa oyun anlatımından sonra, maç geneli için iki takımın sağlayıcıdan doğrulanmış topa sahip olma yüzdelerini tek satırda yaz: `Topa sahip olma (maç geneli): Takım A %62 — %38 Takım B`. Yüzdeleri örnek değerlerle doldurma; aynı AS_OF ve doğru periyot/kapsam, takım yönü ve kaynak doğrulanmalı. Son10/5 possession yalnız gerçek dönemsel ölçüm mevcutsa ayrı etiketle; kümülatif yüzde farkından türetme, aksiyon sayısını possession sanma. Veri yok/çelişkiliyse `—` ve sebep; possession üstünlüğü tek başına gol önerisi değildir. Önceki H'deki possession'ı xG tablosuna eklememe kuralı korunur, ayrı satır zorunludur. K1–K6 değişmez.
+
+
+## K7. Topa sahip olma — zorunlu rapor alanı (2026-12-12)
+Her gösterilen maçta iki takımın güncel maç geneli topa sahip olma yüzdesini kısa oyun anlatımı altında ayrı satırda belirt: **Topa sahip olma:** Ev %X — Dep %Y (Pitch dakika/AS_OF). Son10 possession yalnız doğrulanmış periyot ölçümü varsa ayrıca yaz; maç geneli kümülatif yüzdelerden son10 oranı türetme. Gecikmiş veriyi dakika ve gecikme ile işaretle, eksikse —; yüzdeyi aksiyon sayısından uydurma. H/I/J ve K6 değişmez; possession tek başına gol önerisi gerekçesi değildir.
