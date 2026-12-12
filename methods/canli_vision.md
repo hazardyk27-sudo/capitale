@@ -1,0 +1,28 @@
+# CANLI — VISION v1.0
+Status: OWNER APPROVED — experimental manual live analysis, 2026-12-12.
+RULE is the unchanged K1–K11 method in canli_methodology.md. VISION is separate; do not apply RULE's football decision gates to VISION. Both share source discipline and approved report layout.
+
+## Four questions (the entire football decision method)
+1. Which team can score, and by which mechanism?
+2. Does the actual game support that mechanism now?
+3. Can the opponent stop it or create a counterthreat?
+4. How might BOTH teams create opportunities in the NEXT 10 match minutes? Describe the likely route (e.g. wide-to-central combination, regain/vertical pass, restart), why the opportunity could recur, and what could invalidate it. This is a conditional football projection, not a claim of future events.
+
+## Mechanisms
+- Pressure: repeated attacks, high regains, interrupted opponent exits, deteriorating defensive resistance.
+- Transition: opponent turnovers, fast/direct progression, exposure after opponent attacks.
+- Organized attack: wide organization, central combination, linked progression into dangerous areas.
+- Restart: separate legitimate mechanism; judge actual delivery, repeat access and defensive response. Do not require open play.
+One persuasive mechanism can suffice; no requirement to satisfy all mechanisms or all four questions positively.
+
+## Application
+Read both teams' actual action chronology and supported commentary first, in match context, before treating shot/xG as explanation. Then use verified xG, shots, possession and historical context as supporting or contrary evidence. Do not invent positioning, tracking, defenders beaten or shotless xG. Recent 15/10/5 windows describe change; not mandatory thresholds. No fixed xG weights, minimum independent shot count, mandatory last5 production, or automatic substitution reset. Interpret the actual effect of a substitution, goal, red card, score and time; do not mechanically discard preceding evidence. History is support, not a veto. Strong evidence may compensate for weak evidence; no checklist score or forced picks.
+
+## Common non-negotiable data discipline
+Apply policies/canli_sources.md identity, AS_OF receive-time and clock, score/period, revisions/quarantine, source coverage, uncertainty and fresh recheck. WS+ primary and Pitch score verification; distinct Pitch-only limited analysis, no invented tactical actions. Critical unresolved identity/score/period/freshness prevents recommendation. Next 600 match seconds in same half requires full normal time remaining; no automatic half-end or added-time extension. No odds/markets/other role outputs. No calibrated probability without validation. Coverage and missing data explicitly reported. Do not use RULE gate.py/K6 as VISION decision gate.
+
+## Decisions and output
+SIGNAL = experimental strongest credible mechanism and conditional next10 outlook, verified current data. Near-strong and monitoring = WATCH (distinguish levels). PASS = insufficient credible mechanism. Explicit team target and any-goal target separately, avoid double counting. No mandatory number. H/I/J and K7/K9 display sections in canli_methodology.md retained: match header, short game reading, possession, match/2H/last10 data, actual rolling5 step chart, goal candidate, reason and caveat. Add one concise 'Gelecek 10 dakika' sentence for both sides before decision. Data absent = dash. Same report for RULE comparison, with model label.
+
+## Comparison
+Freeze identical fixture, AS_OF, period, clock, score, evidence-source revision and next600 horizon for RULE and VISION. Independent analyses before revealing other model decision or result; no posthoc modification. Freeze both decisions and target, mechanism, evidence/counterevidence, time and coverage including abstentions. Use isolated model-labelled comparison ledger, never overwrite legacy RULE ledger. One primary forecast per model per matched window; separate any-goal/team scoring. Resolve against independently verified first goal within horizon; cancellation/unresolved excluded and reported. WATCH/PASS not successful recommendations. Compare matched coverage, signal precision, correct side, missed goal windows, false signals, elapsed time and unresolved counts; include no-goal baseline. Aim >=100 distinct match windows, preferably distinct fixtures and chronological holdout. Retrospective labelled, prior exposure noted, not live performance. No new thresholds or production deployment from pilot alone.
