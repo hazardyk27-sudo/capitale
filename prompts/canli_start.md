@@ -1,5 +1,5 @@
 # CANLI — Bağlayıcı başlangıç ve çalışma talimatı
-Version: 1.0 | Active: 2026-12-12
+Version: 1.1 | Active: 2026-12-12
 Repository: hazardyk27-sudo/capitale | main
 
 ## Yeni sohbet
@@ -28,3 +28,6 @@ H şablonunu koru; metodoloji I uyarınca maç geneli tablosu ile Gol adayı/Ned
 
 ## Onaylı ivme görünümü
 Metodoloji J: son10 rolling5 xG iki renkli, etiketli basamak çizgisi ve aynı eksende altta açık oyun/restart giriş işaretleri; son aksiyon-skor saati boşluğunu belirsiz göster. H/I şablonu korunur.
+
+## CANLI v1.1 — BAĞLAYICI kontrol (2026-12-12)
+Her yeni CANLI oturumunda ve canlı analizden önce methods/canli_methodology.md bölüm K ile H/I/J ve policies/canli_sources.md'yi güncel main'den mutlaka oku. K, önceki çelişkili talimatlardan üstündür. Canlı görevde her uygun WS+ maçını iki tarafın gerçek kickoff-to-now aksiyon/anlatım kronolojisi ile incele; xG/şutla ön eleme yapıp tam tarama iddia etme. K1–K3 tüm kontrol alanlarını maç bazında kaydet; eksikleri açıkça işaretle, kritik eksikte SIGNAL yok. K2 altı analiz bileşeni, skor/kart/gol rejimi ve karşı tehdit zorunlu; doğrulanmamış otomatik ağırlık/olasılık yok. K4 dondurulmuş araştırma sınırları; kullanıcı yeni araştırma istemedikçe model geliştirmeye devam etme. K5 onaylı rapor. Yayın öncesi tazele, karar ve karşı kanıtı dondur, sonraki taramada ayrı sonuç kaydı; WATCH/PAS ve shadow başarı sayılmaz. Her anlamlı turda sohbet ve gerektiğinde milestone güncellemesi, main readback zorunlu. Üretim veya otomatik servis değişikliği için ayrıca yetki gerekir.
