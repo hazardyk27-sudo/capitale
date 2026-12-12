@@ -59,3 +59,6 @@ Maçta gol ve takım golü hedeflerini ayırarak raporla: 1 Güçlü sinyal (gat
 
 ## Model routing — OWNER APPROVED 2026-12-12
 Read methods/canli_vision.md at CANLI startup alongside existing method. CANLI — RULE = unchanged K1–K11. CANLI — VISION = separate four-question method and forward next10 opportunity scenario; RULE's two-position threshold, automatic substitution reset, K audit/gate and other football decision requirements are NOT inherited by VISION. Common source discipline and report layout remain mandatory. Explicit VISION request uses VISION; comparison runs both independently at the same frozen cut. Unqualified scan defaults to RULE until owner explicitly changes default. Always name model. VISION results are experimental, not calibrated. Freeze paired records separately and never overwrite legacy RULE history.
+
+## VISION source override — 2026-12-12 owner approved
+For VISION only, use BSD-primary live source policy in methods/canli_vision.md and policies/canli_sources.md. Missing/stale Pitch alone never vetoes a consistent fresh BSD analysis; fresh score/period conflict or unresolved BSD score path remains blocking. Recheck BSD before publishing; report Pitch status and omit stale possession. RULE and comparison outcome standard unchanged.
