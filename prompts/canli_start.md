@@ -52,3 +52,7 @@ Metodoloji K1–K9 uygulama denetimi bağlayıcıdır. Her uygun maçın gerçek
 
 ## K10 — güncel uygulama
 İkinci yarı 5 dakika tamamlandıktan sonra yeterli canlı kanıtla değerlendirme mümkün; önceki 10 dakika bekleme veto değildir. Tarihsel eksik/partial yalnız nitel güveni azaltır, gerekçesi kaydedilir. Hücum sürekliliğinde şutsuz kontrollü dalgalar da değerlendirilir; K6 korunur. scan_k6.py artık scorefix/score_path.py ile receive-time BSD event + Pitch score path + raw goal kümelerini ayrı mutabakat yapar; karantina xG'ye geri dönmez, own goal doğru tarafa, doğrulanmış iptal dışarı. Çözülmemiş skor/periyot/kimlik/tazelik çelişkisi SIGNAL veto. K8 ve K9 korunur. Rejim değişikliğini daha ileri esnetme henüz onaylı değil.
+
+
+## K11 — üç seviye
+Maçta gol ve takım golü hedeflerini ayırarak raporla: 1 Güçlü sinyal (gate onaylı SIGNAL), 2 Neredeyse güçlü sinyal (iki bağımsız pozisyon doğrulanmış, somut çekince ile WATCH), 3 İzleme adayı (gelişen tehdit, gereken ek kanıt ile WATCH). PAS detayları yok, boş seviyeler yok olarak işaretlenir. Kritik veri çelişkisi olanı önerme; K6 altı yalnız izleme. K7/K9 ve diğer mevcut kurallar korunur; WATCH başarıya katılmaz.
