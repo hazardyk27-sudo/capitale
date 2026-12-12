@@ -37,3 +37,6 @@ User corrected dates. Read-only V3 replay 71 captured matches,234 final reconcil
 
 ## 2026-12-12 — STATS fixture continuity / identity media repair (deployed, owner authorized)
 Calendar midnight gap fixed using final live-engine fallback until durable archive catches up; Dec11 Pitch fixture count1→49, 31/31 captured identities verified in staged calendar. Exact BSD canonical media aliases, fetch header timeout, source and versioned bundle deployed. Stage/live browser QA passed for Bolton and Udinese BSD boards and both team logos, Hull/Tottenham native crests. Intercepted auth, real read API/published bundle; user session and all tabs untested. Archive guard retained, no collector/DB/model changes. Backup/rollback: /opt/capitale-stats-v2/fixture-continuity-20261212. See sohbet.md.
+
+## 2026-12-12 — Grouped STATS performance table (deployed, owner authorized)
+Three normal metric groups, paired team/opponent, omitted normal metrics moved to advanced, second half then first half expansion. Read projection exposes validated full xT and provider half setpiece xG; no invented half advanced values. Stage/live QA PASS on Elche, alignment and mobile horizontal scroll verified; auth intercepted, user's session untested. Backup /opt/capitale-stats-v2/grouped-history-20261212. No collection/model/DB mutation.
