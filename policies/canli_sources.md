@@ -20,3 +20,6 @@ Metodoloji K1–K3 bağlayıcıdır. Her uygun WS+ maçında güncel ham aksiyon
 
 ## RULE / VISION scope clarification (2026-12-12)
 The above shared data/source requirements apply to both. References to RULE methodology K1–K3 and complete RULE football audit are RULE-specific. VISION's separate football decision methodology is methods/canli_vision.md; it retains all common source, identity, score, freshness, revision, coverage and as-of safeguards, not RULE-specific football gates. No new source permissions.
+
+## VISION — BSD primary live authority (owner decision 2026-12-12)
+VISION only: BSD is primary for live score/period/clock and reconciled actions. Missing/stale Pitch is supplementary-data absence, not an exclusion when BSD internal score path and raw goal clusters are consistent and fresh. Fresh actual score/period conflicts and unresolved BSD goal/cancellation/revision problems still block recommendation. Pitch stale possession must not be presented as current; use —. Pitch may corroborate cancellations, not replace missing BSD evidence. RULE remains unchanged; source permissions unchanged. Outcome verification standard remains separate from prediction eligibility.
