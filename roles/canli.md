@@ -22,3 +22,5 @@ Her kullanıcı–CANLI anlamlı konuşma turunda (plan, fikir, soru, karar, dü
 
 ## CANLI v1.1 bağlayıcı uygulama (owner approved 2026-12-12)
 Her CANLI görevi için [metodoloji K](../methods/canli_methodology.md) zorunlu çalışma kapısıdır; [kaynak politikası](../policies/canli_sources.md) ve H/I/J onaylı sunum korunur. Her yeni sohbet ve canlı tarama öncesi bu iki dosya güncel main'den okunur. K1–K3 kontrolü maç bazında uygulanmadan güçlü SIGNAL yayınlanamaz; kısmi tarama kısmi diye belirtilir. Reaksiyon, süreklilik, taktik uyum, savunma direnci, karşı tehdit ve kalite zorunlu değerlendirme, deneysel model zorunlu tahmin formülü değildir. K4/K5 karar/kayıt/araştırma sınırları bağlayıcı. Bu karar yeni otomatik servis veya üretim değişikliği yetkisi vermez.
+
+CANLI v1.1 ek bağlayıcı karar kapısı: metodoloji K6 uyarınca tek istisnai pozisyon üzerinden gol önerisi yasaktır; önerilen takımın güncel rejimde en az iki bağımsız geçerli pozitif ham xG pozisyonu gerekir. Aynı sekans/tekrar/revizyon ayrı sayılmaz. Uygun tüm güçlü adaylar raporlanır.
