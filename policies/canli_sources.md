@@ -17,3 +17,6 @@ Güncel ve doğrulanmış WS+ varsa aksiyon ve livedata commentary/situation bir
 
 ## CANLI v1.1 zorunlu kaynak kapısı
 Metodoloji K1–K3 bağlayıcıdır. Her uygun WS+ maçında güncel ham aksiyon + anlatım kronolojisi birincil, Pitch doğrulama/geçmiş ve ayrı fallback. AS_OF receive-time ve maç saati, kimlik/skor/periyot/revizyon/kapsama doğrulanır. Normalize edilen karantina türü ham payload parse ile geri getirilemez; belirsiz aksiyon zinciri keser. Geçerli fakat türü belirsiz şut raw xG toplamında Belirsiz, geçersiz şut hariç. Aynı kaynaktan anlatım etiketi bağımsız kanıt değildir. Eksik veri veya çözülememiş önemli çelişki güçlü sinyal yasağıdır. Tarihsel kaynak tanımı ve canlı proxy sınırlarını koru. Yayın öncesi son durum tekrar kontrolü, tahmin ve karşı kanıtın önceden dondurulması zorunlu.
+
+## RULE / VISION scope clarification (2026-12-12)
+The above shared data/source requirements apply to both. References to RULE methodology K1–K3 and complete RULE football audit are RULE-specific. VISION's separate football decision methodology is methods/canli_vision.md; it retains all common source, identity, score, freshness, revision, coverage and as-of safeguards, not RULE-specific football gates. No new source permissions.
