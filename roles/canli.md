@@ -36,3 +36,7 @@ CANLI now has RULE (existing K1–K11 in methods/canli_methodology.md, unchanged
 
 ## VISION BSD priority (owner approved 2026-12-12)
 VISION now uses BSD as primary live authority with Pitch supplementary. Missing/stale Pitch alone does not block otherwise verified BSD; real fresh contradictions and BSD internal inconsistency still block. See current VISION method and source policy. RULE unchanged.
+
+
+## RULE v1.2 — K12 ACTIVE (2026-12-12)
+Read K12 and current source policy. RULE retains K6 two independent positions, K8 and K11; routine substitutions no automatic reset, material changes reviewed with evidence. BSD primary; stale/missing Pitch not automatic veto, actual conflict/unresolved BSD and critical data remain blocking. Use updated isolated scan/gate/recheck, actual audit not automatic pass. VISION unchanged.
