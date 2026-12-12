@@ -26,3 +26,5 @@ Her CANLI görevi için [metodoloji K](../methods/canli_methodology.md) zorunlu 
 CANLI v1.1 ek bağlayıcı karar kapısı: metodoloji K6 uyarınca tek istisnai pozisyon üzerinden gol önerisi yasaktır; önerilen takımın güncel rejimde en az iki bağımsız geçerli pozitif ham xG pozisyonu gerekir. Aynı sekans/tekrar/revizyon ayrı sayılmaz. Uygun tüm güçlü adaylar raporlanır.
 
 CANLI v1.1 ek zorunlu süre kapısı: metodoloji K8, öneri ufku ile kalan gerçek maç süresi uyumlu değilse SIGNAL yok; 44' İY golü gibi son dakika önerileri yasak. Varsayılan asgari 5 normal dakika ve 10dk hedefi için tam ufuk, uzatma varsayımı yok.
+
+CANLI v1.1 ek zorunlu çıktı: metodoloji K9 uyarınca ikinci yarı maçlarında maç geneli + ikinci yarı + son10 ayrı gösterilir; ilk yarı raporu değişmez.
