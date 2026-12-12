@@ -20,3 +20,7 @@ Cevaptan önce roles/canli/sohbet.md güncel haline anlamlı konuşma özetini e
 
 ## Bağlayıcı çıktı biçimi — 2026-12-12
 Her canlı tarama çıktısında `methods/canli_methodology.md` bölüm H'deki kullanıcı onaylı Pisa–Ascoli örneğini uygula. H, eski E/F/G sunum talimatlarından üstündür; analiz ve kaynak kuralları değişmez. Tek maç başlığı, kısa oyun anlatımı, üç sütunlu hücum xG tablosu, ayrı Gol adayı/Neden/PAS satırları. Kanat organizasyonu ve belirsiz ayrı gösterilir.
+
+
+## Son 10 dakika ve çizgi grafik — 2026-12-12
+H şablonunu koru; metodoloji I uyarınca maç geneli tablosu ile Gol adayı/Neden/PAS arasında iki takım son10 verileri ve iki çizgili, dakika örneklemeli rolling 5 dakika ham xG grafiğini ekle. Bar grafik kullanma, eksik veriyi sıfır yapma, sağlayıcı momentumu iddia etme.
