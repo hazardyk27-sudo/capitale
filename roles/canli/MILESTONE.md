@@ -46,3 +46,6 @@ Separated verified archive club IDs from fixture identity; removed blanket nativ
 
 ## 2026-12-12 — Goal Engine V2 initial state-sensitive diagnostic (EXPERIMENTAL)
 Actual isolated two-stage test, train105/275, partial Dec12 holdout14/30 with7 goals. V1 context loss .735068 vs V2 context .736632, raw live .752183, state .691700; state Brier .376525, conditional side5/7 vs V1 3/7. No >=.60 goal signals. Small sample, state completeness12/30, 19 final/score conflict matches,207 uncertain windows; live counter semantics and archive prior as-of unverified. Dec12 partial holdout consumed. No publication. Files /opt/capitale-stats-v2/research/goal-engine-v2-20261212; see sohbet for hashes and caveats.
+
+## 2026-12-12 — WS+ first and commentary-aware reading (ACTIVE manual protocol; experimental evidence helper)
+Owner approved WS+ priority. Raw livedata commentary/situation + action coordinates/clock supporting interpretation, not independent labels. Isolated as-of prefix helper audited on three Dec11 35min prefixes:1009 unique supported,795 unmatched,166 ambiguous,10 ineligible,16 duplicate. Revision and actor-side caveats; no proven prediction uplift. Method/source policy updated. V2 remains research, no production deployment. /opt/capitale-stats-v2/research/ws-commentary-v1/.
