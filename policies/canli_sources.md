@@ -1,5 +1,5 @@
 # CANLI — Kaynak ve zaman güvenliği
-Version 1.0 | ACTIVE role policy, 2026-12-12
+Version 1.1 | ACTIVE role policy, 2026-12-12
 
 İzinli: yetkili salt okunur Pitch geçmiş ve canlı futbol verisi; BSD WS+ ham aksiyon/olay arşivi ve kalite kayıtları; doğrulanmış futbol kimlikleri, yetkili video örnekleri (kullanıcı incelemesi dahil), açık akademik metodoloji/dokümantasyon ve izinli tarihsel event verisi. Dış kaynak keşfi araştırma için yapılabilir; erişim ve lisans doğrulanır. Başka rollerin tahminleri, bahis oranları, market/para akışı, SXF sinyal sonuçları, POLY ve resmî FINAL kararları tahmin girdisi olamaz. Canlı olay olarak gerçek kart, değişiklik, skor kullanılabilir. Güncel haber iddiası ayrı izin ve kanıt olmadan kullanılmaz.
 
@@ -14,3 +14,6 @@ Version 1.0 | ACTIVE role policy, 2026-12-12
 
 ## WS+ kaynak önceliği (owner decision, 2026-12-12)
 Güncel ve doğrulanmış WS+ varsa aksiyon ve livedata commentary/situation birincil maç okuma kaynakları. Pitch geçmiş profiller ve skor kontrolü, WS+ yoksa ayrı Pitch-only. Anlatım aynı sağlayıcının genel dili; event/side/clock/coordinate desteği olmayan kayıt tek başına pres, kontra, atak, gol veya taraf kanıtı değildir. Raw receipt cutoff ve revision kalite kontrolü korunur. Araştırma eşleştirme kodu /opt/capitale-stats-v2/research/ws-commentary-v1/evidence.py (raw prefix, unresolved revisions; not production).
+
+## CANLI v1.1 zorunlu kaynak kapısı
+Metodoloji K1–K3 bağlayıcıdır. Her uygun WS+ maçında güncel ham aksiyon + anlatım kronolojisi birincil, Pitch doğrulama/geçmiş ve ayrı fallback. AS_OF receive-time ve maç saati, kimlik/skor/periyot/revizyon/kapsama doğrulanır. Normalize edilen karantina türü ham payload parse ile geri getirilemez; belirsiz aksiyon zinciri keser. Geçerli fakat türü belirsiz şut raw xG toplamında Belirsiz, geçersiz şut hariç. Aynı kaynaktan anlatım etiketi bağımsız kanıt değildir. Eksik veri veya çözülememiş önemli çelişki güçlü sinyal yasağıdır. Tarihsel kaynak tanımı ve canlı proxy sınırlarını koru. Yayın öncesi son durum tekrar kontrolü, tahmin ve karşı kanıtın önceden dondurulması zorunlu.
