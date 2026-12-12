@@ -41,3 +41,6 @@ Metodoloji K7: Her maçta maç geneli doğrulanmış iki takım topa sahip olma 
 
 ## Topa sahip olma — zorunlu çıktı
 K7 uyarınca her raporlanan maçta iki takımın güncel maç geneli topa sahip olma oranlarını ayrı kısa satırda, kaynak dakika/AS_OF ile ver; eksik/gecikmiş veriyi açıkça işaretle. Son10 possession sadece doğrudan doğrulanmışsa. Diğer kurallar değişmez.
+
+## Kalan süre — zorunlu öneri kapısı
+K8 uyarınca güncel maç saati ve yarı sonuna kalan süre tahmin öncesi doğrulanır. 44' İY golü ve 89' maç sonu golü önerilmez; varsayılan asgari 5 normal maç dakikası. 10dk hedefi için aynı yarıda tam 10 normal dakika gerekir; kısa yarı-sonu hedefi ayrı, otomatik ufuk kısaltma yok. Uzatma varsayımıyla kapıyı aşma. Kalan süre ve açık ufuk raporda zorunlu. K1–K7 korunur.
