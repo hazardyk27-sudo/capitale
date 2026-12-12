@@ -1,0 +1,13 @@
+# CANLI — Kaynak ve zaman güvenliği
+Version 1.0 | ACTIVE role policy, 2026-12-12
+
+İzinli: yetkili salt okunur Pitch geçmiş ve canlı futbol verisi; BSD WS+ ham aksiyon/olay arşivi ve kalite kayıtları; doğrulanmış futbol kimlikleri, yetkili video örnekleri (kullanıcı incelemesi dahil), açık akademik metodoloji/dokümantasyon ve izinli tarihsel event verisi. Dış kaynak keşfi araştırma için yapılabilir; erişim ve lisans doğrulanır. Başka rollerin tahminleri, bahis oranları, market/para akışı, SXF sinyal sonuçları, POLY ve resmî FINAL kararları tahmin girdisi olamaz. Canlı olay olarak gerçek kart, değişiklik, skor kullanılabilir. Güncel haber iddiası ayrı izin ve kanıt olmadan kullanılmaz.
+
+## Zorunlu veri disiplini
+- Provider fixture ID, eşlenmiş takım ID, turnuva/kickoff, canlı saat, periyot, skor, kart ve son alınan veri zamanı kontrolü. İsme göre belirsiz birleştirme yapma.
+- AS_OF tam UTC/TSİ; yalnız o anda ulaşmış ve maç saatinden ileri olmayan veriler. Postmatch revizyonu, final skor ve sonradan tamamlanan aksiyonlar tahmin özelliği değildir. Sonuç yalnız etiket.
+- Kaynak kimliği, erişim zamanı, raw hash/revizyon, kapsama, eksik ve çelişkiler. Aynı sağlayıcıdan gelen tekrarlı kanıt bağımsız doğrulama değil.
+- Güncel skor yolu, yakın kopya şutlar, VAR/iptal, değişen olaylar, takım ve koordinat yönü denetimi. Belirsiz etiketleri/özellikleri ayır; null != 0. Pitch aggregate xG ve BSD raw shot xG toplanmaz; sağlayıcı tanımları eşit varsayılmaz.
+- Tarihsel profillerde maç tarihi, maç bitişi ve verinin gerçek elde edilme zamanı ayrı. Sonradan revize edilmiş arşivle retrospective çalışma etiketlenir; canlı-as-of başarısı iddia edilmez. Aynı maçın farklı pencereleri eğitim/test arasında bölünmez.
+- BSD tam değilse Pitch-only mod; aksiyon, pres, kontra, xT veya VAEP canlı değeri uydurma. WS+ yok diye kapsama dışı liglerde veri üretme iddiası yok.
+- Sunucu ve veri kaynakları salt okunur; credential, token, özel ham veri GitHub'a yazılmaz. Üretim müdahalesi, satın alma, yeni erişim ayrı kullanıcı onayı gerektirir.
