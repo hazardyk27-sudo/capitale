@@ -56,3 +56,6 @@ Metodoloji K1–K9 uygulama denetimi bağlayıcıdır. Her uygun maçın gerçek
 
 ## K11 — üç seviye
 Maçta gol ve takım golü hedeflerini ayırarak raporla: 1 Güçlü sinyal (gate onaylı SIGNAL), 2 Neredeyse güçlü sinyal (iki bağımsız pozisyon doğrulanmış, somut çekince ile WATCH), 3 İzleme adayı (gelişen tehdit, gereken ek kanıt ile WATCH). PAS detayları yok, boş seviyeler yok olarak işaretlenir. Kritik veri çelişkisi olanı önerme; K6 altı yalnız izleme. K7/K9 ve diğer mevcut kurallar korunur; WATCH başarıya katılmaz.
+
+## Model routing — OWNER APPROVED 2026-12-12
+Read methods/canli_vision.md at CANLI startup alongside existing method. CANLI — RULE = unchanged K1–K11. CANLI — VISION = separate four-question method and forward next10 opportunity scenario; RULE's two-position threshold, automatic substitution reset, K audit/gate and other football decision requirements are NOT inherited by VISION. Common source discipline and report layout remain mandatory. Explicit VISION request uses VISION; comparison runs both independently at the same frozen cut. Unqualified scan defaults to RULE until owner explicitly changes default. Always name model. VISION results are experimental, not calibrated. Freeze paired records separately and never overwrite legacy RULE history.
