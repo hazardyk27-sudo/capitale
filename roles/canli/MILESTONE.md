@@ -101,3 +101,7 @@ Owner requires goal recommendations account for remaining time, explicitly no fi
 
 ## 2026-12-12 — İkinci yarı üç dönemli çıktı (ACTIVE owner decision)
 K9: every displayed second-half match must separately show match-to-date, second-half-to-date and last10 data, paired attack-type xG, period statistics and genuinely available possession, with half boundaries and missing coverage explicit. First-half output unchanged; prior decision and visualization rules retained. Documentation only.
+
+
+## 2026-12-12 — Second-half report window (ACTIVE)
+Owner requires three data windows in second-half reports: full-match attack xG, second-half-only attack xG by identical types, last10 statistics plus existing line chart. Short second-half windows labeled; no cross-half padding. K7 possession and K6 unchanged; presentation only.
