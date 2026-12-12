@@ -55,3 +55,7 @@ Owner approved WS+ priority. Raw livedata commentary/situation + action coordina
 
 ## 2026-12-12 — Six-component goal mechanism study and frozen candidates (EXPERIMENTAL)
 Implemented and tested 69 matches157 windows, Dec12 10/22 baseline .941419 vs persistence .929552/reaction .912685/all .925439; side5/8 baseline/persistence/reaction vs2/8 all. Small reused temporal test, no demonstrated side improvement; full tactical vulnerability/intent and commentary predictive value unverified. Frozen baseline/persistence/reaction/persistence_reaction on all69 matches for new disjoint test. /opt/capitale-stats-v2/research/goal-mechanism-v2/. No deployment; see sohbet for coverage and exact metrics.
+
+
+## 2026-12-12 — Nihai CANLI rapor şablonu H (ACTIVE, owner approved)
+Kullanıcı Pisa–Ascoli 13' örneğini yeniden ve açıkça zorunlu format olarak verdi. Metodoloji H, önceki E/F/G sunumlarını geçersiz kılar: tek maç başlığı, 2–3 cümle, üç sütunlu maç geneli hücum xG tablosu (kanat organizasyonu ve belirsiz ayrı), ardından ayrı Gol adayı, Neden ve gerekiyorsa PAS satırları. Örnek tam olarak metodolojiye eklendi. Varsayılan 10 maç dakikası ufku ve kaynak/analiz kuralları korunuyor; bu yalnız çıktı biçimi değişikliğidir, model veya üretim değişikliği yok.
