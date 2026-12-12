@@ -24,3 +24,7 @@ Her canlı tarama çıktısında `methods/canli_methodology.md` bölüm H'deki k
 
 ## Son 10 dakika ve çizgi grafik — 2026-12-12
 H şablonunu koru; metodoloji I uyarınca maç geneli tablosu ile Gol adayı/Neden/PAS arasında iki takım son10 verileri ve iki çizgili, dakika örneklemeli rolling 5 dakika ham xG grafiğini ekle. Bar grafik kullanma, eksik veriyi sıfır yapma, sağlayıcı momentumu iddia etme.
+
+
+## Onaylı ivme görünümü
+Metodoloji J: son10 rolling5 xG iki renkli, etiketli basamak çizgisi ve aynı eksende altta açık oyun/restart giriş işaretleri; son aksiyon-skor saati boşluğunu belirsiz göster. H/I şablonu korunur.
