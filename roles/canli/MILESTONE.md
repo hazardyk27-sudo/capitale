@@ -49,3 +49,6 @@ Actual isolated two-stage test, train105/275, partial Dec12 holdout14/30 with7 g
 
 ## 2026-12-12 — WS+ first and commentary-aware reading (ACTIVE manual protocol; experimental evidence helper)
 Owner approved WS+ priority. Raw livedata commentary/situation + action coordinates/clock supporting interpretation, not independent labels. Isolated as-of prefix helper audited on three Dec11 35min prefixes:1009 unique supported,795 unmatched,166 ambiguous,10 ineligible,16 duplicate. Revision and actor-side caveats; no proven prediction uplift. Method/source policy updated. V2 remains research, no production deployment. /opt/capitale-stats-v2/research/ws-commentary-v1/.
+
+## 2026-12-12 — WS+ mechanism denominator and shot feature audit (EXPERIMENTAL)
+59 matches135 prior windows; old open-chain xG severely restricted, 262 near-duplicate exclusions across windows. Receive-time reconciliation and all retained shot features diagnostic: old action loss1.010249 -> .941936 vs context .943251; conditional side9/23 ->12/23, context11/23. Not fresh holdout, different shot feature definitions, Brier not superior to context. Sustained threat5/19, no-exit5/17, shotless7/48; unstable across days. No calibrated signal rule or deployment. Files /opt/capitale-stats-v2/research/goal-mechanism-v1/. See sohbet for limitations.
