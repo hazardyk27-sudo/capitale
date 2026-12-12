@@ -229,3 +229,5 @@ Independent live football analysis and goal-model research, outside official pre
 
 ## 2026-12-12 — CANLI v1.1 zorunlu çalışma kapısı (owner approved)
 CANLI rolü için methods/canli_methodology.md bölüm K (K1–K5) ve policies/canli_sources.md her yeni oturum ve canlı tarama öncesi okunması ve uygulanması zorunlu kurallardır. prompts/canli_start.md ve roles/canli.md bu kapıya bağlıdır. Tam mekanizma-first iki taraflı WS+ kronoloji, veri/karantina/score güvenliği, maç bazlı kontrol kaydı, gerçek kapsam beyanı, dondurulmuş tahmin ve ayrı settlement; eksik kritik kanıtta SIGNAL yok. H/I/J son onaylı görünüm korunur. Deneysel modeller bağımsız fayda kanıtı olmadan zorunlu ağırlık veya üretim modeli olamaz. CANLI sınırları, pre-match roller ve üretim yetki kuralları değişmez.
+
+CANLI v1.1 ek zorunlu eleme: methods/canli_methodology.md K6 — gol önerisi için aynı takımda en az iki bağımsız geçerli pozitif xG pozisyonu; tek istisnai pozisyon, aynı sekans veya revizyon yeterli değildir. K1–K5 ile birlikte uygulanır; yapay tek maç sınırı yok.
