@@ -65,3 +65,6 @@ Kullanıcı Pisa–Ascoli 13' örneğini yeniden ve açıkça zorunlu format ola
 
 ## 2026-12-12 — Opponent-style prior and shotless sequence ablations (EXPERIMENTAL)
 Actual tactical prior tested 15 leagues8272 paired team rows,31/114 team-side coverage,23/157 complete windows. Dec12 reaction+persistence .914775 vs +style .914306; Dec11 worse .980691 vs .940383. Shotless closed linked box-entry/no-retained-shot features complete107/157, Dec12 .898442 vs .914775, Dec11 worse .947196 vs .940383, conditional side unchanged5/8 on Dec12. No proven generalizable uplift. Both reused developmental windows, no deployment. /opt/capitale-stats-v2/research/{goal-tactical-v1,goal-shotless-v1}/. See sohbet for method and caveats.
+
+## 2026-12-12 — Historical score-state prior (EXPERIMENTAL)
+138 teams,5363 candidate historical team-match rows,5684 eligible score states and4006 postgoal rows. Reused157 windows; complete state37,postgoal8. Dec11 reaction .940383 -> +state .914461; Dec12 .914775 -> .914909. Historical path/venue/opponent/ingestion as-of limitations; no independent gain. /opt/capitale-stats-v2/research/goal-score-prior-v1/. No deployment.
