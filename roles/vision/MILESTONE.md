@@ -1,0 +1,7 @@
+# VISION — Milestone
+## 2026-12-13 — v1.0 aktif bağımsız agent rolü
+Kullanıcı tek SCOUT ve tek VISION, her canlı maçta kör test #003 titizliği, yeni sohbetlerde aynı standart, önceki analizden devam ve dosya kopyalama gerekmeyen sunucu aktarımı istedi. Mevcut canli_vision.md/canli_vision_standard.md ile SCOUT sunucu yazılımı bağlandı; RULE unchanged.
+- Kör test VR-45bb2376: 5 maç, 2 SIGNAL, maç golü 4/5, birincil SIGNAL 1/2; sonuç bağımsız futbol gerekçesi değerlendirilir. Liverpool 56:25 set+hızlı 1.0555 aksiyon xG, final 0–0; SOT10/15=1. Skalica 77:25 tekrar girişleri fakat iki restart ve düşük son xG; BSD 1.70/0.79, Pitch 0.16/0.57. Bunlar davranış referansı, tahmin eşiği değil.
+- SCOUT gerçek frozen replay: 5/5 hazır; 11.509 izinli kaynak frame, 5.018 normalize aksiyon, 5.190 anlatım, 2.444 eşleşmiş, 114 zincir; toplam 9.110 sn veri derleme, GPT süresi değil. Liverpool 56:25→61:25 farkı iki tam paketi kayıpsız yeniden oluşturdu; sıkıştırılmış 223882→27606 byte (%87,67 azalma), 223 yeni kaynak frame. Önceki kanıt düzeltmesi algılandı. 40/85 sınır testi ve eksik erişim kaydı blok testi geçti.
+- Canlı dry run: 1 WS+ maç, tam capture yok; gerçek canlı SIGNAL/arşiv checkpoint ve Pitch detaylı canlı akış doğrulanmadı. Yapısal kontrol gerçek anlama garantisi değil. API modeli veya otomatik servis yok.
+- Sonraki iş: uygun maçlar oynanırken SCOUT→VISION gerçek turu, bütün maç kapsamı, veri sayfalarının gerçek teslimi, rapor arşivi, tazelik, ikinci taramada checkpoint/fark kullanımı ve toplam süre ölçümü. Tahmin başarısı ayrı prospektif deney.
