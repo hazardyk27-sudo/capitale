@@ -1,4 +1,8 @@
 # CANLI — Kaynak ve zaman güvenliği
+
+## ACTIVE — RULE v1.3, 2026-12-13 (owner-approved, highest RULE precedence)
+Read and follow [methods/canli_methodology.md K13](https://github.com/hazardyk27-sudo/capitale/blob/main/methods/canli_methodology.md#k13--rule-v13-owner-approved--active-2026-12-13) for every RULE live task. All conflicting old RULE two-xG, automatic goal reset, 600s, three-level and old-gate/ledger instructions below are SUPERSEDED for new runs; historical records retained. RULE defaults to HT/FT, five levels VERY_STRONG/STRONG/NORMAL/WATCH/PASS, first three actual forecasts; incomplete is separate “Analiz yapamadım”, no recommendation or fake PASS. Mandatory actual source/chronology/tactical checks, fresh recheck, gate, report archive and separate ledger. Use server /opt/capitale-stats-v2/research/canli-rule-v13/{scan.py,rule.py,settle.py,README.md}. No invented evidence, no unread match declared reviewed, partial scope disclosed. K13 binding even in a new conversation. VISION/SCOUT and production unchanged.
+
 Version 1.1 | ACTIVE role policy, 2026-12-12
 
 İzinli: yetkili salt okunur Pitch geçmiş ve canlı futbol verisi; BSD WS+ ham aksiyon/olay arşivi ve kalite kayıtları; doğrulanmış futbol kimlikleri, yetkili video örnekleri (kullanıcı incelemesi dahil), açık akademik metodoloji/dokümantasyon ve izinli tarihsel event verisi. Dış kaynak keşfi araştırma için yapılabilir; erişim ve lisans doğrulanır. Başka rollerin tahminleri, bahis oranları, market/para akışı, SXF sinyal sonuçları, POLY ve resmî FINAL kararları tahmin girdisi olamaz. Canlı olay olarak gerçek kart, değişiklik, skor kullanılabilir. Güncel haber iddiası ayrı izin ve kanıt olmadan kullanılmaz.
