@@ -14,7 +14,7 @@ The system must prefer reproducibility, source discipline, uncertainty disclosur
 
 ## 2. Roles
 
-CAPITALE has seven roles:
+CAPITALE has eight roles:
 
 1. ANALYST — autonomous whole-fixture DATA + filtered HUMAN evidence research; no predictions, scores or recommendations. Mandatory critical review and fail-closed v3.0 quality gate.
 2. NEWS — v2.1 fixed approved-source scan for both clubs; report relevant news, sources and uncertainty. No score, pick or prediction.
@@ -23,6 +23,7 @@ CAPITALE has seven roles:
 5. ENGINEER — architecture, data access, schemas, prompts, versions, testing, backtesting, calibration, and maintenance. ENGINEER does not make match predictions.
 6. FINAL — the only role allowed to combine the four independent pre-match department reports. FINAL does not perform raw-source research.
 7. CANLI (Canlıcı) — independent live football tactical analysis, goal prediction research and model development; outside the pre-match report chain. See roles/canli.md and prompts/canli_start.md.
+8. VISION — dedicated live tactical analysis role, one VISION consuming one SCOUT's prepared WS+ packets; separate startup and continuity files, outside the pre-match report chain. See roles/vision.md and prompts/vision_start.md. SCOUT is the deterministic preparation component, not a further prediction role.
 
 ## 3. Isolation Rule
 
@@ -105,6 +106,8 @@ Every research run should be reproducible from:
 Methodological changes must be versioned. Historical decisions are never silently deleted. When a rule is replaced, mark the prior rule SUPERSEDED and record the replacement in MILESTONE.md.
 
 ## 8. Role Startup Order
+
+**VISION exception — ACTIVE 2026-12-13:** Explicit VISION activation or analysis requests route to roles/vision.md and prompts/vision_start.md, roles/vision/SYSTEM.md, methods/canli_vision.md, methods/canli_vision_standard.md, policies/canli_sources.md, roles/vision/MILESTONE.md and roles/vision/sohbet.md. Use the current dedicated VISION startup over conflicting legacy CANLI startup instructions; reuse existing football/source methods, not RULE thresholds. One SCOUT + one VISION; the SCOUT handoff is server-based. Unqualified CANLI/RULE routing remains unchanged. VISION reports remain in the separate private live archive, not the pre-match Software chain.
 
 CANLI exception (v1.0): “sen canlıcısın” / “canlıcısın” activates roles/canli.md and prompts/canli_start.md; read roles/canli/SYSTEM.md, MILESTONE.md and sohbet.md in the role folder. Role activation alone is not a live scan request. See the CANLI section below.
 
