@@ -237,3 +237,9 @@ SC-20261213T175448Z-1f4647:32 kayıt,10 READY,22 EXCLUDED,0 BLOCKED,18 sayfa,bui
 - RUN `SC-20261213T194608Z-b9aae4`: 9 inventory, 4 READY reviewed, 5 EXCLUDED, 0 BLOCKED, 3 grade-3 WATCH (Rapid first FT, Leverkusen third FT, Sint-Truiden equalizer FT), 0 SIGNAL. Catanzaro PASS: new post-red regime, Modena still able to progress; no sustained new mechanism yet.
 - Mechanism-first; no xG/shot floor; partial action windows; provider touch intervals separate. Active CLASSIC unchanged.
 - Archive `e6ab743dc80328ed0a9105af05187816d05b17baac410eb02928aae8c096d674`, report `41b466858ae600003bf2fc480718a94c0a328e05b2b687a034e3075dba1ce556`; contract and disk verification passed for all 4 checkpoints, no batch build failures.
+
+
+### 13.12.2026 22:50 TSİ — Normal VISION LEAN_BATCH
+- RUN `SC-20261213T195012Z-6e3217`: 11 inventory, 4 READY reviewed, 7 EXCLUDED, 0 BLOCKED, 2 grade-3 WATCH (Rapid equalizer FT, Leverkusen third FT), 0 SIGNAL. Gent/Sint-Truiden PASS after equalizer, Catanzaro/Modena PASS despite new shotless threat.
+- Rapid first goal 57:28 after prior cut56:03. Sint-Truiden equalizer confirmed72:47 is earlier than prior event-clock cut73:26, although after prior action coverage72:28; do not count as a validated forward forecast hit. No xG/shot floor; new score regime reassessed.
+- Archive `97f49ca8c9980eb71a635df31b9ea51056345fe7481abb766cf09e56e5a15e84`, report `a17b9bc6ed87383d120e84c751a39ffe37f404363732e937d491714b1d0829f7`; contract, exact run identity, archive/report hashes and all four checkpoint disk checks passed. No batch build failures. Active CLASSIC unchanged.
