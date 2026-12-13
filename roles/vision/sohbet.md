@@ -157,3 +157,7 @@ SC-20261213T145617Z-97a7f2:28 kayıt,6 REVIEWED,22 EXCLUDED; arşiv eb1f08bfa841
 
 ## 2026-12-13 — 18:01:17 VISION tekrar taraması
 SC-20261213T150117Z-6624e3, 25 envanter, 7 READY,18 EXCLUDED,15/15 sayfa, review PASS, arşiv 1c11469a8201c3996d3532a380d5a4519d4844bfa6f038b764325403797637a7 ve 7 checkpoint doğrulandı. Salzburg 3/4/3, Mainz 4/3/3, Dukla 4/3/3, Grazer 4/4/4, Groningen 4/4/4, Willem 4/4/4, Cracovia 3/4/3 (yalnız BSD, 24 mixed actor ve 1028 eksik isim nedeniyle ham takım atfı geçersiz). SIGNAL ve grade2 yok. SCOUT 24.043sn; grafik yok.
+
+
+## 2026-12-13 — Kullanıcı rapor ve yeni skor rejimi düzeltmesi
+Kullanıcının yeni sunum talimatı: yalnız derece 1 SIGNAL olan maçlar için ayrıntılı grafiksiz Rapid Wien formatı. Derece 2–5 maçlar tek özet tabloda A/B/MATCH derecesi, hedef, kısa gerekçe; derece 1 yoksa ayrıntılı maç raporu yok. Tüm READY maçların tam iç analizi, kaynak kontrolü ve arşivleme aynen devam eder. Yeni gol sonrası eski rejim baskısı otomatik taşınmaz; yeni hedef öncelikle doğrulanmış gol sonrası aksiyonlar, rakip reaksiyonu ve skor bağlamıyla değerlendirilir. Gol sonrası şut/giriş yoksa eski üretim tek başına yeni gol önerisi oluşturmaz; yeterli yeni kanıt oluşana kadar PASS, kesin gol yok iddiası değil. Örnek: 18:01 Dukla–Košice 0–2, son gol 27:21, 29:07 aksiyon kapsamı; son gol sonrası 0/0 şut, xG ve giriş. Önceki 4/3/3 kararı yerine sunumda PASS daha doğru olarak düzeltildi; geçmiş arşiv geriye dönük değiştirilmedi.
