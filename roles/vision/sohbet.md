@@ -153,3 +153,7 @@ SC-20261213T145643Z-5fa632, 28 envanter, 6 READY, 21 EXCLUDED, 1 BLOCKED (Atlét
 
 ### 2026-12-13 17:56–17:59 TSİ — grafiksiz LEAN_BATCH ardışık taramalar
 SC-20261213T145617Z-97a7f2:28 kayıt,6 REVIEWED,22 EXCLUDED; arşiv eb1f08bfa841b193bc97a19ba4249300a42e8dcc72582c01b7cf5e08ac39deb2, contract pass,6 checkpoint; ADO2→3,0 grade1/2. Kullanıcı yeni tarama isteğiyle önceki yanıt kesildi. Yeni SC-20261213T145758Z-97caa7:27 kayıt,6 READY,21 EXCLUDED (10 devre,8 kapsam,3 zaman),0 BLOCKED;11 sayfa,89807 byte,SCOUT22646ms,batch2231ms,~82sn. Contract pass ve arşiv 60e89f35bb4f7be22550f22fa16e01d6915b2a1ec9bf4f82252e29a90f41531c ve 6 checkpoint/teslim hash doğrulandı. A/B/MATCH Mainz4/3/3,Salzburg3/4/3,Dukla4/4/4,Grazer4/4/4,Groningen4/4/4,Willem4/3/3. 0 SIGNAL,0 grade2. Salzburg70:03/71:35 yeni düşük xG iki şut, ADO65:03 yeni şutsuz giriş; güçlü adaylık yok. Gol kronolojisi sorunları ve kısmi pencereler korunuyor; önceki hedefli ham kontrollerde değişiklik yok. Grafik yok, kod değişikliği yok, dondurulmuş kesit taze SIGNAL değil.
+
+
+## 2026-12-13 — 18:01:17 VISION tekrar taraması
+SC-20261213T150117Z-6624e3, 25 envanter, 7 READY,18 EXCLUDED,15/15 sayfa, review PASS, arşiv 1c11469a8201c3996d3532a380d5a4519d4844bfa6f038b764325403797637a7 ve 7 checkpoint doğrulandı. Salzburg 3/4/3, Mainz 4/3/3, Dukla 4/3/3, Grazer 4/4/4, Groningen 4/4/4, Willem 4/4/4, Cracovia 3/4/3 (yalnız BSD, 24 mixed actor ve 1028 eksik isim nedeniyle ham takım atfı geçersiz). SIGNAL ve grade2 yok. SCOUT 24.043sn; grafik yok.
