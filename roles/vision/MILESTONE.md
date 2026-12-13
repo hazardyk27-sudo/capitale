@@ -35,3 +35,9 @@ Verified actual Lazio50:32 archive SHA and both packet hashes, 29 access receipt
 
 ## 2026-12-13 — VISION-ALL-WSPLUS v1.1, owner decision
 First live test covered only 1/7 time-eligible candidates because old startup required separate SCOUT command. Owner explicitly requires every live WS+ match with an analyzable packet to be reviewed, no omissions. One VISION agent runs SCOUT itself on EVERY general scan, fresh full registry mandatory; every READY ID reconciled against archived review or explicit INCOMPLETE. Old permission barrier removed from startup. Existing time bounds, safety and no-parallel-agent policy retained. New test requested; actual next VISION execution not yet verified.
+
+
+### 2026-12-13 — VISION-ALL-WSPLUS tam kapsam testi (15:55:26–16:05:53 TSİ)
+- VISION SCOUT'u doğrudan çalıştırdı. Başlangıç envanteri 13: 7 READY, 5 BLOCKED, 1 EXCLUDED. 7/7 farklı maç incelendi ve sunucuda REVIEWED olarak arşivlendi; ön eleme yok. Korona tek maç yenilemesi aynı kapsamda sayıldı, Lazio önceki checkpoint ve delta ile REVIEW_REGIME olarak incelendi. Diğerleri FULL.
+- SCOUT 12.246 sn; başlangıçtan son arşive yaklaşık 10 dk 26 sn, ilk SCOUT tamamlanmasından son arşive yaklaşık 10 dk 14 sn. Arşivler yapısal doğrulama geçti. Maç kesitleri inceleme süresince eskidiği için 0 güncel SIGNAL; WATCH/PASS kararları dondurulmuş kesitlere aittir. Kaynak tamlığı bağımsız kanıtlanmış değildir. Bu test kapsam başarısıdır, tahmin performansı veya canlı hız başarısı değildir.
+- Sonraki taramada 7 maçın kayıtlı hafızasını kullan; canlı tazelik ve tüm uygun maçları kapsama yükümlülüklerini ayrı ölç.
