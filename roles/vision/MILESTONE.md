@@ -187,3 +187,9 @@ SC-20261213T175233Z-a92419:33 kayıt,10 READY,23 EXCLUDED,0 BLOCKED,17 sayfa,SCO
 
 ### 2026-12-13 20:54:48 TSİ — NORMAL VISION LEAN_BATCH
 SC-20261213T175448Z-1f4647:32 kayıt,10 READY,22 EXCLUDED,0 BLOCKED,18 sayfa,build failure yok. 9 REVIEW: Coventry,Rennes,Avellino3/4/3; Hoffenheim,Mechelen, Cordoba,Mallorca,Sociedad,PAOK4/4/4; Katowice211987 taraf/score conflict INCOMPLETE. Coventry62:04 .3651 fast new chance, zero SOT; Rennes76:25/77:04 new shots,77:05 unconfirmed goal audit; Avellino74:51/53 same wave,77:22 entry,Empoli75:40 unresolved xG .3342-.8274. Mallorca earlier PASS then 1-0 PENDING_SCORE_SYNC, no postgoal threat. 0 SIGNAL/grade2. Archive5952bb82c2d8eed24a559574e48728268530bbd2ac919dccb1218c96e028bf1b,report b9e3f579b467daa465e4b51e5f264b63ecf54b411a0185d2f49541eafc9c8eaa;9 checkpoints. Frozen partial review, full possession/touch/postgoal missing, no code change.
+
+
+### 13.12.2026 22:41 TSİ — Normal VISION LEAN_BATCH
+- RUN `SC-20261213T194100Z-2e6b97`: 9 inventory, 4 READY reviewed, 5 EXCLUDED, 0 BLOCKED, 3 grade-3 WATCH (Rapid first FT, Catanzaro equalizer FT, Sint-Truiden equalizer FT), 0 SIGNAL. Alverca PASS: new deliveries interrupted and opponent counter.
+- Mechanism-first analysis; no xG/shot floor. Partial action windows and provider touch snapshot intervals separate; no fabricated possession. Active CLASSIC unchanged.
+- Archive `2e4a02140b6611627120db9528e085a443a2d60b8d7cb7d9b2b4c58b5b444e4b`; report `546c8d175539bb9aa5dd527a6e101a2c3ed3a21aec933de8b597590bf9dcfa9f`. Contract check and archive passed; archive/report hashes and 4 checkpoints disk verified, no batch build failures. Metric extract stored beside run.
