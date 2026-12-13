@@ -231,3 +231,9 @@ SC-20261213T175448Z-1f4647:32 kayıt,10 READY,22 EXCLUDED,0 BLOCKED,18 sayfa,bui
 - RUN `SC-20261213T194100Z-2e6b97`: 9 inventory, 4 READY reviewed, 5 EXCLUDED, 0 BLOCKED, 3 grade-3 WATCH (Rapid first FT, Catanzaro equalizer FT, Sint-Truiden equalizer FT), 0 SIGNAL. Alverca PASS: new deliveries interrupted and opponent counter.
 - Mechanism-first analysis; no xG/shot floor. Partial action windows and provider touch snapshot intervals separate; no fabricated possession. Active CLASSIC unchanged.
 - Archive `2e4a02140b6611627120db9528e085a443a2d60b8d7cb7d9b2b4c58b5b444e4b`; report `546c8d175539bb9aa5dd527a6e101a2c3ed3a21aec933de8b597590bf9dcfa9f`. Contract check and archive passed; archive/report hashes and 4 checkpoints disk verified, no batch build failures. Metric extract stored beside run.
+
+
+### 13.12.2026 22:46 TSİ — Normal VISION LEAN_BATCH
+- RUN `SC-20261213T194608Z-b9aae4`: 9 inventory, 4 READY reviewed, 5 EXCLUDED, 0 BLOCKED, 3 grade-3 WATCH (Rapid first FT, Leverkusen third FT, Sint-Truiden equalizer FT), 0 SIGNAL. Catanzaro PASS: new post-red regime, Modena still able to progress; no sustained new mechanism yet.
+- Mechanism-first; no xG/shot floor; partial action windows; provider touch intervals separate. Active CLASSIC unchanged.
+- Archive `e6ab743dc80328ed0a9105af05187816d05b17baac410eb02928aae8c096d674`, report `41b466858ae600003bf2fc480718a94c0a328e05b2b687a034e3075dba1ce556`; contract and disk verification passed for all 4 checkpoints, no batch build failures.
