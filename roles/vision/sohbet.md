@@ -129,3 +129,7 @@ Kullanıcı rapor formatına eksiksiz uyulmasını ve gol hedefi/derecesinin en 
 
 ### 2026-12-13 17:45:15–17:47:06 TSİ — grafiksiz LEAN_BATCH
 SC-20261213T144515Z-9d06c0: 31 kayıt,8 READY,1 BLOCKED (Grazer kesin saat),22 EXCLUDED (9 capture scope,11 zaman,1 zaman sınırı/eski saat,1 devre),8/8 REVIEWED,15 batch sayfa,119329 byte, SCOUT26210ms,batch3066ms,~111sn. Arşiv bb67f8576cbb23f1e40dfe615fbc5f8d77023b53ec121e2d7c7fa519e8027c0d ve 8 checkpoint/teslim hash doğrulandı. A/B/MATCH: Atlético4/4/4,Ümraniye4/3/3,Göztepe3/4/3,Mainz4/3/3,Salzburg2/4/2,Dukla4/3/3,Groningen4/2/2,Willem3/3/3. Grade2 WATCH Salzburg kendi2/maç4 FT ve Feyenoord kendi4/maç7 FT,0 SIGNAL. Gol kronolojisi çözülemeyenlerde gol sonrası yok. Grafik/possession barı çizilmedi, sayısal metrikler korundu. Dondurulmuş kesit; taze SIGNAL değil. Kod değiştirilmedi.
+
+
+## 2026-12-13 — 17:47 VISION raporu
+Kullanıcı Rapid Wien–Ried örneğinin grafik hariç aynısını, güçlü/zayıf adayların açık ayrımını ve maç başına gol hedefi/derecesini istedi. Her maçta skor, doğrulanmış gol saatleri, possession, maç geneli/2Y hücum türü xG, son10 ve gol sonrası tabloları, gelecek 10 dk ve A/B/MATCH dereceleri gösterilir. LEAN_BATCH 17:47 kesiti 31 envanter, 7 READY, 24 EXCLUDED; 12/12 sayfa, 7/7 review contract PASS ve checkpoint doğrulandı. Arşiv e6c159de82f616f1f9c3b566a7a349973849017da7dbd0c2430795eef1c3fa59. Salzburg ve Feyenoord derece 2 WATCH, derece 1 yok. Kesit dondurulmuş; yeni canlı sinyal değil.
