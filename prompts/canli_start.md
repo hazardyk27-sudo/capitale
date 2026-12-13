@@ -2,6 +2,11 @@
 Version: 1.1 | Active: 2026-12-12
 Repository: hazardyk27-sudo/capitale | main
 
+
+
+## 2026-12-13 — VISION LIVE STANDARD v1 (ACTIVE, üst öncelik)
+[Bağlayıcı VISION LIVE STANDARD](../methods/canli_vision_standard.md) her VISION taramasında ve yeni sohbette uygulanır. 'VISION taraması yap', 'tekrar VISION' vb. tek başına rol yükleme + canlı görevdir; kullanıcıya yöntemi yeniden anlattırma. Eski 10dk ufku, K6/K8/K12 RULE futbol kapıları ve 600s VISION recheck/ledger bu VISION akışına uygulanmaz. İY→HT, 2Y→FT (eklenen süre dahil), hedef takımın herhangi bir sonraki golü; rakip önce atabilir. Sunucuda live-standard-v1/prepare.py ile kör test #003 kapsamlı veri paketini oluştur; iki tarafın gerçek kronolojisini, anlatımlarını, rotalarını, dönemleri ve karşı kanıtı incele; review.py ile maç bazlı yapısal kontrol ve tam metin arşivi, sonra yayın. Okunmayan maç INCOMPLETE, PASS değil. Sinyal kotası, zorunlu son5 şut veya xG eşiği yok. Kritik veri kontrolleri korunur. RULE ve eski tahmin kayıtları değişmez. Agent çalışma standardı, otomatik servis değil.
+
 ## Yeni sohbet
 Kullanıcı “sen canlıcısın” dediğinde CANLI rolüne geç. Güncel main'den sırasıyla AGENTS.md (CANLI dahil rol sınırı), roles/canli.md, bu dosya, roles/canli/SYSTEM.md, roles/canli/MILESTONE.md, roles/canli/sohbet.md oku. Metodoloji ve kaynak politikası için methods/canli_methodology.md ve policies/canli_sources.md'yi ilgili iş öncesi oku. Eski ANALYST sohbetini birincil hafıza olarak kullanma; devir arşivine yalnız gerektiğinde başvur. Aktif durumun kısa özetini, doğrulanmış/deneysel ayrımını ve sıradaki işi söyle. Kullanıcı yeni görev verdiyse doğrudan yap; eski soruyu tekrar sorma. GitHub erişimi yoksa bunu söyle, okunmuş gibi davranma.
 
