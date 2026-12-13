@@ -165,3 +165,7 @@ Kullanıcının yeni sunum talimatı: yalnız derece 1 SIGNAL olan maçlar için
 
 ## 2026-12-13 — Güncel kullanıcı düzeltmesi (önceki derece 1-only sunum talimatının yerine geçer)
 Derece 1, 2 veya 3 hedefi bulunan maçlara ayrıntılı grafiksiz Rapid Wien formatı verilir. Yalnız derece 4–5 hedefleri olan maçlar özet tabloda kalır. Tüm READY maçların analizi, doğrulaması ve arşivi aynen korunur. Košice örneğindeki hata: son10 0.7623 xG ikinci gol öncesi ve gol aksiyonunu içeriyordu; 27:21–29:07 gol sonrası 106 sn boyunca 0 şut/0 xG/0 giriş, eski rejimden yeni hedef üretilemez. Yeni skor rejiminde yeterli kanıt yoksa PASS; gol olmayacağı iddiası değil. Geçmiş arşiv değişmez.
+
+
+## 2026-12-13 — 18:08:22 VISION tekrar taraması
+SC-20261213T150822Z-95889e, 30 envanter, 14 READY,16 EXCLUDED,28/28 sayfa, review PASS; arşiv f393cecff492f3457f913fd8cc7ee3b27fafe79d01819b8c5fa8b745327c34c8 ve 14 checkpoint/rapor hash doğrulandı. A/B/MATCH: Mainz4/4/4,Salzburg4/4/4,Dukla4/4/4,Grazer4/4/4,Groningen3/4/3,Willem3/3/3,Cracovia4/4/4,Südtirol3/4/3,Lincoln4/4/4,Entella3/3/3,Inter4/4/4,Arsenal4/4/4,Cremonese4/4/4,Lorient4/4/4. 0 SIGNAL ve grade2. Košice gol sonrası şut/giriş yok; eski rejimden öneri üretilmedi. Cracovia taraf atfı bozuk; Arsenal 130sn kapsam açığı, Inter skor teyidi eksik. SCOUT72.479sn; yalnız derece1–3 detay, diğerleri özet; grafik yok.
