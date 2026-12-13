@@ -205,3 +205,9 @@ SC-20261213T175448Z-1f4647:32 kayıt,10 READY,22 EXCLUDED,0 BLOCKED,18 sayfa,bui
 - RUN `SC-20261213T195012Z-6e3217`: 11 inventory, 4 READY reviewed, 7 EXCLUDED, 0 BLOCKED, 2 grade-3 WATCH (Rapid equalizer FT, Leverkusen third FT), 0 SIGNAL. Gent/Sint-Truiden PASS after equalizer, Catanzaro/Modena PASS despite new shotless threat.
 - Rapid first goal 57:28 after prior cut56:03. Sint-Truiden equalizer confirmed72:47 is earlier than prior event-clock cut73:26, although after prior action coverage72:28; do not count as a validated forward forecast hit. No xG/shot floor; new score regime reassessed.
 - Archive `97f49ca8c9980eb71a635df31b9ea51056345fe7481abb766cf09e56e5a15e84`, report `a17b9bc6ed87383d120e84c751a39ffe37f404363732e937d491714b1d0829f7`; contract, exact run identity, archive/report hashes and all four checkpoint disk checks passed. No batch build failures. Active CLASSIC unchanged.
+
+
+### 13.12.2026 22:58 TSİ — Normal VISION LEAN_BATCH
+- RUN `SC-20261213T195804Z-4f3cb5`: 10 inventory, 5 READY reviewed, 5 EXCLUDED, 0 BLOCKED, 2 grade-3 WATCH (Catanzaro equalizer FT, Werder first FT), 0 SIGNAL. Rapid/UTA, Napoli/Milan, Lyon/Marseille PASS. Leverkusen previous WATCH withdrawn due to renewed Werder progression.
+- Rapid equalizer marker59:52 precedes previous cut60:03; not validated forward forecast hit. Mechanism-first, no xG floor. Pitch stale on Werder and Rapid. Partial windows and touch snapshots separate.
+- Archive `292078eac911814393bd2d6d3031c86646c53601efaf5aedfbf77ffa5e2b2e47`, report `125a14e9813b341f78119b836c6e2cc46c7f7ed39b452d34d2a20589f3655064`; contract and disk verification of all five checkpoints passed, no batch build failures. Active CLASSIC unchanged.
