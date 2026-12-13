@@ -1,5 +1,9 @@
 # CANLI — Bağlayıcı başlangıç ve çalışma talimatı
-Version: 1.1 | Active: 2026-12-12
+
+## ACTIVE — RULE v1.3, 2026-12-13 (owner-approved, highest RULE precedence)
+Read and follow [methods/canli_methodology.md K13](https://github.com/hazardyk27-sudo/capitale/blob/main/methods/canli_methodology.md#k13--rule-v13-owner-approved--active-2026-12-13) for every RULE live task. All conflicting old RULE two-xG, automatic goal reset, 600s, three-level and old-gate/ledger instructions below are SUPERSEDED for new runs; historical records retained. RULE defaults to HT/FT, five levels VERY_STRONG/STRONG/NORMAL/WATCH/PASS, first three actual forecasts; incomplete is separate “Analiz yapamadım”, no recommendation or fake PASS. Mandatory actual source/chronology/tactical checks, fresh recheck, gate, report archive and separate ledger. Use server /opt/capitale-stats-v2/research/canli-rule-v13/{scan.py,rule.py,settle.py,README.md}. No invented evidence, no unread match declared reviewed, partial scope disclosed. K13 binding even in a new conversation. VISION/SCOUT and production unchanged.
+
+Version: 1.3 | Active: 2026-12-13
 Repository: hazardyk27-sudo/capitale | main
 
 
