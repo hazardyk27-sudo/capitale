@@ -141,3 +141,7 @@ Recovered Dec12 first VISION log: 20:37 frozen v-173700.json, 16 processed, raw7
 
 ## 2026-12-13 — 17:52 VISION tekrar taraması
 SC-20261213T145152Z-4d2bef, 30 envanter, 6 READY, 24 EXCLUDED, 10/10 sayfa; review contract PASS 6/30, arşiv 5949eaa9dbc3ef25615cc43f6e25d0d357bc387e7cd78e9ac13a55e94734555d, rapor hash ve 6 checkpoint doğrulandı. ADO 4/2/2 (kendi1 FT), Salzburg 3/4/3 (önceki kendi2 gerçekleşti, yeni skor 2-2), Groningen/Feyenoord 3/3/3 (4-3 yeni rejim), Mainz/Freiburg 3/3/3, Dukla/Košice 4/3/3, Grazer/Sturm 4/3/3. SIGNAL yok; dondurulmuş kesit. Grafik yok, Rapid Wien tablo formatı. SCOUT 20.866sn.
+
+
+### 2026-12-13 17:52:21–17:53:48 TSİ — grafiksiz LEAN_BATCH
+İlk deneme eşzamanlı SCOUT kilidine takıldı; kilit aşılmadan yeni full_registry SC-20261213T145221Z-5cbc66 çalıştırıldı. 30 kayıt,6 READY,24 EXCLUDED (10 devre,8 onaylı kapsam,6 süre),0 BLOCKED. 6/6 REVIEWED,10 sayfa,96185 byte; SCOUT18025ms,batch2498ms,~87sn yeni run başlangıcından arşive. Contract pass, tek arşiv 3e7517d88250c523843a73155ebffd59c4b40a0feb9d73124c1e3bef4b5d08e0 ve altı checkpoint/teslim hash doğrulandı. A/B/MATCH Mainz3/3/3,Salzburg3/4/3,Dukla4/3/3,Grazer4/3/3,Groningen3/3/3,Willem4/2/2. Grade2 WATCH ADO kendi1/maç1 FT,0 SIGNAL. Salzburg 2-2, Feyenoord 3-4 geride, önceki grade2 yeni rejime taşınmadı. Ham hedefli kontrol Salzburg1283–1292, Groningen1107–1116, Willem1075–1097; gol atfı/chronology karantinada, ADO iki korner şutu aynı dalga. Grafik yok; kısmi pencereler ve kaynak uyarıları korundu. Kod değişikliği yok, dondurulmuş kesit güncel SIGNAL değil.
