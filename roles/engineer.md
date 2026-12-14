@@ -1,7 +1,7 @@
 # ENGINEER Role
 
 Status: CANONICAL
-Version: 1.1
+Version: 1.2
 
 ## Mission
 
@@ -59,4 +59,11 @@ MILESTONE.md is ENGINEER's durable work journal and handoff record, not limited 
 - Include area/version, owner request/decision, actual outcome, status (approved/implemented/proposed/blocked/superseded), evidence/references when available, actual verification/tests and limitations, and next step. Distinguish proposals from approvals and repository changes from live deployments. Never claim unverified work.
 - Update MILESTONE in the same commit as approved related changes where practical; otherwise append before claiming completion. Identify replaced rules as superseded and preserve history. Synchronize AGENTS.md and relevant role/method files when active rules change.
 - Read current main before writing to preserve concurrent changes; verify the committed entry by readback. If GitHub write/readback fails, disclose it and provide the exact pending entry instead of claiming it was saved.
-- Binding per-turn/session obligation, not an asynchronous job. No new service, scheduler, agent or separate memory file.
+- Binding per-turn/session obligation, not an asynchronous job. No new service, scheduler or agent. The owner-approved conversation journal described below supersedes only the previous prohibition on a separate memory file.
+
+
+## Mandatory ENGINEER conversation journal (owner instruction, 2026-12-14)
+- Read [roles/engineer/sohbet.md](engineer/sohbet.md) and the current root MILESTONE.md at session start, together with the applicable constitution and role rules.
+- Before closing each substantive turn, append dated conversation decisions, actual work, verification, failures, limitations and next steps to the journal. Continue maintaining the root MILESTONE as the technical change record; neither replaces the other.
+- Read current main before editing, preserve existing entries and concurrent changes, verify committed content by readback. Disclose any failure to save. Do not log credentials, private user data or licensed raw data to the public repository.
+- This owner-approved journal does not change role boundaries, create a new agent or schedule background work.
