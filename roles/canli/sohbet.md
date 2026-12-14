@@ -806,3 +806,6 @@ Owner >=5 distinct CSA groups and >=5 outside-in deliveries, two different deliv
 
 ## 2026-12-15 — Üç CSA pencere testi
 Dec14 same15 recorded fixtures. A 10m5 groups2 inside combos3 passes2 shots/.20 =3/4 unchanged. B 15m5 groups5 passes2 distinct delivery-initiated multi-contact groups=0/1 Petrolul88:05; shots/xG unchanged; actual teammate combination in both groups zero. C any15m same-half equals rolling first fulfillment, no hindsight outcome filter. Separate 15m5 groups2 inside combos (delivery origin independent)5 passes2 shots/.20 =3/5. [Research](research-bsd-five-phrase-clusters-2026-12-14.md) updated, no engine changes.
+
+## 2026-12-15 — 13 Aralık aynı üç CSA testi
+Same thresholds/code as Dec14. Dec13 TSİ 126 catalog/74 eligible/102404 keys,2508 groups380 multi,66 duplicate shots removed. A10m 5 groups2 inside combos3 passes2 shots/.20 4/10=40%; B15m5 groups5 passes2 delivery-initiated multi4/12=33.3%, +shots/xG2/7, linked teammate combos3/8, +shots/xG1/3; C15m5 groups2 inside combos5 passes2 shots/.20 9/21=42.9%. Both days A7/14, B4/13, C12/26. Earlier research used Sunday data; not pristine holdout; timing/score revisions, no video or prospective validation, Real trigger-to-goal5s. [Research](research-bsd-five-phrase-clusters-2026-12-14.md) updated, no engine changes.
