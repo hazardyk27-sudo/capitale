@@ -782,3 +782,6 @@ Discovery Brugge/Real/Lorient: Eyes lit up 8 vs six controls1; Could finish7 vs2
 
 ## 2026-12-15 — Beş anlatım 10dk en az üç kullanım araştırması
 Owner combined Eyes lit up/Could finish/Tempo stepped up/Big chance brewing/Loading up >=3 within600s same team/half, same phrase repeats allowed. Dec14 TSİ fixture archive read-only: 25 catalog,15 eligible data,20509 dedup keys,44 greedily nonoverlapping selected clusters across14 fixtures. Top10 distinct fixtures by count, no outcome filter; exact clocks, phrase/player/frame IDs and third selected-cluster threshold in [research file](research-bsd-five-phrase-clusters-2026-12-14.md) verified. Ten missing eligible records not treated as negative; first selected wording only, no goal validation or production changes.
+
+## 2026-12-15 — Beş ifade seçilmiş 10 sekans devre sonu sonucu
+BSD raw goals/event score/pass score audit: 2/10 same-half team goals after third phrase, Sparta82:54 (77:44 trigger), Benfica94:24 (86:47 trigger); other eight fail. 1H0/4, 2H2/6. Emmen/BJK next-half goals excluded, Juventus Gatti own goal credited Monza excluded. Not all44 clusters or independent settlement; highest-count selected sample. [Research](research-bsd-five-phrase-clusters-2026-12-14.md) updated, no engine changes.
