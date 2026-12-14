@@ -54,3 +54,31 @@ Arsenal–Bournemouth (209675), Atlético Madrid–Valencia (215670), tamamlanm�
 | Numbers committed forward. | Çok sayıda oyuncu ileri çıktı | 215670 | 00:45 | Atlético Madrid | Lee Kang-In | 768838 | 768839 | 1.23 | — |
 | Hard work for the back four! | Savunma dörtlüsü zorlanıyor | 209675 | 02:31 | Bournemouth | António Silva | 799205 | 799206 | 8.44 | — |
 | Hard work for the back four! | Savunma dörtlüsü zorlanıyor | 215670 | 09:48 | Atlético Madrid | Koke | 774043 | 774044 | 1.56 | — |
+## Owner video review — Arsenal–Bournemouth (2026-12-15)
+UI state: 18 marked, 6 Doğru, 9 Yanlış, 3 Belirsiz (33.3%,50%,16.7%). These are labels, not independent events or population accuracy; written comments differ in nuance. Preserve both without converting partial matches into full success.
+
+| Terim / BSD clock | UI | Owner video observation |
+|---|---|---|
+| In behind the defence 33:50 Madueke | Yanlış | Player correct; header in front of goal, not behind defence run. |
+| Defence carved open 06:25 Hill | Belirsiz | Header from corner, good position. |
+| Defence pulled apart 06:25 Hill | Belirsiz | Same incident as above. |
+| Burst through 21:37 Adams | Doğru | Wide toward inside, passes inside; partially correct. |
+| Defence scrambling 22:25 Rayan | Yanlış | Scramble but owner says player wrong; earlier players correct. |
+| Sensing an opening 18:06 Tavernier | Doğru | Correct per owner. |
+| Stretching the back line 02:25 Kluivert | Yanlış | Correct player, free kick. |
+| Looking to play through the lines 03:13 Truffert | Yanlış | Unrelated. |
+| Into the box 06:19 Kluivert | Doğru | Owner sees ball received in box and shot; raw paired action instead corner pass. |
+| Big chance brewing 40:03 Madueke | Doğru | Owner sees chance about 30s later. |
+| Bearing down on goal 25:48 Madueke | Yanlış | Wide-to-middle pass, interpretation not matching. |
+| Threat through the middle 38:39 Odegaard | Yanlış | Near corner flag. |
+| Could finish this one 21:38 Hill | Doğru | Opportunity for Evanilson rather than Hill, owner sees blocked shot. Repeated in user notes, count once. |
+| Keeper in danger 16:23 White | Doğru | Keeper around 3–4 Arsenal players but no clear chance, partially correct. |
+| Ready to strike 20:45 Rayan | Not marked | Owner considers same broader episode as Hill/Evanilson. |
+| A break out 01:34 Hill | Belirsiz | No separate written observation. |
+| Bursting forward 01:19 Tavernier | Not marked | Owner sees long pass around 00:40 rather than 01:19. |
+| Looking to break 00:41 Scott | Yanlış | Owner considers same sequence. |
+| Surge upfield 00:47 Evanilson | Yanlış | UI only. |
+| Switch and run 00:22 Tzolis | Yanlış | UI only. |
+
+Raw recheck: 17 written-note frame pairs inspected, all same event/side/coordinates; receipt gaps 0.123–0.328ms for printed pairs; exact IDs as above. Hill06:25 same ts1797170794420, x96.3 y49.6 xG .3476, raw802512/13 vs802684/85, revisions received 5.95 vs16.75s after ts, different commentary. Madueke33:50 aerial; Kluivert02:25 pass q5; 06:19 pass from99.5,99.5 q6 corner, Hill header06:25; Truffert03:13 pass55.3,85.7->41.1,61.8; Madueke40:03 pass83.7,7.9->73.8,23; no raw shot40:03–40:45 in inspected excerpt, video clock not aligned independently. Odegaard38:39 dispossessed94.5,9.7. Rayan22:25 raw aerial and22:26 raw miss, owner actor disagrees; unresolved, don't overrule. Rayan20:45 pass, Kluivert20:47 pass, Evanilson20:48 shot .1567, 20:49 corner, Tavernier21:28 corner, Antonio Silva21:33 shot variants, Scott21:36 post, Adams21:37 pass, Hill21:38 ball_touch; raw may revise, two linked phases not independent identical shot. Tavernier01:19 backward pass66.4,69->43,94.5; provider elapsed from period_start79.1s; Scott00:41 separate pass, elapsed41.5s, Hill00:36 long pass, sustained away possession. Video time discrepancies not resolved, no uniform offset assumption. White16:23 ball recovery84.5,12.7. 
+Two-match all-pair strict repeat audit (key period/minute/second/ts/team/player/type/x/y/situation): Arsenal209675 1903 pairs zero unmatched, 1760 key groups,45 repeated/45 varied; Atletico215670 1816 pairs zero unmatched,1730 groups,26 repeated/25 varied. Total70 groups with different wording for identical observed event key, incl 19 dangerous_attack and8 attack. Revisions not exact full JSON equality, no independent event count or randomness proof. Strong evidence free text not reliable separate tactical label; user video confirms several literal mismatches. Proposed stop using wording as tactical feature, retain raw action/qualifier/coordinates plus sequence, validate actor/time against video. No code or model changes.
