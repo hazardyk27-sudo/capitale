@@ -803,3 +803,6 @@ Owner merge <=5s contacts, two multi-contact episodes + three separate episodes.
 
 ## 2026-12-15 — CSA dışından pasla başlayan çoklu temas şartı
 Owner >=5 distinct CSA groups and >=5 outside-in deliveries, two different deliveries must initiate >=2-touch groups within10m. Dec14 same15 fixtures/20509 keys, delivery→first contact <=5s/4m, no opponent control/interrupt, both within window. Only Petrolul88:05 (5 groups,10 deliveries,2 multi,6 shots,.2893 xG), no goal; both multis same actor, actual teammate combination requirement zero qualifiers. Base and shot/xG variants0/1. Previous3/4 not same rule. [Research](research-bsd-five-phrase-clusters-2026-12-14.md) updated, no engine changes.
+
+## 2026-12-15 — Üç CSA pencere testi
+Dec14 same15 recorded fixtures. A 10m5 groups2 inside combos3 passes2 shots/.20 =3/4 unchanged. B 15m5 groups5 passes2 distinct delivery-initiated multi-contact groups=0/1 Petrolul88:05; shots/xG unchanged; actual teammate combination in both groups zero. C any15m same-half equals rolling first fulfillment, no hindsight outcome filter. Separate 15m5 groups2 inside combos (delivery origin independent)5 passes2 shots/.20 =3/5. [Research](research-bsd-five-phrase-clusters-2026-12-14.md) updated, no engine changes.
