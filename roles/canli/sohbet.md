@@ -800,3 +800,6 @@ Owner >=3 CSA reception >=5 outside-to-box passes >=2 shots >=.20 xG, no phrases
 
 ## 2026-12-15 — CSA 5sn birleşik aksiyon ve kombinasyon testi
 Owner merge <=5s contacts, two multi-contact episodes + three separate episodes. Same Dec14 15 fixtures/20509 keys,492 groups73 multi. First per team/half: >=3 groups & >=2 multi5/13; +2 shots/.20 xG5/10; >=2 linked in-box combos +3 total +shots/xG3/5; +5 outside-in pass3/4. Strict >=5 total (2 combos+3 other) 3/6, with shots/xG and passes3/4: Sparta73:49→82:54, Volendam56:22→56:30, Benfica19:35→22:20, Eldense87:17 N. Event-clock geometry proxy, not confirmed possession; small same-day sample, latency untested. [Research](research-bsd-five-phrase-clusters-2026-12-14.md) verified; no engine changes.
+
+## 2026-12-15 — CSA dışından pasla başlayan çoklu temas şartı
+Owner >=5 distinct CSA groups and >=5 outside-in deliveries, two different deliveries must initiate >=2-touch groups within10m. Dec14 same15 fixtures/20509 keys, delivery→first contact <=5s/4m, no opponent control/interrupt, both within window. Only Petrolul88:05 (5 groups,10 deliveries,2 multi,6 shots,.2893 xG), no goal; both multis same actor, actual teammate combination requirement zero qualifiers. Base and shot/xG variants0/1. Previous3/4 not same rule. [Research](research-bsd-five-phrase-clusters-2026-12-14.md) updated, no engine changes.
