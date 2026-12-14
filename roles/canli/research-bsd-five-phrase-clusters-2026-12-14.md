@@ -25,3 +25,6 @@ Exact events: format clock, phrase shorthand E/F/T/B/L, player, action frame ID 
 - Benfica:79:45 T Dahl 1115342;81:35 B Rafa 1115595;86:47 F Sudakov 1116063;88:18 L Rafa 1116170.
 - Juventus:61:06 B Lucumí 1105330;62:31 F Cambiaso 1105597;62:36 E Conceição 1105625;67:17 E Alajbegović 1106710.
 No model/service/DB changes.
+
+## 2026-12-15 — Same-half outcome audit of displayed top 10
+Read-only BSD raw action goal/temp_goal + event score transitions + period-specific pass scores. Target any goal credited to selected team strictly after third phrase, through actual end of same period, stoppage included. Tottenham76:16 fail; Eldense76:27 fail; Emmen40:14 fail (first own goal54:24 next half); Beşiktaş37:28 fail (first own goal73:01 next half); Petrolul89:10 fail; Eindhoven29:56 fail; Espanyol45:04 fail; Sparta77:44 success82:54 J. Braut Brunes, score0-2 to1-2 away perspective; Benfica86:47 success94:24 João Palhinha, 2-2 to3-2; Juventus62:36 fail (Gatti86:38 raw home actor own goal, score credits Monza). 2/10=20%, first half0/4, second half2/6. BSD-only outcome consistency, not independent video settlement. Selected highest-density examples, not all44 clusters or unbiased live rule evaluation. No model or production changes.
