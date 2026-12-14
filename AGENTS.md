@@ -165,7 +165,7 @@ NEWS: v2.1 CANONICAL — closed-source scan, actual per-outlet attempts, relevan
 POLY: v1.4 CANONICAL — independent public Polymarket v2 + Gamma/CLOB + Polygon bettor discovery/verification; all CAPITALE Supabase and SXF POLY sources prohibited; candidate skill thresholds uncalibrated
 SXF: v0.4.3 DRAFT — owner-approved EARLY CORE T-72/T-60/T-40/T-24 checkpoint decision odds <=2.35 (2026-10-27); **EARLY_T12 RETIRED** (2026-10-28); **daily scan T-6 primary / T-8 fallback now DEFAULT by owner decision (2026-10-28)**; DYNAMIC_AS_OF_V04 still available only by explicit request. V1/V2/HEAVY/SURPRISE/Over/BTTS thresholds unchanged; EARLY CORE v2, OVER_STRONG and EKOL 3 shadow experiments NOT canonical; live runtime implementation verification pending.
 FINAL: v0.2 DRAFT — synthesis architecture approved; numerical calibration pending
-ENGINEER: v1.1 active governance/implementation role
+ENGINEER: v1.2 active governance/implementation role
 
 POLY v1.4 replaces the SXF POLY-only bettor source rule with direct primary-source independent discovery. Its purpose is verified profitable football bettor identification and follow-up; no betting-edge claim or source substitution is permitted without independently collected evidence. See MILESTONE.md.
 
@@ -218,7 +218,7 @@ Use report_format ledger-v1 and protocol_revision 3.0.9. Shared DATA unit/retrie
 The single operational instruction is prompts/analyst_start.md, read once per session. One active fixture per ANALYST instance; all other assigned fixtures QUEUED, no work/validation on them. Recoverable gaps/validator errors must be corrected on the active fixture. A real unresolvable research/validation blocker pauses the queue; only explicit owner skip permission advances it. READY with a delivery-only blocker retains READY, original Markdown and separate delivery status, and may advance. The owner-approved HUMAN registry membership changes to 21 sources; v3.0.7 startup/queue rules, substantive research, source-content permissions, ledger-v1, quality gates and other roles remain unchanged. Older contradictory queue/startup instructions are SUPERSEDED.
 
 ## ENGINEER v1.1 — mandatory MILESTONE continuity (ACTIVE, 2026-11-24)
-Before completing every substantive ENGINEER work/discussion turn with a material decision, change, investigation, review, experiment, blocker or actionable proposal, update MILESTONE.md, even without code edits. Record dated scope/version, actual outcome, approval/implementation status, verification/limits and next action. Preserve history and identify superseded rules. Read current main before writing, commit with related changes when practical, verify readback and disclose any unsaved entry. Read MILESTONE at session startup. No trivial or duplicate logs. See roles/engineer.md v1.1. No other-role changes or background automation.
+Before completing every substantive ENGINEER work/discussion turn with a material decision, change, investigation, review, experiment, blocker or actionable proposal, update MILESTONE.md, even without code edits. Record dated scope/version, actual outcome, approval/implementation status, verification/limits and next action. Preserve history and identify superseded rules. Read current main before writing, commit with related changes when practical, verify readback and disclose any unsaved entry. Read MILESTONE at session startup. No trivial or duplicate logs. See roles/engineer.md v1.2. No other-role changes or background automation.
 
 
 ## 2026-12-04 — Owner-approved SmartXFlow release governance
@@ -257,3 +257,7 @@ CANLI v1.1 ek zorunlu kurallar: K7 her raporda doğrulanmış iki takım possess
 CANLI v1.1 K9 zorunlu çıktı: ikinci yarı canlı maçlarda maç geneli, ikinci yarı, son10 ayrı veri kapsamları; ilk yarıda maç geneli + son10. K1–K8 ve onaylı rapor düzeni korunur.
 
 CANLI K1–K9 fiili uygulama denetimi zorunlu: her uygun maç için kanıtlı kontrol kaydı, gerçek tam/eksik kapsama, SIGNAL öncesi methodology'deki izole manuel compliance gate. Kritik eksik/araç yoksa SIGNAL yok. K8 süre, K9 ikinci yarı formatıdır. Üretim yetkileri değişmez.
+
+
+## ENGINEER v1.2 — owner-approved conversation journal (ACTIVE, 2026-12-14)
+ENGINEER startup also reads roles/engineer/sohbet.md, alongside the canonical role and root MILESTONE. Append dated substantive conversation decisions, actual work, verification, limitations and next steps to the role journal before closing the turn; maintain root MILESTONE for technical changes and investigations. Read current main before writes, preserve history, verify readback. No credentials/private data/licensed raw dumps in public repository. No new agent, automatic job or change to other role boundaries. See roles/engineer.md v1.2.
