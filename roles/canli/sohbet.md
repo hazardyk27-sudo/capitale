@@ -785,3 +785,6 @@ Owner combined Eyes lit up/Could finish/Tempo stepped up/Big chance brewing/Load
 
 ## 2026-12-15 — Beş ifade seçilmiş 10 sekans devre sonu sonucu
 BSD raw goals/event score/pass score audit: 2/10 same-half team goals after third phrase, Sparta82:54 (77:44 trigger), Benfica94:24 (86:47 trigger); other eight fail. 1H0/4, 2H2/6. Emmen/BJK next-half goals excluded, Juventus Gatti own goal credited Monza excluded. Not all44 clusters or independent settlement; highest-count selected sample. [Research](research-bsd-five-phrase-clusters-2026-12-14.md) updated, no engine changes.
+
+## 2026-12-15 — Beş ifade + CSA temas/pas, eşik5
+Owner expanded condition >=5 in10min; raw coordinate box-contact proxy and outside-to-inside pass target union with original phrases, same key counted once. Direct restart and goal action allowed, no required original phrase, no proven control. Original10 same windows 2/10 same-half success; fifth triggers changed. Full day15 recorded fixtures, rolling10min cooldown145 triggers46 score rises31.7%, first/team/half54 with23=42.6%, 1H8/27 2H15/27. BSD score-rise endpoint only; exact first goal clock can be wrong in revision cases, no prospective/adjusted comparison. [Research](research-bsd-five-phrase-clusters-2026-12-14.md) verified, no production changes.
