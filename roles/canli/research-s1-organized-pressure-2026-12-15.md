@@ -1,0 +1,9 @@
+# S1 — Rakibi hapseden organize baskı
+13–14 Aralık 2026 TSİ. User-approved original five gates: independent open-play outside→inside CSA waves>=3; failed controlled exits>=3; TR>=.70; linked reattack>=2; opponent open CSA<=1. Window10min; first signal per team/half; target own subsequent goal before half end. No xG threshold or production change.
+## Scope and implementation
+Same reconciled VISION v2 cohort 40+21 halves, 3306+1764 team checkpoints (event-clock sampling at least10s apart, first scan10/55, before nominal half end); pass freshness/coverage gates. Only raw BSD receipt prefix; score outcomes reconciled against previous rows. Outside-to-inside receipt linked within8s/10m or supported same-player carry. Parent waves split by V3, restart-origin waves excluded. Escape opportunity after opposing open final-third possession, supported own-half regain; success within15s either two linked passes and >=20m advance to x>=50, or linked long pass>=30m and >=20m forward to x>=50; failure supported opposing regain before success within15s. Unknown excluded from TR; reattack distinct regained wave reaches final third via connected advancement or CSA/non-goal final-third shot within20s. These are event-derived proxies, not player-tracking pressure; no fully prospective validation. 
+## Result
+13 Dec 1 signal,1 hit,1 >=90s. 14 Dec 0 signals. Crystal Palace–Manchester United, United at75:21 score2–0; own goal80:02, lead281s. CSA3,failed exits3,success0,TR1.0,reattack2,opp CSA0,unknown exit1,FRESH .586646,S1 .175994. 100% is one observation, not reliable success rate.
+## Diagnostic
+Best gates per team/half: 1/5=49,2/5=59,3/5=9,4/5=4,5/5=1. Omit one gate independently (not recommendation): omit CSA minimum4 signals/2 hits; omit failed exits minimum2/1; omit TR1/1; omit reattack1/1; omit opponent CSA1/1. Exploratory only. No change to user thresholds.
+Server research/vision-layered-v2/s1_replay.py and s1_results.json.
