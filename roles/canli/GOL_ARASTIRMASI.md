@@ -33,3 +33,6 @@ Amaç: Gol öncesi tekrar eden futbol mekanizmalarını bulmak, doğru takım/ma
 - [S3 — Hızlı geçişlerle savunmayı aşma](research-s3-rapid-transition-2026-12-15.md) — 13–14 Aralık 61 devre, 0/2 gol, örneklem yetersiz. Üretim yok.
 
 - [S4 — Direkt paslarla savunma arkasına ulaşma](research-s4-direct-progression-2026-12-15.md) — 13–14 Aralık 61 devre, 1/3 gol, örneklem yetersiz. Üretim yok.
+
+- [S5 — Karşılıklı, gitgelli oyun](research-s5-end-to-end-2026-12-15.md) — 13–14 Aralık, 0 sinyal.
+- [S6 — Rakip savunmanın giderek çözülmesi](research-s6-defensive-deterioration-2026-12-15.md) — 13–14 Aralık, 1/1; örneklem yetersiz.
