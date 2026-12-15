@@ -40,3 +40,5 @@ Amaç: Gol öncesi tekrar eden futbol mekanizmalarını bulmak, doğru takım/ma
 - [S7 — İleride top kazanımı ve pres](research-s7-high-regain-2026-12-15.md) — 13–14 Aralık, orijinal 0 sinyal; esnek 2/6. Üretim yok.
 
 - [S1–S7 — 11–14 Aralık ortak karşılaştırma](research-s1-s7-four-day-comparison-2026-12-15.md) — 146 maç, 205 devre; orijinal ve sabit esnek varyantlar, örtüşme ayrıştırıldı.
+
+- [Basit devre birikimli gol formülü](research-simple-half-accumulation-2026-12-15.md) — 13–14 Aralık 9/25, gol şutları hariç 8/25.
