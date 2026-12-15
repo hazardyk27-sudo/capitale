@@ -18,5 +18,6 @@ Amaç: Gol öncesi tekrar eden futbol mekanizmalarını bulmak, doğru takım/ma
 - [Next Goal literatür](research-next-goal-2026-12-14.md)
 ## VISION eski kararların öz değerlendirmesi
 - [12 Aralık raporlarının takım takım incelemesi](research-vision-self-audit-2026-12-12.md) — yazılı karar gerekçeleri, WATCH vs SIGNAL, gol zamanı, yanlış takım/kaçırılan fırsatlar; sonraki araştırma adayları.
+- [VISION matematiksel metrikler v1](research-vision-mathematical-metrics-v1.md) — devre sonuna kadar takım golü ana hedef; nedensel metrik taslağı, ikinci top/çıkış/penetrasyon/tehdit trendi ve öğrenilebilir model. Henüz test/uygulama yok.
 ## Devam protokolü
 Önce veriyi ve gerçek gol mekanizmasını doğrula; başarılı ve başarısız dönemleri karşılaştır; 90–600s lead ve HT/FT hedeflerini karıştırma. Eşikler keşif verisinde belirlenir, ayrı tarihte dondurulmuş değerlendirme yapılır. Arşivden gelecek bilgisi sızdırma yok. Yeni fikirler önce buraya eklenir. Kullanıcı onayı olmadan motor/üretim değişikliği yapılmaz.
