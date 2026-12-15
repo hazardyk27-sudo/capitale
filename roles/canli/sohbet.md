@@ -825,3 +825,6 @@ Commander restored on smartxflow (new device ID); actual server readbacks. Prese
 
 ## 2026-12-15 — Rapid goal lead-time test
 [Research](research-rapid-goal-leadtime-2026-12-15.md): 68 variants, next own goal must be fast/counter/direct within90–600s, early goal failure. Sunday first base9/168, strict15m10/137, 2CSA+margin2 6/83. Comparable checkpoints strict55/1592 vs baseline152/4320, no uplift; 2CSA+margin2 36/693. Monday retained halves zero labeled target goals, 12 unknown, cannot validate. No deployment; fix label coverage and receipt-time validation.
+
+## 2026-12-15 — Rapid attacks + possession <=40%
+[Report](research-rapid-35m-csa-possession40-2026-12-15.md): Sunday first per team/half 10m 65/20 any/7 target,15m68/21/7. BSD first half, second half action-duration proxy (first-half cross-check MAE7.45pp,64/456 threshold disagreements), not exact half possession. No uplift or production changes.
