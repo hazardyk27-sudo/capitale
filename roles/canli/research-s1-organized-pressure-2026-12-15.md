@@ -12,3 +12,6 @@ Server research/vision-layered-v2/s1_replay.py and s1_results.json.
 
 ## S1 esnetilmiş üç varyant, 13–14 Aralık
 61 halves, 5070 checkpoints. Added clearance recovery proxy (endpoint <=8s/12m or local <=5s/15m, mature28s, dedup8s). All fail>=2, reattack>=2, opp CSA<=1; balanced CSA>=2 TR>=.7 age<=120; flexible CSA>=2 TR>=.6 age<=180; very flexible CSA>=1 TR>=.5 age<=180. Balanced 2/6 (1>=90s), flexible 3/7 (2>=90s), very flexible 4/10 (all>=90s). Very flexible Dec13 2/5, Dec14 2/5: Istanbulspor69:26→72:53, Man U75:21→80:02, Atalanta18:12→27:05, Benfica89:28→94:24. Mean lead329.25s. Unknowns omitted; local clearance proxy may inflate TR; original comparison also changes definition; reused dates and tiny sample. No production change. Server s1_relaxed_replay.py and s1_relaxed_results.json.
+
+## 0,30 xG ek şartı — 13–14 Aralık
+Same 61 halves/5070 checkpoints, rolling10min non-goal shot xG >=.30 (all origins, dedup). Balanced 1/3 (0>=90s), flexible 2/4 (1>=90s), very flexible 3/6 (3>=90s). Very flexible: Istanbulspor69:26 xG .5973→72:53; Eibar58:15 .5371 fail; Sint-Truiden87:56 .3817 fail; Atalanta21:12 .3197→27:05; Emmen13:51 .451 fail; Benfica89:28 .3366→94:24. Man U hit removed; Atalanta delayed180s. No production change. Server s1_relaxed_xg030_replay.py/results.json. Small reused sample.
