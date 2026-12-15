@@ -831,3 +831,6 @@ Commander restored on smartxflow (new device ID); actual server readbacks. Prese
 
 ## 2026-12-15 — GOL ARAŞTIRMASI / VISION öz değerlendirme
 Kullanıcı possession<=40% deneyini sonra araştırmak üzere beklemeye aldı. [GOL ARAŞTIRMASI](GOL_ARASTIRMASI.md) ana indeksi oluşturuldu; 14 mevcut araştırma dosyası doğrulandı, yerleri korundu. [12 Aralık VISION öz değerlendirme](research-vision-self-audit-2026-12-12.md) kullanıcının paylaştığı raporlara dayalı takım bazlı karar kronolojisi, WATCH vs SIGNAL, 10dk/lead farkı ve hata nedenlerini kaydeder. Frankfurt güçlü sinyal başarısız; Rapid/FCSB erken izleme örnekleri, Sampdoria PASS sonrası gol ve Antwerp yanlış yön araştırılacak. Ham veri veya ledger yeniden sonuçlandırılmadı. RULE/VISION ve üretim değişmedi.
+
+## 2026-12-15 — VISION birleşik gol formülü
+Kullanıcı tüm matematiksel formülleri bir araya toplamayı istedi. [Birleşik formül v1](VISION_BIRLESIK_GOL_FORMULU.md) tek sözlük, 5/10/15dk/devre/gol sonrası, set/transition/direct/restart/dynamics/xG kanalları, lojistik ana denklem, takım ve maç golü ayrı hedef; devre sonu ana başarı, >=90s lead ayrı. Katsayılar eğitilmedi, kod/test/üretim değişmedi.
