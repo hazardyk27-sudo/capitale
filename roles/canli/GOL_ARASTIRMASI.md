@@ -42,3 +42,5 @@ Amaç: Gol öncesi tekrar eden futbol mekanizmalarını bulmak, doğru takım/ma
 - [S1–S7 — 11–14 Aralık ortak karşılaştırma](research-s1-s7-four-day-comparison-2026-12-15.md) — 146 maç, 205 devre; orijinal ve sabit esnek varyantlar, örtüşme ayrıştırıldı.
 
 - [Basit devre birikimli gol formülü](research-simple-half-accumulation-2026-12-15.md) — 13–14 Aralık 9/25, gol şutları hariç 8/25.
+
+- [Gol öncesi davranış karşılaştırması](research-goal-precursor-contrast-2026-12-15.md) — 5125 gözlem, mevcut tekil metriklerde güçlü ve tutarlı ayrım yok.
