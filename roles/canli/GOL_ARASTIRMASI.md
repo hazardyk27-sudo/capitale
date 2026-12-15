@@ -24,3 +24,6 @@ Amaç: Gol öncesi tekrar eden futbol mekanizmalarını bulmak, doğru takım/ma
 - [VISION v2 iki katmanlı optimizasyon](research-vision-layered-v2-2026-12-15.md) — 34/38 taktik değişken, 179 maç, ilk tetik yığılması azaldı; taktiksel katkı henüz doğrulanmadı.
 ## Devam protokolü
 Önce veriyi ve gerçek gol mekanizmasını doğrula; başarılı ve başarısız dönemleri karşılaştır; 90–600s lead ve HT/FT hedeflerini karıştırma. Eşikler keşif verisinde belirlenir, ayrı tarihte dondurulmuş değerlendirme yapılır. Arşivden gelecek bilgisi sızdırma yok. Yeni fikirler önce buraya eklenir. Kullanıcı onayı olmadan motor/üretim değişikliği yapılmaz.
+
+## Senaryo tabanlı testler
+- [S1 organize baskı](research-s1-organized-pressure-2026-12-15.md) — 13–14 Aralık 61 devre, 1/1 gol, örneklem yetersiz. Üretim yok.
