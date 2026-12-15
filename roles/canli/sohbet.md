@@ -834,3 +834,6 @@ Kullanıcı possession<=40% deneyini sonra araştırmak üzere beklemeye aldı. 
 
 ## 2026-12-15 — VISION birleşik gol formülü
 Kullanıcı tüm matematiksel formülleri bir araya toplamayı istedi. [Birleşik formül v1](VISION_BIRLESIK_GOL_FORMULU.md) tek sözlük, 5/10/15dk/devre/gol sonrası, set/transition/direct/restart/dynamics/xG kanalları, lojistik ana denklem, takım ve maç golü ayrı hedef; devre sonu ana başarı, >=90s lead ayrı. Katsayılar eğitilmedi, kod/test/üretim değişmedi.
+
+## 2026-12-15 — VISION birleşik formül ilk gerçek maç testi
+[Report](research-vision-combined-replay-2026-12-15.md): 179 matches,6302 team rows, chronological 134/31/14. Team combined test4/12 vs context13/34, Brier .19656 vs .18798. Match goal 13/14,12 usable, val15/24; Brier .21950 vs .22136. Approximate feature extraction, retrospective eligibility, no exact all-metric or historical strength claim, no production. Temporary code /tmp/vision-research-20261215. Next exact extractor and independent test.
