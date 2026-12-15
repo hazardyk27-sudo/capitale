@@ -7,3 +7,5 @@ Same reconciled VISION v2 cohort 40+21 halves, 3306+1764 team checkpoints (event
 ## Diagnostic
 Best gates per team/half: 1/5=49,2/5=59,3/5=9,4/5=4,5/5=1. Omit one gate independently (not recommendation): omit CSA minimum4 signals/2 hits; omit failed exits minimum2/1; omit TR1/1; omit reattack1/1; omit opponent CSA1/1. Exploratory only. No change to user thresholds.
 Server research/vision-layered-v2/s1_replay.py and s1_results.json.
+## 11–12 Aralık ek test (aynı kod, eşikler değişmedi)
+11 Dec 40 halves/3592 team checkpoints, 0 signals. 12 Dec 104 halves/9620 checkpoints, 1 signal/0 hits. West Ham–Bristol City, West Ham 31:56 0–0, CSA3, failed3, exits0, TR1, reattack3, opp CSA0, unknown1, FRESH .332871, S1 .099861; no subsequent first-half goal. Combined 11–14 Dec 205 halves,18282 checkpoints,2 signals/1 hit,1 >=90s. Omit only CSA minimum: additional-period 6/1, combined 10/3. Other single gate omissions add no signal in 11–12. Tiny sample; no production changes. Server s1_replay_11_12.py and s1_results_11_12.json.
