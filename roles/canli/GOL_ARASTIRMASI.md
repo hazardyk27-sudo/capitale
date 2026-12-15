@@ -29,3 +29,5 @@ Amaç: Gol öncesi tekrar eden futbol mekanizmalarını bulmak, doğru takım/ma
 - [S1 organize baskı](research-s1-organized-pressure-2026-12-15.md) — 13–14 Aralık 61 devre, 1/1 gol, örneklem yetersiz. Üretim yok.
 
 - [S2 — İkinci toplarla sürekli hücum](research-s2-second-ball-pressure-2026-12-15.md) — 13–14 Aralık 61 devre, 1/1 gol, örneklem yetersiz. Üretim yok.
+
+- [S3 — Hızlı geçişlerle savunmayı aşma](research-s3-rapid-transition-2026-12-15.md) — 13–14 Aralık 61 devre, 0/2 gol, örneklem yetersiz. Üretim yok.
