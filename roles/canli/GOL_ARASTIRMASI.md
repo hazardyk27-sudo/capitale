@@ -1,0 +1,22 @@
+# GOL ARAŞTIRMASI
+Amaç: Gol öncesi tekrar eden futbol mekanizmalarını bulmak, doğru takım/maç hedefini seçmek, tetik ile gol arasında kullanılabilir süre bırakmak. Araştırma arşividir; kanıtlanmış üretim kuralı değildir. RULE ve VISION değişmez. Eski dosya isimleri/bağlantıları korunur.
+## Gol öncesi hücum ve zamanlama
+- [Düşük xG ilk yarı örnekleri — Sassuolo, Valladolid, UTA](research-three-low-xg-first-half-cases-2026-12-15.md)
+- [CSA kombinasyon formülleri](research-csa-combination-formulas-2026-12-15.md)
+- [Orta saha geçişi, devamlılık, isabetli şut](research-midfield-progression-2026-12-14.md)
+- [Hızlı/kontra gol hedefi](research-fast-counter-goal-target-2026-12-15.md)
+- [14 Aralık eski Attack V3 gol sınıflandırması](research-dec14-attack-v3-goals-2026-12-15.md)
+- [13 Aralık 2 bağımsız hücum, <20s, >=35m, CSA](research-rapid-35m-csa-2026-12-13.md)
+- [90 saniye–10 dakika, 68 filtre](research-rapid-goal-leadtime-2026-12-15.md)
+- [Aynı formül + ilgili devre possession <=40%](research-rapid-35m-csa-possession40-2026-12-15.md) — BEKLEMEDE, daha sonra araştırılacak. 10m 65 tetik/20 herhangi gol/7 hedef gol;15m68/21/7. 90–600s 2/65 ve2/68. 2H possession tahmini, MAE7.45pp, eşik64/456 uyuşmazlık. Uplift yok. Gerçek devre possession kaynağı bulunmadan kesin filtre kabul edilmez.
+## BSD anlatımı ve geometri
+- [Beş ifade kümeleri](research-bsd-five-phrase-clusters-2026-12-14.md)
+- [Anlatım yoğunluğu](research-bsd-commentary-density-2026-12-15.md)
+- [BSD anlatım sözlüğü](research-bsd-commentary-glossary-2026-12-15.md)
+- [Anlatım ve aksiyon semantiği](research-bsd-commentary-semantics-2026-12-15.md)
+- [70 hücum / 140 aksiyon örneği](research-bsd-70-attack-examples-2026-12-15.md)
+- [Next Goal literatür](research-next-goal-2026-12-14.md)
+## VISION eski kararların öz değerlendirmesi
+- [12 Aralık raporlarının takım takım incelemesi](research-vision-self-audit-2026-12-12.md) — yazılı karar gerekçeleri, WATCH vs SIGNAL, gol zamanı, yanlış takım/kaçırılan fırsatlar; sonraki araştırma adayları.
+## Devam protokolü
+Önce veriyi ve gerçek gol mekanizmasını doğrula; başarılı ve başarısız dönemleri karşılaştır; 90–600s lead ve HT/FT hedeflerini karıştırma. Eşikler keşif verisinde belirlenir, ayrı tarihte dondurulmuş değerlendirme yapılır. Arşivden gelecek bilgisi sızdırma yok. Yeni fikirler önce buraya eklenir. Kullanıcı onayı olmadan motor/üretim değişikliği yapılmaz.
