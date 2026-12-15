@@ -21,5 +21,6 @@ Amaç: Gol öncesi tekrar eden futbol mekanizmalarını bulmak, doğru takım/ma
 - [VISION matematiksel metrikler v1](research-vision-mathematical-metrics-v1.md) — devre sonuna kadar takım golü ana hedef; nedensel metrik taslağı, ikinci top/çıkış/penetrasyon/tehdit trendi ve öğrenilebilir model. Henüz test/uygulama yok.
 - [VISION Birleşik Gol Formülü v1](VISION_BIRLESIK_GOL_FORMULU.md) — bütün metrikler, hücum kanalları, ana olasılık denklemi ve değerlendirme sözleşmesi tek dosyada. Ana hedef devre sonu, araştırma taslağı.
 - [VISION birleşik gerçek maç testi](research-vision-combined-replay-2026-12-15.md) — 179 maç; takım modelinde 4/12, maçta gol 13/14 (küçük örnek), val15/24; yaklaşık metrikler, üretim yok.
+- [VISION v2 iki katmanlı optimizasyon](research-vision-layered-v2-2026-12-15.md) — 34/38 taktik değişken, 179 maç, ilk tetik yığılması azaldı; taktiksel katkı henüz doğrulanmadı.
 ## Devam protokolü
 Önce veriyi ve gerçek gol mekanizmasını doğrula; başarılı ve başarısız dönemleri karşılaştır; 90–600s lead ve HT/FT hedeflerini karıştırma. Eşikler keşif verisinde belirlenir, ayrı tarihte dondurulmuş değerlendirme yapılır. Arşivden gelecek bilgisi sızdırma yok. Yeni fikirler önce buraya eklenir. Kullanıcı onayı olmadan motor/üretim değişikliği yapılmaz.
