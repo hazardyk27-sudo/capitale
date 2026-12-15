@@ -837,3 +837,6 @@ Kullanıcı tüm matematiksel formülleri bir araya toplamayı istedi. [Birleşi
 
 ## 2026-12-15 — VISION birleşik formül ilk gerçek maç testi
 [Report](research-vision-combined-replay-2026-12-15.md): 179 matches,6302 team rows, chronological 134/31/14. Team combined test4/12 vs context13/34, Brier .19656 vs .18798. Match goal 13/14,12 usable, val15/24; Brier .21950 vs .22136. Approximate feature extraction, retrospective eligibility, no exact all-metric or historical strength claim, no production. Temporary code /tmp/vision-research-20261215. Next exact extractor and independent test.
+
+## 2026-12-15 — VISION v2 optimization
+[Report](research-vision-layered-v2-2026-12-15.md): same179 matches; context+34/38 tactical metrics; history177 mapped, uplift/recent evidence gate. Team initial33/38→9/21; val6/10 test3/11; match val4/8 test2/3. Test Brier team .17813 vs context .16833, match .16897 vs .16732. SBR5122 vs2753; reattack3085 vs2029 (tagged local proxy). No verified tactical improvement, no production change. Persistent research/vision-layered-v2.
