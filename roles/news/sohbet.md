@@ -115,3 +115,6 @@ Son güncelleme: 2026-12-16 (TSİ)
 - Doğrulanmış sonuçları ve açık işleri ayır; varsa orijinal rapor/commit bağlantısı ekle. GitHub kaydını doğrula; yazma başarısızsa kullanıcıya bildir. Sohbet özeti resmî rol/metodoloji veya geçmiş maç raporlarının yerine geçmez.
 
 Not: İlk özet erişilebilir geçmiş konuşma özetlerinden derlendi; eksik maç listeleri ve sayısal sonuçlar eklenmedi.
+
+## 16 Aralık 2026 — 17:31 derin şablon uygulaması
+[Kanıt defteri](prematch%20analiz/2026-12-16-kanit-defteri.md), [derin analiz](prematch%20analiz/2026-12-16-derin-analiz.md). Durum PARTIAL: 79 SXF fikstür listelendi, 25 hedef + 1 SXF dışı, 147 takım-maç/141 benzersiz kayıt; 54 maç tam incelenmedi. AEK 1.46 aday, Liverpool 2.06 kadroya bağlı, Napoli geri çekildi; kesin seçim yok. İlk gol senaryosu TD/saha/11v11 filtreli, dakika ve n ile raporlandı. Tüm kaynak ve şablon adımlarının tamamlanması iddia edilmedi. Resmî NEWS veya üretim değişmedi.
