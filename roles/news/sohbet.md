@@ -118,3 +118,7 @@ Not: İlk özet erişilebilir geçmiş konuşma özetlerinden derlendi; eksik ma
 
 ## 16 Aralık 2026 — 17:31 derin şablon uygulaması
 [Kanıt defteri](prematch%20analiz/2026-12-16-kanit-defteri.md), [derin analiz](prematch%20analiz/2026-12-16-derin-analiz.md). Durum PARTIAL: 79 SXF fikstür listelendi, 25 hedef + 1 SXF dışı, 147 takım-maç/141 benzersiz kayıt; 54 maç tam incelenmedi. AEK 1.46 aday, Liverpool 2.06 kadroya bağlı, Napoli geri çekildi; kesin seçim yok. İlk gol senaryosu TD/saha/11v11 filtreli, dakika ve n ile raporlandı. Tüm kaynak ve şablon adımlarının tamamlanması iddia edilmedi. Resmî NEWS veya üretim değişmedi.
+
+
+### 16 Aralık — 23:06 TSİ tekrar taraması
+[Sporting–Atlético CP, 14 bölüm kanıt kaydı](prematch%20analiz/2026-12-16-2306-sporting-atletico.md). SXF TSİ gün evreni 142; 141 planlı kickoff geçmiş, 1 ileri (23:45). BSD 655520 doğrulandı; Sporting Fonseca 4 temiz maç 33/33 metrik, yalnız 1 ev (lig+UCL karışık), Atlético tarihsel ham profil yok. BSD confirmed XI önceki lig maçıyla 10 değişiklik; Suárez dinlenme, Callai A takım debut, Ioannidis XI/eksik çelişkisi. Futbol yönü MS1, SXF 23:06:31 MS1 1.11 ve Üst 1.37 eşik altında; KG Yok 1.59 ama rakip verisi ve kaleci/kadro belirsizliği nedeniyle zorlanmadı. PARTIAL/PAS; 0 nihai. Başlamış maçlar geriye dönük tahmin edilmedi. 17:31 kaydı korunuyor; üretim değişikliği yok.
