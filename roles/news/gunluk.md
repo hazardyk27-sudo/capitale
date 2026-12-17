@@ -101,3 +101,7 @@ Kullanıcı 03:54 ilk taramanın yüzeysel olduğunu belirtti; yalnız son metri
 
 ## 17 Aralık — 17:40–17:50 TSİ ikinci doğrulama
 [14 bölümlü denetim](prematch%20analiz/2026-12-17-dogrulama.md), [33 metrik pencere/coverage ve match ID](prematch%20analiz/2026-12-17-dogrulama-33-metrik.txt). 190 takım-maç (183 distinct), stats xG 190/190 eşleşti; raw shot/stats xG >.10 fark 17; gol event/FT uyumsuz 9; skor ağacından çıkarıldı. Hajduk aynı TD alias 1→17 clean örneklem, depl 3G1B1M; yeni BSD 17:46 Thun 5→8 eksik, Käit/Roth predicted XI çıkarıldı. 61 onaylı outlet/maç sorgusu, 12 BSD historique map/8 aksiyonlu; tamamı kesintisiz değil. 17:44 SXF Ajax1.52, Crewe KG Var1.71 öncelikli aday; Monaco KG Yok1.67 BEKLE; Midtjylland1.49 ve CSKA KG Var1.59 düşürüldü, Gent2.02 PAS. Ittihad 17:45 kickoff geçti, önceki aday korunur, yeni öneri yok (son pre 1.61). 14 bölüm gerçek eksikler belirtildi, kesin nihai 0. Üretimde değişiklik yok; eski as_of değişmedi.
+
+
+## 18 Aralık 2026 — 17 Aralık prematch maç sonrası
+[Maç sonrası performans](prematch%20analiz/2026-12-17-mac-sonrasi.md). BSD FT 7/7, Pitch 6/6, UEFA/SAFF/EFL FT teyidi. İlk 7 aday 5/7 +1.53U ROI %21.86; ilk 3 öncelikli 2/3 +.33U; ikinci iki yeni maç öncelikli 1/2 -.29U; geri plana alınan 4 aday 3/4 +1.20U ilk fiyatla. Nihai kilit 0, tüm P/L varsayımsal. Ajax 5' kırmızı; Monaco Lincoln .15 xG, Midtjylland doğru downgrade, Gent ev senaryosu ilk tezle uyumlu. Veri eksikliği vs futbol tezinin çürümesini ayrı kaydet; 7 örnekle model eşiklerini değiştirme. Üretim değişikliği yok.
