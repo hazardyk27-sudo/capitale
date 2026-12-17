@@ -93,3 +93,7 @@ Kullanıcı 03:54 ilk taramanın yüzeysel olduğunu belirtti; yalnız son metri
 
 ### 16 Aralık — 23:06 TSİ tekrar taraması
 [Sporting–Atlético CP, 14 bölüm kanıt kaydı](prematch%20analiz/2026-12-16-2306-sporting-atletico.md). SXF TSİ gün evreni 142; 141 planlı kickoff geçmiş, 1 ileri (23:45). BSD 655520 doğrulandı; Sporting Fonseca 4 temiz maç 33/33 metrik, yalnız 1 ev (lig+UCL karışık), Atlético tarihsel ham profil yok. BSD confirmed XI önceki lig maçıyla 10 değişiklik; Suárez dinlenme, Callai A takım debut, Ioannidis XI/eksik çelişkisi. Futbol yönü MS1, SXF 23:06:31 MS1 1.11 ve Üst 1.37 eşik altında; KG Yok 1.59 ama rakip verisi ve kaleci/kadro belirsizliği nedeniyle zorlanmadı. PARTIAL/PAS; 0 nihai. Başlamış maçlar geriye dönük tahmin edilmedi. 17:31 kaydı korunuyor; üretim değişikliği yok.
+
+
+## 17 Aralık 2026 — 17:24–17:34 TSİ prematch araştırması
+[Ön analiz ve envanter](prematch%20analiz/2026-12-17-on-analiz.md). 91 SXF gün fikstürü; 44 ileri, 47 planlı kickoff geçmiş. 26 çift taraflı, 4 tek taraflı, 14 profili yok; 263 ham takım-maç erişimi, 239 benzersiz takım-maç/211 benzersiz maç. BSD 30 lineup sorgusu, sadece Al Riyadh–Ittihad confirmed. Fiyat kesiti 17:27:40 TSİ. 7 aday: Al Ittihad MS2 1.62, Ajax MS1 1.53, Crewe–Salford KG Var 1.71 öncelikli; Monaco–Lincoln KG Yok 1.59, Midtjylland MS1 1.46, CSKA–Thun KG Var 1.59, Gent MS1 2.02 BEKLE/riskli. Tam 14 bölüm kilidi yok: nihai 0; tüm NEWS/WS+, oyuncu on-off ve skor ağacı tamamlanmadı. Adayları kesin bahis/geriye dönük seçim olarak sayma. Üretim değişikliği yok.
