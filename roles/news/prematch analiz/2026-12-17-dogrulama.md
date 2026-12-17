@@ -52,7 +52,7 @@ bc5a0efc-9118-4aab-abea-6f05494b0b6d · Pitch m_39esVc · BSD 601318 · 23:00; 1
 UEFA son tur; Ajax 9 puan 10., Getafe 4 puan 25.; Ajax top8, Getafe mevcut durumda galibiyet arıyor.
 
 ## 3. Form
-Gerçek son5 arşiv Ajax 3G1B1M 11:4 xG/xGA1.934/1.138; Getafe 1G1B3M 4:7 1.938/1.536. Getafe 5.22 Inter aykırı: diğer dört 1.118 xG. Ajax son5 ilk kırmızıya kadar xG/90 1.913/1.155 (445 dk); Getafe 2.029/1.746 (417 dk), Inter hariç 1.112/2.034 (327 dk).
+Gerçek son5 arşiv Ajax 3G1B1M 11:4 xG/xGA1.934/1.138; Getafe 1G1B3M 4:7 1.938/1.536. Getafe 5.22 Inter aykırı: diğer dört 1.118 xG. Ajax son5 ilk kırmızıya kadar xG/90 1.913/1.155 (445 dk); Getafe 2.029/1.746 (417 dk), Inter hariç 1.098/2.034 (327 dk).
 
 ## 4. Ev profili
 Ajax ev temiz5 4G1B, 12:1, 1.872/.852; CS 20.8, şut19. Utrecht 4–0 skoruna rağmen 5 gol olayı, skor ağacında çıkarıldı.
@@ -291,7 +291,7 @@ BSD predicted Van der Heyden ilk11 ama VoetbalPrimeur doubtful. Burgess, Ngom, D
 13 outlet arandı. VoetbalPrimeur 16/17 Aralık coach/expected XI okundu; UEFA eski 3 maç tablosu kullanılmadı, 5 maç sonuçları doğrulandı. https://www.voetbalprimeur.be/nieuws/2171080/vermoedelijke-opstelling-kaa-gent-tegen-sk-brann.html ; https://www.voetbalprimeur.be/nieuws/2170991/rik-de-mil-over-belang-van-kaa-gent-brann.html
 
 ## 11. Skor ağacı
-Gent ev ilk gol 5/5, 4G1B; önde 200dk konservatif .175/.206 xG/15, +2 17dk .0/.618 küçük. Brann venue event tutarlı n3; geride 1B? 2B1M; iki event tutarsız. İlk gol Gent lehine garanti değil.
+Gent ev ilk gol 5/5, 4G1B; önde 200dk konservatif .175/.206 xG/15, +2 17dk .0/.618 küçük. Brann venue event tutarlı n3; geride 2B1M; iki event tutarsız. İlk gol Gent lehine garanti değil.
 
 ## 12. Fiyat öncesi görüş
 MS1 geri çekildi, PAS. Genel form ve kadro belirsizliği aleyhte; yeni market zorlanmadı.
