@@ -531,3 +531,7 @@ Elversberg screenshot 6/12 scores missing: five cold-start same-league prior sho
 
 ## 2026-12-17 — BSD capture scope 37
 Owner requested Saudi Pro League (BSD league ID 17; catalog verified). Production capture_scope.py allowlist expanded 36→37, WS+ eligibility unchanged. Backup created before edit; release_gate.py passed; capitale-bsd-pilot restarted and active. Al-Riyadh–Al-Ittihad event 654230 subscribed at 18:47 TSİ; 820 historical actions received. GOAL-MAT previous snapshot still blocked pending next scan; no prediction or earlier live coverage claimed. No goal model changes.
+
+
+## 2026-12-17 — GOAL-MAT v1.3 live
+Owner approved six own-team criteria, ≥4/6 signal and minimum 7 minutes remaining (38:00/83:00 inclusive). Old match-relative goal gates replaced; data quality and post-goal no-repeat retained. 16 Dec research fixed 75 usable checkpoints/12 matches: old v1.2 7/8, new ≥4/6 6/8 at former 15-min restriction; broader 7-min backtest pending. Staged actual archive cases Liverpool 34:26 6/6, Fiorentina 17:26 5/6, 22:26 4/6 passed. Row chips and hover six pass/fail metrics, signal sorted by strength, desktop/mobile browser fixture QA passed. Production timer active, first live scan 2/2 ready and Al-Ittihad 56:22 4/6; transient signal not a guaranteed goal. Nginx read alias verified via www-data, unauthenticated 401. Backup v1.3-backup; asset admin-stats-terminal-v41-goal-mat-v13-35bfebccae9a4661.js. Authenticated actual browser not tested.
