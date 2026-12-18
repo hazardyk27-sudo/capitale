@@ -134,3 +134,6 @@ Not: İlk özet erişilebilir geçmiş konuşma özetlerinden derlendi; eksik ma
 
 ## 18 Aralık 2026 — 17 Aralık prematch maç sonrası
 [Maç sonrası performans](prematch%20analiz/2026-12-17-mac-sonrasi.md). BSD FT 7/7, Pitch 6/6, UEFA/SAFF/EFL FT teyidi. İlk 7 aday 5/7 +1.53U ROI %21.86; ilk 3 öncelikli 2/3 +.33U; ikinci iki yeni maç öncelikli 1/2 -.29U; geri plana alınan 4 aday 3/4 +1.20U ilk fiyatla. Nihai kilit 0, tüm P/L varsayımsal. Ajax 5' kırmızı; Monaco Lincoln .15 xG, Midtjylland doğru downgrade, Gent ev senaryosu ilk tezle uyumlu. Veri eksikliği vs futbol tezinin çürümesini ayrı kaydet; 7 örnekle model eşiklerini değiştirme. Üretim değişikliği yok.
+
+## 18 Aralık 2026 — Cuma prematch 03:13 TSİ
+[Ön analiz](prematch%20analiz/2026-12-18-on-analiz.md) · [33 metrik ve 138 maçlık envanter](prematch%20analiz/2026-12-18-metrik-kanit.md). İleri 138; çift taraflı profil 34, tek taraf 7, profil yok 97. 11 ayrıntılı aday, 211 takım-maç xG uyumu, 17 şut farkı, iki skor-olay uyumsuzluğu dışlandı. Öncelik Sydney MS1 1.73, sürpriz Corvinul MS2 2.52, kadroya bağlı NAC MS1 1.60. Takip Nürnberg, Jong PSV, Al Khaleej, Cambridge, Yverdon; De Graaf ön tarama. Kadro teyidi ve tüm pencere/metrikler eksik; kesin kilit 0. Elenenleri de maç sonrası takip et. Üretim değişikliği yok.
