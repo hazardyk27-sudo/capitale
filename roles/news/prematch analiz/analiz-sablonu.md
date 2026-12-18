@@ -1,10 +1,13 @@
-# PREMATCH — Derin maç analizi standardı v1.0
+# PREMATCH — Derin maç analizi standardı v1.1
 Onay/talep: kullanıcı, 16 Aralık 2026. Kapsam: NEWS ile yapılan **deneysel ortak maç önü sohbet araştırması** (STATS + NEWS + SXF); resmî NEWS v2.1.2 tarafsız, tahminsiz ve kaynak listesiyle sınırlı kalır. Bu doküman bir üretim algoritması, kalibre tahmin modeli veya resmi NEWS validator'ı değildir. Kullanıcının talebi: her maçı aynı kapsamlı şablonla, kayıtları açarak, titizlikle incelemek; ortalamaları sıralayıp tercih üretmemek.
+
+Güncelleme (19 Aralık 2026, kullanıcı talimatı): **SXF sinyalleri yalnızca ek bilgidir; futbol tahminine ve puanlamaya ağırlıkları kesinlikle %0'dır.** Bu kural önceki raporlardaki SXF ağırlıklandırmalarının yerine geçer.
 
 ## 0. Çalışma sözleşmesi
 - Önce SXF fikstür evreninin tamamını listele; STATS/BSD/kupa verisiyle ID, iki takım, lig/seviye, cinsiyet/yaş kategorisi, yer/saat ve maç formatını eşleştir. Saat TSİ, AS_OF UTC+TSİ, kaynak veri zamanı ayrı. Başlamış/ertelenmiş/yanlış kimlik/format dışı maçları gerekçesiyle ayır; fixture kimliğini tahmin etme.
 - Her fikstür için bir dosya/kayıt ve aşağıdaki aynı bölüm başlıkları. Araştırma yapılamayan bölüm veya maç: N/A (neden) ya da INCOMPLETE; hiçbir eksik veri sıfır değil. Tüm maçlar tamamlanmadan tam tarama iddiası yok. Ön eleme bir analiz değildir. Uygun veri yoksa sadece kaynakla destekli sınırlı tespit veya PAS; listeyi uzatmak için uydurma.
-- Sıra: ham kayıtlar → iki takımın karakteri → rakip eşleşmesi → güncel kadro/NEWS → senaryolar → futbol görüşü → SXF fiyatı. İlk tercihi fiyatı görmeden yaz; oran düşükse başka marketi sırf fiyat için seçme. Önceki seçimler geri alınabilir ama eski as-of kayıtları değişmez.
+- Sıra: ham kayıtlar → iki takımın karakteri → rakip eşleşmesi → güncel kadro/NEWS → senaryolar → **futbol görüşü, yön, puan (100 üzerinden) ve sıralamayı dondur** → SXF fiyatı ve yalnızca ayrı ek bilgi olarak sinyaller. Futbol değerlendirmesini SXF sinyallerini, para akışını ve piyasa hareketlerini görmeden tamamla. Oran düşükse başka marketi sırf fiyat için seçme. Yeni doğrulanmış futbol verisi gelirse gerekçesiyle güncelle; SXF tek başına hiçbir değişiklik gerekçesi olamaz. Eski as-of kayıtları değişmez.
+- **SXF kesin kuralı (%0 ağırlık):** Resmî veya ön sinyal, para hacmi/yoğunlaşması, T-6/T-8/T-24, sharp/insider etiketi, oran düşüşü/yükselişi ya da başka piyasa göstergesi futbol tahminini, market yönünü, 100'lük puanı, güven seviyesini, aday sıralamasını, aday seçimini veya eleme kararını hiçbir şekilde artırmaz, azaltmaz veya değiştirmez. SXF sinyali olmayan maç dezavantajlı değildir. Fikstür envanteri ve mevcut minimum oran kontrolü ayrı işlevlerdir; bunlar SXF sinyal ağırlığı sayılmaz.
 - 33 temel metrik zorunlu hesaplama matrisi; **tavan değil**. İlgili tüm diğer güvenilir veri alanları kullanılacak. Her ölçüm kaynak, tanım, birim, dönem, n, eksik/kalite bilgisiyle raporlanır. Metrikler birbirini tekrar ediyorsa birden fazla bağımsız kanıt diye sayma. Öznel görüşü p/EV olarak sunma; garanti yok.
 - Yeterli veriyle bir maçın iki tarafına aynı kapsamda bak; en az son 3 uygun maçın tekil dosyasını ve bulunan en benzer karşılaşmaları gerçekten aç. Üçten azsa hepsini aç, küçük örneklem yaz. Yalnız sonuç satırı veya ortalama okumak bu işi tamamlamaz. Daha fazla maç gerekiyorsa genişlet; olumlu/olumsuz örnekleri dengeli incele. Video izlenmediyse izlendi deme; olay verisiyle yapılmış rekonstrüksiyon ayrı.
 - Dünkü/önceki tüm hata derslerini [günlük](../gunluk.md) üzerinden analizden önce oku. Güncel hipotezler, ters senaryolar ve sonuç sonrası inceleme aynı dosyaya işlenir.
@@ -18,7 +21,7 @@ Onay/talep: kullanıcı, 16 Aralık 2026. Kapsam: NEWS ile yapılan **deneysel o
 | BSD tarihsel olay/WS+ ve doğrulanmış kayıt sürekliliği | | | |
 | Güncel BSD lineup ve iki tarafın unavailable_players | | | |
 | Onaylı NEWS kaynakları ve yayın tarihleri | | | |
-| SXF (en son, AS_OF öncesi) | | | |
+| SXF (yalnız fikstür kimliği; fiyat ve sinyaller bölüm 12'de ayrı ek bilgi, futbol kilidinden sonra) | | | |
 
 CAPITALE salt okunur kaynakları: /opt/capitale-stats-v2/archive-v1/archive.sqlite3 (matches, teams, leagues, quality, current_response, raw_responses, match_features, match_intelligence, derived, live_intervals), archive_projection.source(c,match_id,endpoint); live_engine.sqlite3 fixtures/observations/snapshots; BSD mevcut yetkili endpoint ve doğrulanmış yerel arşiv, SXF fixtures/moneyway_snapshots. Kaynak kimliği ve endpoint kapsamı doğrulanmadan okundu varsayma. Raw response/metric version/revision ve fetched_at kaydet, tarihi cutoff sonrası revizyonu geriye dönük tahmin kanıtı yapma. Kalite alanına göre filtre; eksik tracking, minute granularity, kapalı/eksik WS bağlantısı, pas sonucu/alıcısı belirsizliği ve canlı/final xG ayrımını koru. Tracking yoksa oyuncuların off-ball dizilişini, blok kompaktlığını, gerçek basınç mesafesini veya koşularını kesin ölçtüğünü söyleme.
 
@@ -106,8 +109,12 @@ Minute-weighted rate = 15*sum(xG)/sum(exposure dk). Yalnız ilgili tarihsel maç
 - Kanıt gücü: ölçülen veri, çapraz teyit, çelişki, örneklem, kadro etkisi; sonucu güçlü/zayıf diye kalibre olasılık iddia etme. Eksik kritik veri karar değiştiriyorsa İNCELEME BEKLİYOR / PAS. Zayıf maç için tercih zorlanmaz.
 - **Sonuç kilidi (tahmin öncesi kontrol):** 1–10 bölümlerin tamamında gerçek inceleme veya gerekçeli N/A var mı? Her iki takımın gerçek maçları, benzer rakipler, kadro/haber, skor senaryoları ve ters örnekler mevcut mu? Yoksa ANALİZ EKSİK olarak etiketle; tamamlanmış güçlü analiz diye sunma. Bu sohbet araştırmasının kalite kontrolüdür, kanonik NEWS kaydına engel/validator değildir.
 
-## 12. SXF fiyat ve karar kaydı
-Sadece futbol görüşünden sonra: fixture ID, market, seçim, 90 dk tanımı, as-of snapshot zamanı ve oran; 1,40 alt sınırı (mevcut kullanıcı tercihi), implied break-even = 1/odds. Kalibrasyon yoksa EV veya güven yüzdesini gerçekleşme olasılığı diye sunma. Fiyat hareketi tek başına sportif kanıt değil. En güçlü futbol tezi fiyat nedeniyle dışarıda kalabilir. Farklı market kendi kanıtını ister. Bir maç için nihai tek tercih varsa dondur, alternatifleri ayrı. PAS/BEKLE/ön aday/nihai etiketleri. İyileştirme: geçmişe bakan walk-forward kalibrasyon ayrı iş; gerçek performans ölçülene kadar sayı üretme.
+## 12. SXF fiyat ve karar kaydı — SADECE EK BİLGİ
+- Önce bölüm 11'de futbol yönünü, 100 üzerinden futbol puanını, güven seviyesini ve aday sıralamasını SXF sinyallerinden bağımsız olarak dondur.
+- Sonra fixture ID, market, seçim, 90 dk tanımı, as-of snapshot zamanı ve oranı kaydet; 1,40 alt sınırı (mevcut kullanıcı tercihi) ve implied break-even = 1/odds yalnızca fiyat uygunluğu kontrolüdür. Oran alt sınırını karşılamayan futbol tezi dışarıda kalabilir, fakat sportif puanı veya yönü değişmez. Kalibrasyon yoksa EV veya güven yüzdesini gerçekleşme olasılığı diye sunma.
+- SXF sinyallerini ayrı bir **EK PİYASA BİLGİSİ — KARARA ETKİSİ YOK (%0)** alanında yaz: motor/etiket, checkpoint, yön, hacim, pay, kaynak zamanı, veri kalitesi; futbol görüşüyle uyumlu/çelişkili/nötr olarak sadece betimle. Yüksek hacim, birden fazla sinyal, devamlılık veya resmî sinyal dahi puan bonusu, ceza, doğrulama, eleme ya da sıralama gerekçesi değildir. Çelişki nedeniyle otomatik yön değişimi veya tekrar araştırma/eleme yapılmaz.
+- Zorunlu kontrol: SXF sinyallerini hiç görmemiş olsaydık futbol yönü, puanı, güven seviyesi ve sıralama birebir aynı mı? Hayır ise SXF etkisini kaldır, futbol değerlendirmesini yeniden yap. Bu kontrol raporda açıkça işaretlenir.
+- Farklı market kendi futbol kanıtını ister. Bir maç için nihai tek tercih varsa dondur, alternatifleri ayrı. PAS/BEKLE/ön aday/nihai etiketleri. SXF sinyal performansı istenirse ayrı geriye dönük raporda ölçülür; futbol analizi puanına karıştırılmaz. İyileştirme: geçmişe bakan walk-forward kalibrasyon ayrı iş; gerçek performans ölçülene kadar sayı üretme.
 
 ## 13. Günlük özet ve maç sonrası denetim
 Fikstür evreni, incelenen/eksik/PAS/adayı/nihai sayıları; her maç için özet durum ve ayrıntı kayıt yolu. Tam tarama iddiası yalnız tamamı için kayıt. Kullanıcıya kısa nihai sonuç listesi + seçilen maçların kanıtları ve karşı riskleri; ayrıntılı şablon kayıtları saklanır. Sonuç sonrası 90 dk/settlement, gerçek oyun verisi ve maç içi mekanizma; her tahmini yanlış/doğru, süreç doğruluğu ve varyans ayrı, eşit birim getiri. Özgün AS_OF ve kararları değiştirme. [Günlük](../gunluk.md) ve [sohbet sürekliliği](../sohbet.md) güncelle, readback doğrula. Otomatik görev ve üretim değişikliği bu şablonla yapılmış değildir.
@@ -126,8 +133,8 @@ Fikstür evreni, incelenen/eksik/PAS/adayı/nihai sayıları; her maç için öz
 9. Oyuncular: BSD, son dakika/rol, yeni/eski, alternatif, etki, teyit
 10. NEWS kaynak günlüğü: her outlet/URL/tarih/erişim/iddia ve ters haber
 11. Skor ağacı: dengede/iki ilk gol/erken-geç/önde-geride/rotasyon
-12. Fiyat öncesi görüş: MS1/X/MS2, gol/KG senaryoları, en güçlü karşı kanıt
-13. SXF ve son karar: fiyat zamanı, başa baş, PAS/BEKLE/aday/nihai, eksikler
+12. Fiyat öncesi futbol görüşü: MS1/X/MS2, gol/KG senaryoları, en güçlü karşı kanıt; dondurulmuş futbol yönü, puanı/100, güven seviyesi ve sırası
+13. Fiyat uygunluğu ve SXF ek bilgisi: fiyat zamanı, başa baş, PAS/BEKLE/aday/nihai, eksikler; SXF sinyalleri ayrı ve %0 ağırlık; futbol kararının değişmediği kontrolü
 14. Maç sonrası: ayrı settlement ve süreç denetimi (henüz oynanmadıysa boş)
 ```
 
