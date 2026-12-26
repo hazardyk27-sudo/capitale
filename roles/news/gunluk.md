@@ -108,3 +108,7 @@ Kullanıcı 03:54 ilk taramanın yüzeysel olduğunu belirtti; yalnız son metri
 
 ## 18 Aralık 2026 — Cuma prematch 03:13 TSİ
 [Ön analiz](prematch%20analiz/2026-12-18-on-analiz.md) · [33 metrik ve 138 maçlık envanter](prematch%20analiz/2026-12-18-metrik-kanit.md). İleri 138; çift taraflı profil 34, tek taraf 7, profil yok 97. 11 ayrıntılı aday, 211 takım-maç xG uyumu, 17 şut farkı, iki skor-olay uyumsuzluğu dışlandı. Öncelik Sydney MS1 1.73, sürpriz Corvinul MS2 2.52, kadroya bağlı NAC MS1 1.60. Takip Nürnberg, Jong PSV, Al Khaleej, Cambridge, Yverdon; De Graaf ön tarama. Kadro teyidi ve tüm pencere/metrikler eksik; kesin kilit 0. Elenenleri de maç sonrası takip et. Üretim değişikliği yok.
+
+
+## 27 Aralık 2026 — Pazar prematch 02:13 TSİ (PARTIAL)
+[Ön analiz](prematch%20analiz/2026-12-27-prematch-on-analiz.md) · [33 metrik ve kaynak satırları](prematch%20analiz/2026-12-27-metrik-kaniti.md). 96 kaynak satırı (tekil sayı değil), 28 çift profil, 7 kısmi derin aday; üç paralel araştırma/denetim. Pitch tarihsel arşivi 19 Aralık'ta kesiliyor, yeni BSD/canlı kayıtlar kısmi. Futbol dondurma 02:12:58, fiyat 02:13. Cremonese–Ascoli KG Var 72/100 1.68 ve Hearts–Hibernian 2.5 Üst 70/100 1.67 koşullu; Coventry–Chelsea 2.5 Üst 61/100 1.64 BEKLE. Modena MS1 57, ENPPI 2.5 Alt 54, Südtirol–Carrarese MS2 48, Kashiwa MS1 40 PAS. Kesin güçlü 0, XI yok. SXF %0; fiyat ve piyasa sorgusu futbol dondurma sonrası, yön/puan değişmedi. Araştırma tam şablon iddiası yok, sonraki kadro kontrolü ve FT denetimi ayrı. Üretim değişikliği yok.
