@@ -127,3 +127,7 @@ Kullanıcı 03:54 ilk taramanın yüzeysel olduğunu belirtti; yalnız son metri
 
 ## 2026-12-29 TSİ — 21.47 üçüncü PREMATCH v1.2 taraması (PARTIAL)
 - [Yeni market ve ilk 11 denetimi](prematch%20analiz/2026-12-29-2147-market-tekrar.md); [NEWS arama defteri](prematch%20analiz/2026-12-29-2147-news-kaynak-denetimi.md). 45 iç maç/40 iki profil, 1 harici PAS; 42 yeniden BSD 25 confirmed, 17 predicted, 11 yeni confirmed. G5/G7 21:47:08, G6 21:47:36, snapshot 21:45:43. 7 koşullu; Luton MS2 76/1.48, City MS2 68/1.63, Hull Alt 68/1.92, Wycombe MS1 68/1.76, Grimsby MS1 67/1.91, Tottenham Alt 67/2.08, Reading MS1 65/1.54. Boro MS1 71/1.39 PAS FİYAT. Leicester 64/1.93, Birmingham 64/2.12 BEKLE. SXF %0. 0 tam capture, veri/NEWS/analog eksikleri; kesin güçlü 0, G8 PENDING. Üretim değişmedi.
+
+
+## 2026-12-29 TSİ — G8 sonuç denetimi (30.12 01:40 TSİ)
+- [Sonuç, tüm 28+4 kayıtlı yön ve futbol kanıtı](prematch%20analiz/2026-12-29-sonuc-denetimi.md). 05:23 koşullu 4/6 +0.74U ROI +12.33%; 21:35 4/6 +0.49U +8.17%; 21:47 ana 4/7 +0.23U +3.29%; top9 4/9 -1.77U -19.67%. BEKLE 5/14 (alternatif yönler dahil); PAS futbol 2/6, fiyat PAS Boro 3-2, erken 4 PAS 2 doğru. Luton/Wycombe üretim üstünlüğü; Grimsby ve Spurs isabeti mekanizma garantisi değil; Hull Alt 0-5 (analog 0 ve karşı kanıt), City MS2 0-0 (top kontrolü ≠ fırsat), Reading MS1 1-2 (devre 1-0). BSD ham/provider xG farkları, 0 tam capture; G8 futbol mekanizması PARTIAL, sonuçlar ayrı. Eski kayıtlar değiştirilmedi, SXF %0.
