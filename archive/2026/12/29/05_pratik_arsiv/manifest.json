@@ -1,0 +1,114 @@
+{
+  "archive_name": "PRATİK ARŞİV",
+  "version": "v2",
+  "quality_version": "market-field-quality-v4-zero-volume",
+  "date": "2026-12-29",
+  "timezone": "Europe/Istanbul",
+  "checkpoint_hours": [
+    72,
+    69,
+    66,
+    63,
+    60,
+    57,
+    54,
+    51,
+    48,
+    45,
+    42,
+    39,
+    36,
+    33,
+    30,
+    27,
+    24,
+    22,
+    20,
+    18,
+    16,
+    14,
+    12,
+    11,
+    10,
+    9,
+    8,
+    7,
+    6,
+    5,
+    4,
+    3,
+    2,
+    1
+  ],
+  "fixtures": 98,
+  "results_present": 45,
+  "results_missing": 53,
+  "results_live": 0,
+  "live_score_present": 45,
+  "live_in_progress": 0,
+  "market_checkpoint_slots_total": 9996,
+  "market_checkpoint_slots_present": 4383,
+  "market_checkpoint_slots_partial": 980,
+  "market_checkpoint_slots_empty": 0,
+  "market_checkpoint_slots_missing": 4633,
+  "alarms": 159,
+  "fields": "Original market rows, source timestamps, IDs, odds, shares, GBP amounts and volumes are retained when present.",
+  "source": "public Supabase tables (read-only)",
+  "archive_status": "PARTIAL",
+  "source_archive_status": "PARTIAL",
+  "market_coverage_complete": false,
+  "missing_policy": "MISSING means no source row; EMPTY means a source row has no valid odds or money values; PARTIAL means some required values are absent; PRESENT requires every outcome odds, share and amount; archive is COMPLETE only when every fixture/checkpoint/market slot is PRESENT; latest observation at or before target only; no interpolation or future substitution.",
+  "source_row_counts": {
+    "1X2": 80396,
+    "OU25": 71003,
+    "BTTS": 33896
+  },
+  "snapshot_backfill_version": "snapshot-field-fill-v2-asof-t72",
+  "snapshot_source_rows": 395389,
+  "snapshot_fallback_market_slots": 5363,
+  "snapshot_fallback_selection_rows": 1278,
+  "coverage_by_market": {
+    "1X2": {
+      "present": 1628,
+      "partial": 501,
+      "empty": 0,
+      "missing": 1203
+    },
+    "OU25": {
+      "present": 1906,
+      "partial": 146,
+      "empty": 0,
+      "missing": 1280
+    },
+    "BTTS": {
+      "present": 849,
+      "partial": 333,
+      "empty": 0,
+      "missing": 2150
+    }
+  },
+  "files": {
+    "checkpoints": {
+      "name": "checkpoints.jsonl.gz",
+      "records": 98,
+      "uncompressed_sha256": "45873a1910bc5abb73bbe8b3b5e66334ecbd1bff3cc59566be3044d6a2471770",
+      "uncompressed_bytes": 4503793,
+      "compressed_bytes": 260489
+    },
+    "alarms": {
+      "name": "alarms.jsonl.gz",
+      "records": 159,
+      "uncompressed_sha256": "7aa712641dd037ae828f5bb1f069eac5fa804b6a2cca50b62b63a0853fb15906",
+      "uncompressed_bytes": 80487,
+      "compressed_bytes": 11196
+    }
+  },
+  "integrity": {
+    "fixture_records": 98,
+    "alarm_records": 159,
+    "checkpoint_schedule_valid": true,
+    "future_snapshot_count": 0,
+    "checkpoints_sha256": "45873a1910bc5abb73bbe8b3b5e66334ecbd1bff3cc59566be3044d6a2471770",
+    "alarms_sha256": "7aa712641dd037ae828f5bb1f069eac5fa804b6a2cca50b62b63a0853fb15906"
+  }
+}
