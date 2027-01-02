@@ -131,3 +131,8 @@ Kullanıcı 03:54 ilk taramanın yüzeysel olduğunu belirtti; yalnız son metri
 
 ## 2026-12-29 TSİ — G8 sonuç denetimi (30.12 01:40 TSİ)
 - [Sonuç, tüm 28+4 kayıtlı yön ve futbol kanıtı](prematch%20analiz/2026-12-29-sonuc-denetimi.md). 05:23 koşullu 4/6 +0.74U ROI +12.33%; 21:35 4/6 +0.49U +8.17%; 21:47 ana 4/7 +0.23U +3.29%; top9 4/9 -1.77U -19.67%. BEKLE 5/14 (alternatif yönler dahil); PAS futbol 2/6, fiyat PAS Boro 3-2, erken 4 PAS 2 doğru. Luton/Wycombe üretim üstünlüğü; Grimsby ve Spurs isabeti mekanizma garantisi değil; Hull Alt 0-5 (analog 0 ve karşı kanıt), City MS2 0-0 (top kontrolü ≠ fırsat), Reading MS1 1-2 (devre 1-0). BSD ham/provider xG farkları, 0 tam capture; G8 futbol mekanizması PARTIAL, sonuçlar ayrı. Eski kayıtlar değiştirilmedi, SXF %0.
+
+
+## 2027-01-02 TSİ — 05.37 ek denetim (PARTIAL)
+- [Tamamlama raporu](prematch%20analiz/2027-01-02-0537-tamamlama.md). 181 tekil kayıt (170 SXF), 54 çift profil, 1 tek, 126 profilsiz; 590 geçmiş ham maç, 104 takım-saha skor ağacı, 181 ek JSON ve 181 kısa denetim. 4 gün dışı doğrulandı. 37 fikstürde kaynak bağlantısı, tüm NEWS tamamlanmadı. 9 yeniden BSD predicted, 0 confirmed, 0 tam canlı capture.
+- G5 05:36:41; G6 snapshot 05:35:17, sorgu G5 sonrası; G7 05:37:57. Atlético MS2 72/1.71, Toulouse MS1 67/1.53 koşullu; Villa X2 70 fiyat doğrulanmadı. Liverpool 68/1.26 fiyat PAS. Valladolid 63/1.92 BEKLE, Luton 63/1.99 BEKLE, Stockport 64/1.29 ve Barcelona 65/1.19 fiyat PAS. Wellington Nagasawa cezasıyla geri çekildi. Kesin güçlü 0; SXF %0, eski fiyat biliniyordu, kör tekrar değil. 80% doğrulanmadı; G8 PENDING. Üretim değişmedi. Hetzner: /root/capitale-research/2027-01-02-0520/.
